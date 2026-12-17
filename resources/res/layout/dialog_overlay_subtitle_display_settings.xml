@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingLeft="15.0dip" android:paddingRight="15.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="15.0dip" android:paddingEnd="15.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <com.rengwuxian.materialedittext.ETextView android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/overlay_subtitle_text_color" />
+            <com.rengwuxian.materialedittext.ETextView android:id="@id/subtitle_text_color_value" android:padding="5.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dip" android:minWidth="96.0dip" android:text="\#FFFFFF" />
+        </LinearLayout>
+        <com.rengwuxian.materialedittext.EButton android:textSize="13.0sp" android:id="@id/subtitle_text_color_select" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:minHeight="34.0dip" android:text="@string/select" android:textAllCaps="true" android:layout_marginStart="10.0dip" style="@style/Widget.AppCompat.Button.Colored" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip">
+        <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <com.rengwuxian.materialedittext.ETextView android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/overlay_subtitle_background_color" />
+            <com.rengwuxian.materialedittext.ETextView android:id="@id/subtitle_background_color_value" android:padding="5.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dip" android:minWidth="96.0dip" android:text="\#FF000000" />
+        </LinearLayout>
+        <com.rengwuxian.materialedittext.EButton android:textSize="13.0sp" android:id="@id/subtitle_background_color_select" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:minHeight="34.0dip" android:text="@string/select" android:textAllCaps="true" android:layout_marginStart="10.0dip" style="@style/Widget.AppCompat.Button.Colored" />
+    </LinearLayout>
+    <com.rengwuxian.materialedittext.ETextView android:textSize="15.0sp" android:textStyle="bold" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:text="@string/overlay_subtitle_text_size" />
+    <com.rengwuxian.materialedittext.MaterialEditText android:textSize="14.0sp" android:id="@id/subtitle_text_size" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxLength="3" android:inputType="number" android:textCursorDrawable="@null" app:met_baseColor="?editTextTextColor" />
+    <com.rengwuxian.materialedittext.ETextView android:textSize="15.0sp" android:textStyle="bold" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/overlay_subtitle_bottom_padding" />
+    <com.rengwuxian.materialedittext.MaterialEditText android:textSize="14.0sp" android:id="@id/subtitle_bottom_padding" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxLength="2" android:inputType="number" android:textCursorDrawable="@null" app:met_baseColor="?editTextTextColor" />
+    <com.rengwuxian.materialedittext.ETextView android:textSize="15.0sp" android:textStyle="bold" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/overlay_subtitle_horizontal_padding" />
+    <com.rengwuxian.materialedittext.MaterialEditText android:textSize="14.0sp" android:id="@id/subtitle_horizontal_padding" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxLength="3" android:inputType="number" android:textCursorDrawable="@null" app:met_baseColor="?editTextTextColor" />
+    <com.rengwuxian.materialedittext.ETextView android:textSize="15.0sp" android:textStyle="bold" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/overlay_subtitle_vertical_padding" />
+    <com.rengwuxian.materialedittext.MaterialEditText android:textSize="14.0sp" android:id="@id/subtitle_vertical_padding" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxLength="3" android:inputType="number" android:textCursorDrawable="@null" app:met_baseColor="?editTextTextColor" />
+</LinearLayout>

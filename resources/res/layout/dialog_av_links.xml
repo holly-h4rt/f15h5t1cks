@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.rengwuxian.materialedittext.ETextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/av_video_link" />
+    <com.rengwuxian.materialedittext.MaterialEditText android:textSize="14.0sp" android:id="@id/video_link" android:layout_width="fill_parent" android:layout_height="wrap_content" android:hint="@string/av_video_link" android:maxLines="3" android:inputType="textMultiLine|textUri" android:textCursorDrawable="@null" app:met_baseColor="?editTextTextColor" />
+    <com.rengwuxian.materialedittext.ETextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="@string/av_audio_link" />
+    <com.rengwuxian.materialedittext.MaterialEditText android:textSize="14.0sp" android:id="@id/audio_link" android:layout_width="fill_parent" android:layout_height="wrap_content" android:hint="@string/av_audio_link" android:maxLines="3" android:inputType="textMultiLine|textUri" android:textCursorDrawable="@null" app:met_baseColor="?editTextTextColor" />
+</LinearLayout>

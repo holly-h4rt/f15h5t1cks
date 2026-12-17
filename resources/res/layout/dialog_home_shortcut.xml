@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.rengwuxian.materialedittext.NonCustomColorImageView android:id="@id/favicon" android:layout_width="36.0dip" android:layout_height="36.0dip" />
+    <com.rengwuxian.materialedittext.EImageView android:id="@id/action_edit" android:background="?selectableItemBackgroundBorderless" android:layout_width="36.0dip" android:layout_height="36.0dip" android:scaleType="center" app:srcCompat="?editIcon" />
+    <com.rengwuxian.materialedittext.MaterialEditText android:textSize="14.0sp" android:id="@id/title" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:hint="@string/hint_title" android:maxLines="1" android:lines="1" android:singleLine="true" android:textCursorDrawable="@null" android:layout_marginStart="15.0dip" app:met_baseColor="?editTextTextColor" />
+</LinearLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <carbon.widget.CheckBox android:textSize="16.0sp" android:id="@id/remember_tabs" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="-10.0dip" android:layout_marginTop="10.0dip" android:text="@string/remember_open_tabs" android:layout_marginStart="-10.0dip" app:carbon_checkColor="?cbrbColor" style="@style/carbon_CheckBox" />
+    <carbon.widget.CheckBox android:textSize="16.0sp" android:id="@id/dont_show" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="-10.0dip" android:layout_marginTop="10.0dip" android:text="@string/dont_show_again" android:layout_marginStart="-10.0dip" app:carbon_checkColor="?cbrbColor" style="@style/carbon_CheckBox" />
+    <com.rengwuxian.materialedittext.ETextView android:textSize="15.0sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="15.0dip" android:text="@string/note_force_show_on_long_press" />
+</LinearLayout>

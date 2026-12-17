@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <idm.internet.download.manager.MyToolbar android:theme="@style/ActionBarThemeOverlay" android:id="@id/toolbar" android:background="?colorPrimary" android:layout_width="fill_parent" android:layout_height="?actionBarSize" app:contentInsetEnd="0.0dip" app:contentInsetStart="0.0dip" app:popupTheme="?popupStyle" app:subtitleTextAppearance="@style/Toolbar.SubTitleText" app:titleTextAppearance="@style/Toolbar.TitleText">
+        <include android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" layout="@layout/layout_search_action" />
+    </idm.internet.download.manager.MyToolbar>
+    <androidx.core.widget.NestedScrollView android:id="@id/vscroll" android:paddingBottom="300.0dip" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_margin="10.0dip" android:fillViewport="true">
+        <idm.internet.download.manager.MyTextView android:gravity="top" android:id="@id/text" android:layout_width="fill_parent" android:layout_height="wrap_content" android:textIsSelectable="true" />
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

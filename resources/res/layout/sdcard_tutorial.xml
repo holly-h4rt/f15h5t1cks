@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:paddingTop="5.0dip" android:paddingBottom="5.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_marginRight="10.0dip" android:layout_marginStart="15.0dip" android:layout_marginEnd="10.0dip">
+        <idm.internet.download.manager.MyTextView android:textSize="15.0sp" android:id="@id/tut_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/sdcard_tutorial_1" />
+        <ImageView android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:src="@drawable/sdcard1" android:scaleType="fitXY" android:adjustViewBounds="true" />
+        <idm.internet.download.manager.MyTextView android:textSize="15.0sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="@string/sdcard_tutorial_2" />
+        <ImageView android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:src="@drawable/sdcard2" android:scaleType="fitXY" android:adjustViewBounds="true" />
+        <idm.internet.download.manager.MyTextView android:textSize="15.0sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="@string/sdcard_tutorial_3" />
+        <ImageView android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:src="@drawable/sdcard3" android:scaleType="fitXY" android:adjustViewBounds="true" />
+        <idm.internet.download.manager.MyTextView android:textSize="15.0sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="@string/sdcard_tutorial_4" />
+        <ImageView android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:src="@drawable/sdcard4" android:scaleType="fitXY" android:adjustViewBounds="true" />
+        <idm.internet.download.manager.MyTextView android:textSize="15.0sp" android:id="@id/tut_5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="@string/sdcard_tutorial_5" />
+    </LinearLayout>
+</ScrollView>

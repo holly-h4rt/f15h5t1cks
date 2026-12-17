@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:icon="@drawable/ic_search_toolbar" android:id="@id/search" android:menuCategory="system" android:orderInCategory="1" android:title="@string/search_hint" app:actionViewClass="androidx.appcompat.widget.SearchView" app:showAsAction="always|collapseActionView" />
+    <item android:icon="@drawable/ic_action_filter" android:id="@id/action_filter" android:menuCategory="system" android:orderInCategory="2" android:title="@string/filter" app:showAsAction="always" />
+    <item android:icon="@drawable/ic_action_sort" android:id="@id/action_sort" android:menuCategory="system" android:orderInCategory="3" android:title="@string/sort" app:showAsAction="always">
+        <menu>
+            <group android:id="@id/action_sort_group" android:checkableBehavior="single">
+                <item android:id="@id/size_desc" android:checked="true" android:menuCategory="system" android:orderInCategory="1" android:title="@string/size_desc" app:showAsAction="never" />
+                <item android:id="@id/size_asc" android:menuCategory="system" android:orderInCategory="2" android:title="@string/size_asc" app:showAsAction="never" />
+                <item android:id="@id/detected_asc" android:menuCategory="system" android:orderInCategory="3" android:title="@string/detected_asc" app:showAsAction="never" />
+                <item android:id="@id/detected_desc" android:menuCategory="system" android:orderInCategory="4" android:title="@string/detected_desc" app:showAsAction="never" />
+                <item android:id="@id/name_desc" android:menuCategory="system" android:orderInCategory="6" android:title="@string/name_desc" app:showAsAction="never" />
+                <item android:id="@id/name_asc" android:menuCategory="system" android:orderInCategory="7" android:title="@string/name_asc" app:showAsAction="never" />
+                <item android:id="@id/file_type" android:menuCategory="system" android:orderInCategory="8" android:title="@string/file_type" app:showAsAction="never" />
+            </group>
+        </menu>
+    </item>
+    <item android:id="@id/action_number_thread" android:menuCategory="system" android:orderInCategory="4" android:title="@string/set_number_of_threads" app:showAsAction="never" />
+    <item android:id="@id/action_export_links" android:menuCategory="system" android:orderInCategory="5" android:title="@string/export_links" app:showAsAction="never" />
+</menu>

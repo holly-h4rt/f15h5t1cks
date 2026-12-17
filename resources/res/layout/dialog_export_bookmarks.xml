@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.rengwuxian.materialedittext.ETextView android:textStyle="bold" android:id="@id/type_label" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_marginRight="15.0dip" android:layout_marginStart="15.0dip" android:layout_marginEnd="15.0dip" />
+    <RadioGroup android:orientation="horizontal" android:id="@id/type_group" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_marginTop="10.0dip" android:layout_marginRight="15.0dip" android:layout_marginStart="15.0dip" android:layout_marginEnd="15.0dip">
+        <carbon.widget.RadioButton android:id="@id/rb1DM" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="15.0dip" android:checked="true" android:text="1DM" android:layout_marginEnd="15.0dip" app:carbon_radioColor="?cbrbColor" style="@style/carbon_RadioButton" />
+        <carbon.widget.RadioButton android:id="@id/rbHtml" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/chrome_firefox_etc" app:carbon_radioColor="?cbrbColor" style="@style/carbon_RadioButton" />
+    </RadioGroup>
+    <carbon.widget.CheckBox android:id="@id/cbJavascript" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_marginTop="10.0dip" android:layout_marginRight="15.0dip" android:checked="true" android:layout_marginStart="15.0dip" android:layout_marginEnd="15.0dip" app:carbon_checkColor="?cbrbColor" style="@style/carbon_CheckBox" />
+</LinearLayout>

@@ -1,0 +1,145 @@
+{
+  "portrait": {
+    "video_style": {
+      "w": "100%",
+      "h": "100%",
+      "anchor": "center",
+      "marginTop": 0,
+      "marginBottom": 0,
+      "marginLeft": 0,
+      "marginRight": 0
+    },
+    "webview_style": {
+      "w": "100%",
+      "h": "100%",
+      "anchor": "top",
+      "marginTop": 0,
+      "marginBottom": 0,
+      "marginLeft": 0,
+      "marginRight": 0
+    },
+    "widget_style": {
+      "close": {
+        "anchor": "top_right",
+        "marginTop": 12,
+        "marginRight": 12,
+        "superview": "video",
+        "ltr": 0,
+        "visibility": 1
+      },
+      "volume": {
+        "anchor": "top_left",
+        "marginTop": 12,
+        "marginLeft": 12,
+        "superview": "video",
+        "visibility": 1
+      },
+      "adlogo": {
+        "anchor": "bottom_right",
+        "marginRight": 4,
+        "visibility": 1
+      },
+      "videoProgressBar": {
+        "anchor": "bottom|left",
+        "marginTop": 12,
+        "superview": "video",
+        "visibility": 1
+      }
+    },
+    "container_video_view": {
+      "clickable": 1
+    },
+    "cta_banner": {
+      "visibility": 1,
+      "clickable": 1,
+      "displayTiming": {
+        "showDelay": 0,
+        "hideDelay": 0
+      }
+    },
+    "accessory": {
+      "visibility": 1,
+      "clickable": 1,
+      "displayTiming": {
+        "showDelay": 0,
+        "hideDelay": 0
+      }
+    },
+    "cta_card": {
+      "visibility": 1,
+      "clickable": 1,
+      "displayTiming": {
+        "showDelay": 0,
+        "hideDelay": 0
+      }
+    },
+    "cta_button": {
+      "clickable": 1,
+      "displayTiming": {
+        "showDelay": 0,
+        "hideDelay": 0
+      }
+    },
+    "endcard_root_view": {
+      "visibility": 1,
+      "clickable": 1
+    },
+    "endcard_cta_view": {
+      "visibility": 1,
+      "clickable": 1
+    },
+    "endcard_cta_button": {
+      "visibility": 1,
+      "clickable": 1
+    }
+  },
+  "landscape": {
+    "container_video_view": {
+      "clickable": 1
+    },
+    "cta_banner": {
+      "visibility": 1,
+      "clickable": 1,
+      "displayTiming": {
+        "showDelay": 0,
+        "hideDelay": 0
+      }
+    },
+    "accessory": {
+      "visibility": 1,
+      "clickable": 1,
+      "displayTiming": {
+        "showDelay": 0,
+        "hideDelay": 0
+      }
+    },
+    "cta_card": {
+      "visibility": 1,
+      "clickable": 1,
+      "displayTiming": {
+        "showDelay": 0,
+        "hideDelay": 0
+      }
+    },
+    "cta_button": {
+      "visibility": 1,
+      "clickable": 1,
+      "displayTiming": {
+        "showDelay": 0,
+        "hideDelay": 0
+      }
+    },
+    "endcard_root_view": {
+      "visibility": 1,
+      "clickable": 1
+    },
+    "endcard_cta_view": {
+      "visibility": 1,
+      "clickable": 1
+    },
+    "endcard_cta_button": {
+      "visibility": 1,
+      "clickable": 1
+    }
+  }
+}

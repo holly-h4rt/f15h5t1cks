@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:icon="@drawable/ic_search_toolbar" android:id="@id/action_search" android:title="@string/search_hint" app:showAsAction="always" />
+    <item android:id="@id/save" android:menuCategory="system" android:orderInCategory="2" android:title="@string/action_save" app:showAsAction="never" />
+    <item android:id="@id/text_size" android:menuCategory="system" android:orderInCategory="3" android:title="@string/size" app:showAsAction="never" />
+    <item android:id="@id/wrap" android:menuCategory="system" android:orderInCategory="4" android:title="@string/word_wrap" android:checkable="true" app:showAsAction="never" />
+</menu>

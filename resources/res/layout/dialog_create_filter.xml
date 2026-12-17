@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_marginRight="15.0dip" android:layout_marginStart="15.0dip" android:layout_marginEnd="15.0dip">
+        <com.weiwangcn.betterspinner.library.material.MaterialBetterSpinner android:textSize="14.0sp" android:id="@id/action" android:longClickable="false" android:layout_width="fill_parent" android:layout_height="wrap_content" app:met_baseColor="?editTextTextColor" />
+        <com.rengwuxian.materialedittext.ETextView android:focusable="true" android:focusableInTouchMode="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/filter_label_network_requests_of_type" />
+        <com.weiwangcn.betterspinner.library.material.MaterialBetterSpinner android:textSize="14.0sp" android:id="@id/type" android:longClickable="false" android:layout_width="fill_parent" android:layout_height="wrap_content" app:met_baseColor="?editTextTextColor" />
+        <com.rengwuxian.materialedittext.ETextView android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/filter_label_which_url_address_matches" />
+        <com.weiwangcn.betterspinner.library.material.MaterialBetterSpinner android:textSize="14.0sp" android:id="@id/url" android:longClickable="false" android:layout_width="fill_parent" android:layout_height="wrap_content" app:met_baseColor="?editTextTextColor" />
+        <com.rengwuxian.materialedittext.ETextView android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/filter_label_and_which_originates_from" />
+        <com.weiwangcn.betterspinner.library.material.MaterialBetterSpinner android:textSize="14.0sp" android:id="@id/origin" android:longClickable="false" android:layout_width="fill_parent" android:layout_height="wrap_content" app:met_baseColor="?editTextTextColor" />
+        <com.weiwangcn.betterspinner.library.material.MaterialBetterSpinner android:textSize="14.0sp" android:id="@id/except" android:longClickable="false" android:layout_width="fill_parent" android:layout_height="wrap_content" app:met_baseColor="?editTextTextColor" />
+        <com.rengwuxian.materialedittext.ETextView android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/filter_label_there_is_a_matching_exception_filter" />
+        <com.rengwuxian.materialedittext.HView android:background="?layoutDivider" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_marginTop="10.0dip" />
+        <com.rengwuxian.materialedittext.ETextView android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="@string/filter_text" />
+        <com.rengwuxian.materialedittext.MaterialEditText android:textSize="14.0sp" android:gravity="top" android:id="@id/filter" android:layout_width="fill_parent" android:layout_height="wrap_content" android:lines="10" android:singleLine="false" android:inputType="textMultiLine|textNoSuggestions|textUri" android:textCursorDrawable="@null" app:met_baseColor="?editTextTextColor" />
+    </LinearLayout>
+</ScrollView>

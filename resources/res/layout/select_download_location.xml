@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.rengwuxian.materialedittext.ETextView android:id="@id/note_phone_storage" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="10.0dip" />
+    <RadioGroup android:id="@id/storage_location" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <carbon.widget.RadioButton android:textSize="14.0sp" android:id="@id/phone_storage" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/phone_storage" app:carbon_radioColor="?cbrbColor" style="@style/carbon_RadioButton" />
+        <carbon.widget.RadioButton android:textSize="14.0sp" android:id="@id/external_sd_card" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="15.0dip" android:text="@string/external_sd_card" app:carbon_radioColor="?cbrbColor" style="@style/carbon_RadioButton" />
+        <carbon.widget.RadioButton android:textSize="14.0sp" android:id="@id/custom_sd_card" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="15.0dip" android:text="@string/custom_path" app:carbon_radioColor="?cbrbColor" style="@style/carbon_RadioButton" />
+    </RadioGroup>
+    <carbon.widget.CheckBox android:textSize="14.0sp" android:textStyle="bold" android:id="@id/disable_cataloguing" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="15.0dip" android:text="@string/disable_cataloguing" app:carbon_checkColor="?cbrbColor" style="@style/carbon_CheckBox" />
+</LinearLayout>

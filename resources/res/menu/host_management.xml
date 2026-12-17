@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@id/action_hosts_sources" android:menuCategory="system" android:orderInCategory="2" android:title="@string/hosts_sources" app:showAsAction="never" />
+    <item android:id="@id/action_manage_whitelist" android:menuCategory="system" android:orderInCategory="3" android:title="@string/manage_whitelist" app:showAsAction="never" />
+    <item android:id="@id/action_use_hosts_to_block_website" android:menuCategory="system" android:orderInCategory="4" android:title="@string/use_hosts_to_block_website_website" android:checkable="true" app:showAsAction="never" />
+    <item android:id="@id/action_disable_default_hosts_file" android:menuCategory="system" android:orderInCategory="5" android:title="@string/disable_default_hosts_file" android:checkable="true" app:showAsAction="never" />
+    <item android:id="@id/action_download_rebuild_hosts" android:menuCategory="system" android:orderInCategory="6" android:title="@string/download_rebuild_hosts" app:showAsAction="never" />
+    <item android:id="@id/action_download_rebuild_hosts_auto" android:menuCategory="system" android:orderInCategory="7" android:title="@string/auto_download_rebuild_hosts_every_x_days" app:showAsAction="never" />
+    <item android:id="@id/action_help" android:menuCategory="system" android:orderInCategory="8" android:title="@string/help" app:showAsAction="never" />
+</menu>

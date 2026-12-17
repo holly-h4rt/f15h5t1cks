@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:id="@id/sourceRow" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginTop="5.0dip" android:layout_marginRight="10.0dip" android:layout_marginBottom="5.0dip" android:foreground="?selectableItemBackground" android:layout_marginStart="10.0dip" android:layout_marginEnd="10.0dip" app:cardCornerRadius="10.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingLeft="12.0dip" android:paddingTop="6.0dip" android:paddingRight="6.0dip" android:paddingBottom="6.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="62.0dip" android:paddingStart="12.0dip" android:paddingEnd="6.0dip">
+        <com.rengwuxian.materialedittext.EImageView android:id="@id/sourceIcon" android:layout_width="28.0dip" android:layout_height="28.0dip" android:layout_marginRight="14.0dip" android:scaleType="centerInside" android:layout_marginEnd="14.0dip" />
+        <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <com.rengwuxian.materialedittext.ETextView android:textSize="16.0sp" android:ellipsize="end" android:id="@id/sourceTitle" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxLines="1" />
+            <com.rengwuxian.materialedittext.ETextView android:textSize="13.0sp" android:ellipsize="end" android:id="@id/sourceSubtitle" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="3.0dip" android:maxLines="1" android:alpha="0.72" />
+        </LinearLayout>
+        <com.rengwuxian.materialedittext.EImageView android:id="@id/sourceEdit" android:background="?selectableItemBackgroundBorderless" android:padding="7.0dip" android:visibility="gone" android:layout_width="36.0dip" android:layout_height="36.0dip" android:scaleType="center" android:contentDescription="@string/action_edit" app:srcCompat="?editIcon" />
+        <com.rengwuxian.materialedittext.EImageView android:id="@id/sourceDelete" android:background="?selectableItemBackgroundBorderless" android:padding="7.0dip" android:visibility="gone" android:layout_width="36.0dip" android:layout_height="36.0dip" android:scaleType="center" android:contentDescription="@string/action_delete" app:srcCompat="?deleteIcon" />
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:icon="@drawable/ic_action_warn_light" android:id="@id/action_manual_warning" android:menuCategory="system" android:orderInCategory="1" android:title="@string/title_warning" app:showAsAction="always" />
+    <item android:icon="@drawable/ic_action_plus_regular_light" android:id="@id/action_add_manual_combined" android:menuCategory="system" android:orderInCategory="2" android:title="@string/add_filters" app:showAsAction="always" />
+    <item android:icon="@drawable/ic_action_edit_regular_light" android:id="@id/action_edit_manual" android:menuCategory="system" android:orderInCategory="3" android:title="@string/edit_filters" app:showAsAction="always" />
+    <item android:icon="@drawable/ic_action_edit_regular_light" android:id="@id/action_edit_manual_combined" android:menuCategory="system" android:orderInCategory="4" android:title="@string/edit_filters_combined_mode" app:showAsAction="always" />
+    <item android:icon="@drawable/ic_action_delete_light" android:id="@id/action_delete_manual" android:menuCategory="system" android:orderInCategory="5" android:title="@string/delete_filters" app:showAsAction="always" />
+    <item android:icon="@drawable/ic_action_copy_light" android:id="@id/action_copy_manual" android:menuCategory="system" android:orderInCategory="6" android:title="@string/copy_filters" app:showAsAction="always" />
+    <item android:icon="@drawable/ic_action_share_light" android:id="@id/action_share_manual" android:menuCategory="system" android:orderInCategory="7" android:title="@string/share_filters" app:showAsAction="always" />
+    <item android:icon="@drawable/ic_action_regular_save_light" android:id="@id/action_save_manual" android:menuCategory="system" android:orderInCategory="8" android:title="@string/save_filters" app:showAsAction="always" />
+    <item android:icon="@drawable/ic_action_regular_save_light" android:id="@id/action_save_manual_high_priority" android:menuCategory="system" android:orderInCategory="9" android:title="@string/save_filters_high_priority" app:showAsAction="always" />
+    <item android:icon="@drawable/ic_action_info_light" android:id="@id/action_details" android:menuCategory="system" android:orderInCategory="10" android:title="@string/details" app:showAsAction="always" />
+</menu>

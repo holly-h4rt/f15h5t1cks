@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:icon="@drawable/ic_action_search_dark" android:id="@id/action_search" android:menuCategory="system" android:orderInCategory="1" android:title="@string/search_hint" app:actionViewClass="acr.browser.lightning.view.ESearchView" app:showAsAction="always|collapseActionView" />
+    <item android:icon="@drawable/ic_action_help_dark" android:id="@id/action_help" android:visible="false" android:menuCategory="system" android:orderInCategory="2" android:title="@string/help" app:showAsAction="always" />
+    <item android:icon="@drawable/ic_action_sort" android:id="@id/action_sort" android:visible="false" android:menuCategory="system" android:orderInCategory="3" android:title="@string/sort" app:showAsAction="always">
+        <menu>
+            <group android:id="@id/action_sort_group" android:checkableBehavior="single">
+                <item android:id="@id/domain_name_asc" android:menuCategory="system" android:orderInCategory="1" android:title="@string/domain_name_asc" app:showAsAction="never" />
+                <item android:id="@id/domain_name_desc" android:menuCategory="system" android:orderInCategory="2" android:title="@string/domain_name_desc" app:showAsAction="never" />
+                <item android:id="@id/mapping_asc" android:menuCategory="system" android:orderInCategory="3" android:title="@string/mapping_asc" app:showAsAction="never" />
+                <item android:id="@id/mapping_desc" android:menuCategory="system" android:orderInCategory="4" android:title="@string/mapping_desc" app:showAsAction="never" />
+            </group>
+        </menu>
+    </item>
+    <item android:id="@id/action_delete" android:menuCategory="system" android:orderInCategory="4" android:title="@string/action_delete" app:showAsAction="never" />
+    <item android:id="@id/action_import" android:visible="false" android:menuCategory="system" android:orderInCategory="5" android:title="@string/action_import" app:showAsAction="never" />
+    <item android:id="@id/action_export" android:visible="false" android:menuCategory="system" android:orderInCategory="6" android:title="@string/export" app:showAsAction="never" />
+    <item android:id="@id/action_export_all" android:visible="false" android:menuCategory="system" android:orderInCategory="7" android:title="@string/export_all" app:showAsAction="never" />
+    <item android:id="@id/action_reset" android:visible="false" android:menuCategory="system" android:orderInCategory="8" android:title="@string/reset" app:showAsAction="never" />
+</menu>

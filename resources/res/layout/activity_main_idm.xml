@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.drawerlayout.widget.DrawerLayout android:id="@id/drawer_layout" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:layout_width="fill_parent" android:layout_height="fill_parent" layout="@layout/app_bar_main" />
+    <LinearLayout android:layout_gravity="start" android:orientation="vertical" android:id="@id/navigation_drawer" android:background="?drawerBackground" android:fitsSystemWindows="true" android:layout_width="@dimen/navigation_width" android:layout_height="fill_parent">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dip">
+            <com.rengwuxian.materialedittext.PTextView android:textSize="16.0sp" android:textStyle="bold" android:id="@id/settings" android:padding="10.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:text="@string/settings" android:drawableLeft="?settingsIcon" android:drawablePadding="15.0dip" android:drawableStart="?settingsIcon" android:layout_marginStart="5.0dip" app:etv_foreground="?selectableItemBackgroundBorderless" />
+            <View android:focusable="true" android:focusableInTouchMode="true" android:layout_width="0.0dip" android:layout_height="1.0dip" android:layout_weight="1.0" />
+            <com.rengwuxian.materialedittext.PTextView android:layout_gravity="end" android:id="@id/nav_view_all" android:padding="10.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:drawableRight="?selectionIcon" android:drawableEnd="?selectionIcon" app:etv_foreground="?selectableItemBackgroundBorderless" />
+        </LinearLayout>
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/navigation_list" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" />
+        <com.rengwuxian.materialedittext.NonCustomColorTextView android:textColor="@color/white" android:layout_gravity="bottom" android:id="@id/nav_upgrade" android:background="@color/successColor" android:paddingLeft="15.0dip" android:paddingTop="10.0dip" android:paddingRight="10.0dip" android:paddingBottom="10.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/upgrade_idm_plus" android:drawableLeft="@drawable/ic_action_upgrade" android:drawablePadding="20.0dip" android:drawableStart="@drawable/ic_action_upgrade" android:paddingStart="15.0dip" android:paddingEnd="10.0dip" app:etv_foreground="?selectableItemBackground" />
+    </LinearLayout>
+</androidx.drawerlayout.widget.DrawerLayout>

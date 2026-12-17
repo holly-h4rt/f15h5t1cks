@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:id="@id/header" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/webWorkersToolbar" android:paddingTop="5.0dip" android:paddingBottom="5.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <com.rengwuxian.materialedittext.ETextView android:textColor="@color/white" android:ellipsize="end" android:id="@id/tvTitle" android:paddingLeft="10.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:text="@string/web_workers" android:maxLines="1" android:layout_weight="1.0" android:textAllCaps="true" android:paddingStart="10.0dip" android:layout_marginStart="5.0dip" style="@style/Toolbar.TitleText" />
+            <com.rengwuxian.materialedittext.NonCustomColorImageView android:id="@id/btnClose" android:background="?selectableItemBackgroundBorderless" android:layout_width="40.0dip" android:layout_height="40.0dip" android:layout_marginRight="3.0dip" android:scaleType="center" android:contentDescription="@string/close" android:layout_marginEnd="3.0dip" app:srcCompat="@drawable/ic_action_toolbar_close" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/webWorkersContent" android:paddingLeft="12.0dip" android:paddingTop="10.0dip" android:paddingRight="12.0dip" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" android:paddingStart="12.0dip" android:paddingEnd="12.0dip">
+        <com.rengwuxian.materialedittext.ESwitch android:textSize="15.0sp" android:id="@id/switchWarning" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/web_worker_warning_setting" />
+        <com.rengwuxian.materialedittext.ETextView android:textSize="14.0sp" android:textStyle="bold" android:id="@id/summary" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" />
+        <com.rengwuxian.materialedittext.ETextView android:textSize="12.0sp" android:id="@id/otherWindows" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <carbon.widget.CheckBox android:id="@id/selectAll" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="@string/select_all" app:carbon_checkColor="?cbrbColor" style="@style/carbon_CheckBox" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/list" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <com.rengwuxian.materialedittext.ETextView android:textSize="14.0sp" android:gravity="center" android:id="@id/empty" android:padding="16.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/no_tab_web_workers" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/webWorkersActions" android:paddingLeft="12.0dip" android:paddingTop="8.0dip" android:paddingRight="12.0dip" android:paddingBottom="10.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="12.0dip" android:paddingEnd="12.0dip" android:elevation="8.0dip">
+        <com.rengwuxian.materialedittext.EButton android:ellipsize="end" android:gravity="center" android:id="@id/btnCloseSelected" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="42.0dip" android:text="@string/close_selected_tabs" android:maxLines="1" android:singleLine="true" android:textAllCaps="true" style="@style/Widget.AppCompat.Button.Colored" />
+    </LinearLayout>
+</LinearLayout>

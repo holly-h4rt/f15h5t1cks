@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:icon="@drawable/ic_action_search_dark" android:id="@id/action_search" android:menuCategory="system" android:orderInCategory="1" android:title="@string/search_hint" app:actionViewClass="acr.browser.lightning.view.ESearchView" app:showAsAction="always|collapseActionView" />
+    <item android:icon="@drawable/ic_action_help_dark" android:id="@id/action_help" android:visible="false" android:menuCategory="system" android:orderInCategory="2" android:title="@string/help" app:showAsAction="always" />
+    <item android:icon="@drawable/ic_action_sort" android:id="@id/action_sort" android:visible="false" android:menuCategory="system" android:orderInCategory="3" android:title="@string/sort" app:showAsAction="always">
+        <menu>
+            <group android:id="@id/action_sort_group" android:checkableBehavior="single">
+                <item android:id="@id/name_asc" android:menuCategory="system" android:orderInCategory="1" android:title="@string/name_asc" app:showAsAction="never" />
+                <item android:id="@id/name_desc" android:menuCategory="system" android:orderInCategory="2" android:title="@string/name_desc" app:showAsAction="never" />
+                <item android:id="@id/date_added_asc" android:menuCategory="system" android:orderInCategory="3" android:title="@string/date_added_asc" app:showAsAction="never" />
+                <item android:id="@id/date_added_desc" android:menuCategory="system" android:orderInCategory="4" android:title="@string/date_added_desc" app:showAsAction="never" />
+                <item android:id="@id/date_updated_asc" android:menuCategory="system" android:orderInCategory="5" android:title="@string/date_updated_asc" app:showAsAction="never" />
+                <item android:id="@id/date_updated_desc" android:menuCategory="system" android:orderInCategory="6" android:title="@string/date_updated_desc" app:showAsAction="never" />
+                <item android:id="@id/execution_count_asc" android:menuCategory="system" android:orderInCategory="7" android:title="@string/execution_count_asc" app:showAsAction="never" />
+                <item android:id="@id/execution_count_desc" android:menuCategory="system" android:orderInCategory="8" android:title="@string/execution_count_desc" app:showAsAction="never" />
+            </group>
+        </menu>
+    </item>
+    <item android:id="@id/action_enable_all" android:menuCategory="system" android:orderInCategory="4" android:title="@string/enable_all" app:showAsAction="never" />
+    <item android:id="@id/action_disable_all" android:menuCategory="system" android:orderInCategory="5" android:title="@string/disable_all" app:showAsAction="never" />
+    <item android:id="@id/action_auto_update_check" android:checked="true" android:menuCategory="system" android:orderInCategory="6" android:title="@string/userscript_auto_update_check" android:checkable="true" app:showAsAction="never" />
+    <item android:id="@id/action_import" android:visible="false" android:menuCategory="system" android:orderInCategory="7" android:title="@string/action_import" app:showAsAction="never" />
+    <item android:id="@id/action_export" android:visible="false" android:menuCategory="system" android:orderInCategory="8" android:title="@string/export" app:showAsAction="never" />
+    <item android:id="@id/action_export_all" android:visible="false" android:menuCategory="system" android:orderInCategory="9" android:title="@string/export_all" app:showAsAction="never" />
+    <item android:id="@id/action_delete" android:menuCategory="system" android:orderInCategory="10" android:title="@string/action_delete" app:showAsAction="never" />
+    <item android:id="@id/action_delete_all" android:menuCategory="system" android:orderInCategory="11" android:title="@string/delete_all" app:showAsAction="never" />
+    <item android:id="@id/action_view_logs" android:menuCategory="system" android:orderInCategory="12" android:title="@string/view_logs" app:showAsAction="never" />
+</menu>

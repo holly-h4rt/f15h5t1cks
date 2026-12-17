@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="?selectableItemBackground" android:paddingLeft="8.0dip" android:paddingTop="4.0dip" android:paddingBottom="4.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="8.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/iconLL" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentLeft="true" android:layout_alignParentStart="true">
+        <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <com.rengwuxian.materialedittext.EImageView android:id="@id/icon" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <acr.browser.lightning.view.CircularTextView android:textSize="12.0sp" android:textColor="#ffffffff" android:gravity="center" android:id="@id/match" android:padding="2.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="M" android:layout_alignRight="@id/icon" android:layout_alignEnd="@id/icon" />
+        </RelativeLayout>
+        <com.rengwuxian.materialedittext.ETextView android:textSize="12.0sp" android:textStyle="bold" android:id="@id/no_audio" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/no_audio" />
+        <com.rengwuxian.materialedittext.ETextView android:textSize="12.0sp" android:id="@id/size" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="3" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_toLeftOf="@id/moreLayout" android:layout_toRightOf="@id/iconLL" android:layout_marginStart="10.0dip" android:layout_toStartOf="@id/moreLayout" android:layout_toEndOf="@id/iconLL">
+        <com.rengwuxian.materialedittext.ETextView android:textSize="12.0sp" android:id="@id/link" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxLines="1" android:singleLine="true" />
+        <com.rengwuxian.materialedittext.ETextView android:textSize="13.0sp" android:textStyle="bold" android:ellipsize="middle" android:id="@id/name" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="3.0dip" android:maxLines="2" />
+        <com.rengwuxian.materialedittext.ETextView android:textSize="12.0sp" android:id="@id/additional_info" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <com.rengwuxian.materialedittext.ETextView android:textSize="13.0sp" android:id="@id/link_note" android:background="?selectableItemBackground" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="3.0dip" android:text="@string/decryption_key_required_16_byte_base64_format" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/moreLayout" android:background="?selectableItemBackground" android:paddingLeft="5.0dip" android:paddingRight="5.0dip" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="50.0dip" android:layout_alignParentRight="true" android:paddingStart="5.0dip" android:paddingEnd="5.0dip" android:layout_alignParentEnd="true">
+        <com.rengwuxian.materialedittext.EImageView android:id="@id/more" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="?optionsIcon" />
+    </LinearLayout>
+</RelativeLayout>

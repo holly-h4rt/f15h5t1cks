@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.rengwuxian.materialedittext.ETextView android:textSize="@dimen/md_content_textsize" android:paddingBottom="@dimen/md_content_padding_bottom" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/app_icon_change_note" />
+    <LinearLayout android:orientation="vertical" android:id="@id/icons" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+</LinearLayout>

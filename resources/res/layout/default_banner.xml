@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<acr.browser.lightning.view.BannerView android:id="@id/defaultBannerView" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:foreground="?selectableItemBackground"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/aps_banner" android:background="@color/transparent" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <LinearLayout android:gravity="center_vertical" android:layout_gravity="center_vertical" android:orientation="horizontal" android:id="@id/default_banner" android:layout_width="fill_parent" android:layout_height="60.0dip" android:layout_marginTop="5.0dip" android:layout_marginBottom="5.0dip">
+        <com.rengwuxian.materialedittext.NonCustomColorImageView android:id="@id/icon" android:layout_width="50.0dip" android:layout_height="50.0dip" android:layout_marginLeft="10.0dip" android:layout_marginStart="10.0dip" />
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="16.0sp" android:ellipsize="end" android:id="@id/title" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:maxLines="3" android:layout_weight="1.0" android:layout_marginStart="10.0dip" />
+        <androidx.appcompat.widget.AppCompatButton android:id="@id/action" android:focusable="false" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginRight="10.0dip" android:layout_marginStart="10.0dip" android:layout_marginEnd="10.0dip" />
+    </LinearLayout>
+</acr.browser.lightning.view.BannerView>

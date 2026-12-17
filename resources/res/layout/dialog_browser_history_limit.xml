@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RadioGroup android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <carbon.widget.RadioButton android:id="@id/rb100" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="100" app:carbon_radioColor="?cbrbColor" style="@style/carbon_RadioButton" />
+        <carbon.widget.RadioButton android:id="@id/rb500" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="500" app:carbon_radioColor="?cbrbColor" style="@style/carbon_RadioButton" />
+        <carbon.widget.RadioButton android:id="@id/rb1000" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="1000" app:carbon_radioColor="?cbrbColor" style="@style/carbon_RadioButton" />
+        <carbon.widget.RadioButton android:id="@id/rb5000" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="5000" app:carbon_radioColor="?cbrbColor" style="@style/carbon_RadioButton" />
+        <carbon.widget.RadioButton android:id="@id/rb10000" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="10000" app:carbon_radioColor="?cbrbColor" style="@style/carbon_RadioButton" />
+        <carbon.widget.RadioButton android:id="@id/rbAll" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="@string/all" app:carbon_radioColor="?cbrbColor" style="@style/carbon_RadioButton" />
+        <carbon.widget.RadioButton android:id="@id/rbCustom" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="@string/agent_custom" app:carbon_radioColor="?cbrbColor" style="@style/carbon_RadioButton" />
+    </RadioGroup>
+    <com.rengwuxian.materialedittext.MaterialEditText android:enabled="false" android:textSize="14.0sp" android:id="@id/edCount" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="40.0dip" android:layout_marginRight="20.0dip" android:hint="0" android:inputType="number" android:textCursorDrawable="@null" android:layout_marginStart="40.0dip" android:layout_marginEnd="20.0dip" app:met_baseColor="?editTextTextColor" />
+</LinearLayout>

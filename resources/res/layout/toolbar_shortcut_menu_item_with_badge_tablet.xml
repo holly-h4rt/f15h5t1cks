@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_gravity="center" android:focusable="true" android:layout_width="40.0dip" android:layout_height="40.0dip" android:foreground="?selectableItemBackgroundBorderless"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.rengwuxian.materialedittext.NonCustomColorImageView android:id="@id/shortcut_icon" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="center" android:importantForAccessibility="no" />
+    <com.rengwuxian.materialedittext.NonCustomColorImageView android:layout_gravity="end|center|top" android:id="@id/shortcut_badge" android:padding="1.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:importantForAccessibility="no" />
+</FrameLayout>

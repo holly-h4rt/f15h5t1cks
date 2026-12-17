@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:icon="@drawable/ic_action_search_reading" android:id="@id/action_search" android:title="@string/search_hint" app:showAsAction="always" />
+    <item android:id="@id/tts_item" android:title="@string/text_to_speech" app:showAsAction="always" />
+    <item android:icon="@drawable/ic_action_invert" android:id="@id/invert_item" android:title="@string/invert_color" app:showAsAction="ifRoom" />
+    <item android:icon="@drawable/ic_action_text_size" android:id="@id/text_size_item" android:title="@string/size" app:showAsAction="ifRoom" />
+    <item android:id="@id/text_color_item" android:title="@string/text_color_title" app:showAsAction="never" />
+    <item android:id="@id/text_reset_item" android:title="@string/reset_text_color_size" app:showAsAction="never" />
+    <item android:id="@id/save_item" android:title="@string/action_save" app:showAsAction="never" />
+</menu>

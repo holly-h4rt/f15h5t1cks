@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:paddingTop="10.0dip" android:paddingBottom="10.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <carbon.widget.RadioButton android:textSize="14.0sp" android:id="@id/selection" android:focusable="false" android:focusableInTouchMode="false" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" android:layout_alignParentLeft="true" android:layout_centerVertical="true" android:layout_alignParentStart="true" app:carbon_radioColor="?cbrbColor" style="@style/carbon_RadioButton" />
+    <com.rengwuxian.materialedittext.NonCustomColorImageView android:id="@id/thumbnail" android:layout_width="48.0dip" android:layout_height="48.0dip" android:adjustViewBounds="true" android:layout_toRightOf="@id/selection" android:layout_centerVertical="true" android:layout_toEndOf="@id/selection" />
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginRight="10.0dip" android:layout_toRightOf="@id/thumbnail" android:layout_centerVertical="true" android:layout_marginStart="10.0dip" android:layout_marginEnd="10.0dip" android:layout_toEndOf="@id/thumbnail">
+        <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <idm.internet.download.manager.MyTextView android:textSize="15.0sp" android:textColor="?progressViewTextColor" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toLeftOf="@id/type" android:layout_alignParentLeft="true" android:layout_toStartOf="@id/type" android:layout_alignParentStart="true" />
+            <idm.internet.download.manager.MyTextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="?progressViewTextColor" android:id="@id/type" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_alignParentRight="true" android:layout_marginStart="10.0dip" android:layout_alignParentEnd="true" />
+        </RelativeLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <idm.internet.download.manager.MyTextView android:textSize="12.0sp" android:textColor="?progressViewTextColor" android:id="@id/author" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:layout_marginBottom="4.0dip" android:layout_weight="1.0" />
+            <com.rengwuxian.materialedittext.EImageView android:id="@id/copy_link" android:layout_width="36.0dip" android:layout_height="36.0dip" android:scaleType="center" app:eiv_foreground="?selectableItemBackgroundBorderless" app:srcCompat="?copyIcon" />
+        </LinearLayout>
+        <com.rengwuxian.materialedittext.HView android:background="?layoutDivider" android:layout_width="fill_parent" android:layout_height="0.39999998dip" />
+        <idm.internet.download.manager.MyTextView android:textSize="12.0sp" android:textColor="?progressViewTextColor" android:id="@id/desc" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" />
+    </LinearLayout>
+</RelativeLayout>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:icon="@drawable/ic_search_toolbar" android:id="@id/action_search" android:menuCategory="system" android:orderInCategory="1" android:title="@string/search_hint" app:actionViewClass="acr.browser.lightning.view.ESearchView" app:showAsAction="always|collapseActionView" />
+    <item android:icon="@drawable/ic_action_filter" android:id="@id/action_status_filter" android:menuCategory="system" android:orderInCategory="2" android:title="@string/status" app:showAsAction="always">
+        <menu>
+            <group android:id="@id/action_status_filter_group" android:checkableBehavior="single">
+                <item android:id="@id/type_status_all" android:checked="true" android:menuCategory="system" android:orderInCategory="2" android:title="@string/all" app:showAsAction="never" />
+                <item android:id="@id/type_blocked" android:menuCategory="system" android:orderInCategory="3" android:title="@string/blocked" app:showAsAction="never" />
+                <item android:id="@id/type_redirected" android:menuCategory="system" android:orderInCategory="4" android:title="@string/redirected" app:showAsAction="never" />
+                <item android:id="@id/type_allowed" android:menuCategory="system" android:orderInCategory="5" android:title="@string/allowed" app:showAsAction="never" />
+                <item android:id="@id/type_whitelisted" android:menuCategory="system" android:orderInCategory="6" android:title="@string/whitelisted" app:showAsAction="never" />
+                <item android:id="@id/type_cosmetic" android:menuCategory="system" android:orderInCategory="7" android:title="@string/cosmetic_filter" app:showAsAction="never" />
+                <item android:id="@id/type_first_party" android:menuCategory="system" android:orderInCategory="8" android:title="@string/title_first_party" app:showAsAction="never" />
+                <item android:id="@id/type_third_party" android:menuCategory="system" android:orderInCategory="9" android:title="@string/title_third_party" app:showAsAction="never" />
+            </group>
+        </menu>
+    </item>
+    <item android:icon="@drawable/ic_action_type_filter" android:id="@id/action_type_filter" android:menuCategory="system" android:orderInCategory="3" android:title="@string/type" app:showAsAction="always">
+        <menu>
+            <group android:id="@id/action_type_filter_group" android:checkableBehavior="single">
+                <item android:id="@id/type_all" android:checked="true" android:menuCategory="system" android:orderInCategory="2" android:title="@string/all" app:showAsAction="never" />
+                <item android:id="@id/type_webpage" android:menuCategory="system" android:orderInCategory="3" android:title="@string/action_webpage" app:showAsAction="never" />
+                <item android:id="@id/type_iframe" android:menuCategory="system" android:orderInCategory="4" android:title="@string/iframe" app:showAsAction="never" />
+                <item android:id="@id/type_popup" android:menuCategory="system" android:orderInCategory="5" android:title="@string/popup" app:showAsAction="never" />
+                <item android:id="@id/type_new_tab" android:menuCategory="system" android:orderInCategory="6" android:title="@string/action_new_tab" app:showAsAction="never" />
+                <item android:id="@id/type_download" android:menuCategory="system" android:orderInCategory="7" android:title="@string/action_download" app:showAsAction="never" />
+                <item android:id="@id/type_load_url" android:menuCategory="system" android:orderInCategory="8" android:title="@string/load_url" app:showAsAction="never" />
+                <item android:id="@id/type_js" android:menuCategory="system" android:orderInCategory="9" android:title="@string/js" app:showAsAction="never" />
+                <item android:id="@id/type_css" android:menuCategory="system" android:orderInCategory="10" android:title="@string/css" app:showAsAction="never" />
+                <item android:id="@id/type_image" android:menuCategory="system" android:orderInCategory="11" android:title="@string/image" app:showAsAction="never" />
+                <item android:id="@id/type_audio" android:menuCategory="system" android:orderInCategory="12" android:title="@string/audio" app:showAsAction="never" />
+                <item android:id="@id/type_video" android:menuCategory="system" android:orderInCategory="13" android:title="@string/video" app:showAsAction="never" />
+                <item android:id="@id/type_font" android:menuCategory="system" android:orderInCategory="14" android:title="@string/font" app:showAsAction="never" />
+                <item android:id="@id/type_ajax" android:menuCategory="system" android:orderInCategory="15" android:title="@string/ajax" app:showAsAction="never" />
+                <item android:id="@id/type_websocket" android:menuCategory="system" android:orderInCategory="16" android:title="@string/websocket" app:showAsAction="never" />
+                <item android:id="@id/type_unknown" android:menuCategory="system" android:orderInCategory="17" android:title="@string/unknown" app:showAsAction="never" />
+            </group>
+        </menu>
+    </item>
+</menu>

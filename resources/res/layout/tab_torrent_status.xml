@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:scrollbarStyle="outsideOverlay" android:paddingBottom="5.0dip" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginRight="10.0dip" android:layout_marginStart="10.0dip" android:layout_marginEnd="10.0dip">
+            <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="15.0dip" android:layout_marginRight="10.0dip" android:layout_marginBottom="15.0dip" android:layout_weight="0.5" android:layout_marginEnd="10.0dip">
+                <idm.internet.download.manager.ATextView android:textSize="18.0sp" android:textColor="?colorAccent" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/status" android:textAllCaps="true" />
+                <idm.internet.download.manager.MyTextView android:textSize="16.0sp" android:id="@id/status" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" />
+            </LinearLayout>
+            <com.rengwuxian.materialedittext.HView android:background="?layoutDivider" android:layout_width="1.0dip" android:layout_height="fill_parent" />
+            <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginTop="15.0dip" android:layout_marginBottom="15.0dip" android:layout_weight="0.5" android:layout_marginStart="10.0dip">
+                <idm.internet.download.manager.ATextView android:textSize="18.0sp" android:textColor="?colorAccent" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/speed" android:textAllCaps="true" />
+                <idm.internet.download.manager.MyTextView android:textSize="16.0sp" android:id="@id/speed" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" />
+            </LinearLayout>
+        </LinearLayout>
+        <com.rengwuxian.materialedittext.HView android:background="?layoutDivider" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginRight="10.0dip" android:layout_marginStart="10.0dip" android:layout_marginEnd="10.0dip">
+            <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="15.0dip" android:layout_marginRight="10.0dip" android:layout_marginBottom="15.0dip" android:layout_weight="0.5" android:layout_marginEnd="10.0dip">
+                <idm.internet.download.manager.ATextView android:textSize="18.0sp" android:textColor="?colorAccent" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/downloaded" android:textAllCaps="true" />
+                <idm.internet.download.manager.MyTextView android:textSize="16.0sp" android:id="@id/downloaded" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" />
+            </LinearLayout>
+            <com.rengwuxian.materialedittext.HView android:background="?layoutDivider" android:layout_width="1.0dip" android:layout_height="fill_parent" />
+            <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginTop="15.0dip" android:layout_marginBottom="15.0dip" android:layout_weight="0.5" android:layout_marginStart="10.0dip">
+                <idm.internet.download.manager.ATextView android:textSize="18.0sp" android:textColor="?colorAccent" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/uploaded" android:textAllCaps="true" />
+                <idm.internet.download.manager.MyTextView android:textSize="16.0sp" android:id="@id/uploaded" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" />
+            </LinearLayout>
+        </LinearLayout>
+        <com.rengwuxian.materialedittext.HView android:background="?layoutDivider" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginRight="10.0dip" android:layout_marginStart="10.0dip" android:layout_marginEnd="10.0dip">
+            <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="15.0dip" android:layout_marginRight="10.0dip" android:layout_marginBottom="15.0dip" android:layout_weight="0.5" android:layout_marginEnd="10.0dip">
+                <idm.internet.download.manager.ATextView android:textSize="18.0sp" android:textColor="?colorAccent" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/share_ratio" android:textAllCaps="true" />
+                <idm.internet.download.manager.MyTextView android:textSize="16.0sp" android:id="@id/share_ratio" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" />
+            </LinearLayout>
+            <com.rengwuxian.materialedittext.HView android:background="?layoutDivider" android:layout_width="1.0dip" android:layout_height="fill_parent" />
+            <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginTop="15.0dip" android:layout_marginBottom="15.0dip" android:layout_weight="0.5" android:layout_marginStart="10.0dip">
+                <idm.internet.download.manager.ATextView android:textSize="18.0sp" android:textColor="?colorAccent" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/eta" android:textAllCaps="true" />
+                <idm.internet.download.manager.MyTextView android:textSize="16.0sp" android:id="@id/eta" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" />
+            </LinearLayout>
+        </LinearLayout>
+        <com.rengwuxian.materialedittext.HView android:background="?layoutDivider" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginRight="10.0dip" android:layout_marginStart="10.0dip" android:layout_marginEnd="10.0dip">
+            <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="15.0dip" android:layout_marginRight="10.0dip" android:layout_marginBottom="15.0dip" android:layout_weight="0.5" android:layout_marginEnd="10.0dip">
+                <idm.internet.download.manager.ATextView android:textSize="18.0sp" android:textColor="?colorAccent" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/peers" android:textAllCaps="true" />
+                <idm.internet.download.manager.MyTextView android:textSize="16.0sp" android:id="@id/leechers" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" />
+            </LinearLayout>
+            <com.rengwuxian.materialedittext.HView android:background="?layoutDivider" android:layout_width="1.0dip" android:layout_height="fill_parent" />
+            <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginTop="15.0dip" android:layout_marginBottom="15.0dip" android:layout_weight="0.5" android:layout_marginStart="10.0dip">
+                <idm.internet.download.manager.ATextView android:textSize="18.0sp" android:textColor="?colorAccent" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/seeders" android:textAllCaps="true" />
+                <idm.internet.download.manager.MyTextView android:textSize="16.0sp" android:id="@id/seeders" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" />
+            </LinearLayout>
+        </LinearLayout>
+        <com.rengwuxian.materialedittext.HView android:background="?layoutDivider" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginRight="10.0dip" android:layout_marginStart="10.0dip" android:layout_marginEnd="10.0dip">
+            <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="15.0dip" android:layout_marginRight="10.0dip" android:layout_marginBottom="15.0dip" android:layout_weight="0.5" android:layout_marginEnd="10.0dip">
+                <idm.internet.download.manager.ATextView android:textSize="18.0sp" android:textColor="?colorAccent" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/active_time" android:textAllCaps="true" />
+                <idm.internet.download.manager.MyTextView android:textSize="16.0sp" android:id="@id/active_time" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" />
+            </LinearLayout>
+            <com.rengwuxian.materialedittext.HView android:background="?layoutDivider" android:layout_width="1.0dip" android:layout_height="fill_parent" />
+            <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginTop="15.0dip" android:layout_marginBottom="15.0dip" android:layout_weight="0.5" android:layout_marginStart="10.0dip">
+                <idm.internet.download.manager.ATextView android:textSize="18.0sp" android:textColor="?colorAccent" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/seeding_time" android:textAllCaps="true" />
+                <idm.internet.download.manager.MyTextView android:textSize="16.0sp" android:id="@id/seeding_time" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" />
+            </LinearLayout>
+        </LinearLayout>
+        <com.rengwuxian.materialedittext.HView android:background="?layoutDivider" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginRight="10.0dip" android:layout_marginStart="10.0dip" android:layout_marginEnd="10.0dip">
+            <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="15.0dip" android:layout_marginRight="10.0dip" android:layout_marginBottom="15.0dip" android:layout_weight="0.5" android:layout_marginEnd="10.0dip">
+                <idm.internet.download.manager.ATextView android:textSize="18.0sp" android:textColor="?colorAccent" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/availability" android:textAllCaps="true" />
+                <idm.internet.download.manager.MyTextView android:textSize="16.0sp" android:id="@id/availability" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" />
+            </LinearLayout>
+            <com.rengwuxian.materialedittext.HView android:background="?layoutDivider" android:layout_width="1.0dip" android:layout_height="fill_parent" />
+            <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginTop="15.0dip" android:layout_marginBottom="15.0dip" android:layout_weight="0.5" android:layout_marginStart="10.0dip">
+                <idm.internet.download.manager.ATextView android:textSize="18.0sp" android:textColor="?colorAccent" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/pieces" android:textAllCaps="true" />
+                <idm.internet.download.manager.MyTextView android:textSize="16.0sp" android:id="@id/pieces" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" />
+            </LinearLayout>
+        </LinearLayout>
+        <com.rengwuxian.materialedittext.HView android:background="?layoutDivider" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+    </LinearLayout>
+</ScrollView>

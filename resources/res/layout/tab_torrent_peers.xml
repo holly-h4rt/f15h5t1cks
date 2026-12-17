@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <idm.internet.download.manager.MyTextView android:textSize="16.0sp" android:textColor="@color/failureColor" android:layout_gravity="center_horizontal" android:id="@id/noRecord" android:background="?selectableItemBackground" android:padding="10.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/no_peers_connected" />
+    <com.rengwuxian.materialedittext.ERecyclerView android:scrollbarStyle="outsideOverlay" android:id="@id/list" android:paddingBottom="5.0dip" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="3.0dip" app:erv_divider="?layoutDivider" app:erv_dividerHeight="1.0dip" />
+</LinearLayout>

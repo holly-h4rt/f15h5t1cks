@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.AppBarLayout android:theme="@style/AppTheme.AppBarOverlay" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <idm.internet.download.manager.MyToolbar android:theme="@style/ActionBarThemeOverlay" android:id="@id/toolbar" android:background="?colorPrimary" android:layout_width="fill_parent" android:layout_height="?actionBarSize" app:popupTheme="?popupStyle" app:subtitleTextAppearance="@style/Toolbar.SubTitleText" app:titleTextAppearance="@style/Toolbar.TitleText" />
+    </com.google.android.material.appbar.AppBarLayout>
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior">
+        <androidx.cardview.widget.CardView android:id="@id/cvHeader" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginTop="10.0dip" android:layout_marginRight="10.0dip" android:layout_marginBottom="4.0dip" android:layout_marginStart="10.0dip" android:layout_marginEnd="10.0dip" app:cardCornerRadius="8.0dip" app:cardElevation="2.0dip">
+            <LinearLayout android:orientation="horizontal" android:id="@id/llHeader" android:padding="12.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <idm.internet.download.manager.MyTextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="?colorAccent" android:ellipsize="end" android:id="@id/tvHeaderScriptName" android:layout_width="0.0dip" android:layout_height="wrap_content" android:maxLines="1" android:singleLine="true" android:layout_weight="1.0" />
+                <idm.internet.download.manager.MyTextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="?colorAccent" android:id="@id/total_count" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginStart="10.0dip" />
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+        <idm.internet.download.manager.MyTextView android:textSize="16.0sp" android:textColor="@color/failureColor" android:gravity="center_horizontal" android:id="@id/noRecord" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="@string/no_records_found" />
+        <com.rengwuxian.materialedittext.ERecyclerView android:id="@id/list" android:paddingBottom="70.0dip" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_marginTop="5.0dip" android:layout_weight="1.0" />
+    </LinearLayout>
+    <me.zhanghai.android.materialprogressbar.MaterialProgressBar android:layout_gravity="center" android:id="@id/progressWheel" android:visibility="gone" android:layout_width="50.0dip" android:layout_height="50.0dip" android:indeterminate="true" app:mpb_progressStyle="circular" style="@style/Widget.MaterialProgressBar.ProgressBar.Small.NoPadding" />
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

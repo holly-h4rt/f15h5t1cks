@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ScrollView android:id="@id/scrollView" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+            <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_marginRight="10.0dip" android:layout_marginStart="15.0dip" android:layout_marginEnd="10.0dip">
+                <idm.internet.download.manager.MyTextView android:textSize="18.0sp" android:textColor="@color/failureColor" android:layout_gravity="center_horizontal" android:id="@id/plus_note" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="15.0dip" android:text="@string/plus_only" />
+                <idm.internet.download.manager.MyTextView android:textSize="16.0sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="@string/plus_upgrade_note" />
+                <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="15.0dip">
+                    <com.rengwuxian.materialedittext.EImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="?doneIcon" />
+                    <idm.internet.download.manager.MyTextView android:textSize="14.0sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:text="@string/remove_ads" android:layout_marginStart="10.0dip" />
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="15.0dip">
+                    <com.rengwuxian.materialedittext.EImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="?doneIcon" />
+                    <idm.internet.download.manager.MyTextView android:textSize="14.0sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:text="@string/schedule_downloads" android:layout_marginStart="10.0dip" />
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="15.0dip">
+                    <com.rengwuxian.materialedittext.EImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="?doneIcon" />
+                    <idm.internet.download.manager.MyTextView android:textSize="14.0sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:text="@string/proxy_support" android:layout_marginStart="10.0dip" />
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="15.0dip">
+                    <com.rengwuxian.materialedittext.EImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="?doneIcon" />
+                    <idm.internet.download.manager.MyTextView android:textSize="14.0sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:text="@string/upto_5_downloads" android:layout_marginStart="10.0dip" />
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="15.0dip">
+                    <com.rengwuxian.materialedittext.EImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="?doneIcon" />
+                    <idm.internet.download.manager.MyTextView android:textSize="14.0sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:text="@string/upto_16_threads" android:layout_marginStart="10.0dip" />
+                </LinearLayout>
+            </LinearLayout>
+        </ScrollView>
+        <com.rengwuxian.materialedittext.EButton android:layout_gravity="center_horizontal" android:id="@id/upgrade" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="@string/upgrade" android:textAllCaps="true" style="@style/Widget.AppCompat.Button.Colored" />
+    </LinearLayout>
+</RelativeLayout>

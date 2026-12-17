@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/dummy" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <LinearLayout android:orientation="vertical" android:id="@id/folder_list_container" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <idm.internet.download.manager.MyTextView android:textSize="13.0sp" android:id="@id/folderPath" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_weight="1.0" android:layout_marginStart="10.0dip" />
+            <carbon.widget.CheckBox android:textSize="14.0sp" android:id="@id/cbSelectAll" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="10.0dip" android:text="@string/select_all" android:layout_marginEnd="10.0dip" app:carbon_checkColor="?cbrbColor" style="@style/carbon_CheckBox" />
+        </LinearLayout>
+        <com.rengwuxian.materialedittext.EListView android:id="@id/folder_list" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="5.0dip" android:divider="?layoutDivider" android:dividerHeight="0.39999998dip" />
+    </LinearLayout>
+    <me.zhanghai.android.materialprogressbar.MaterialProgressBar android:id="@id/progressWheel" android:visibility="gone" android:layout_width="50.0dip" android:layout_height="50.0dip" android:indeterminate="true" android:layout_centerInParent="true" app:mpb_progressStyle="circular" style="@style/Widget.MaterialProgressBar.ProgressBar.Small.NoPadding" />
+</RelativeLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="activity_horizontal_margin">64.0dip</dimen>
+    <dimen name="download_counter_image_size">24.0dip</dimen>
+    <dimen name="download_counter_size">40.0dip</dimen>
+    <dimen name="download_counter_text_size_1">18.0dip</dimen>
+    <dimen name="download_counter_text_size_2">15.0dip</dimen>
+    <dimen name="download_counter_text_size_3">12.0dip</dimen>
+</resources>

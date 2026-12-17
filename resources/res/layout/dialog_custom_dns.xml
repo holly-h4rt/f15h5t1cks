@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:focusable="true" android:focusableInTouchMode="true" android:layout_width="0.0dip" android:layout_height="0.0dip" />
+    <com.rengwuxian.materialedittext.ESwitch android:id="@id/enabled" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/enable_custom_dns" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip">
+        <com.rengwuxian.materialedittext.ETextView android:textSize="14.0sp" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/type" />
+        <com.weiwangcn.betterspinner.library.material.MaterialBetterSpinner android:textSize="14.0sp" android:id="@id/type" android:longClickable="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_marginStart="15.0dip" app:met_baseColor="?editTextTextColor" />
+    </LinearLayout>
+    <com.rengwuxian.materialedittext.ESwitch android:id="@id/autoConnect" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="@string/auto_connect_custom_dns" />
+    <com.rengwuxian.materialedittext.ESwitch android:id="@id/disconnectOnExit" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="@string/disconnect_custom_dns_on_exit" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip">
+        <com.rengwuxian.materialedittext.ETextView android:textSize="14.0sp" android:textStyle="bold" android:id="@id/dnsIpv4Label" android:layout_width="70.0dip" android:layout_height="wrap_content" />
+        <com.weiwangcn.betterspinner.library.material.MaterialBetterSpinner android:textSize="14.0sp" android:id="@id/dnsIpv4" android:longClickable="false" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_weight="1.0" android:layout_marginStart="10.0dip" app:met_baseColor="?editTextTextColor" />
+        <com.rengwuxian.materialedittext.EImageView android:id="@id/dnsIpv4Select" android:layout_width="36.0dip" android:layout_height="36.0dip" android:scaleType="center" app:eiv_foreground="?selectableItemBackground" app:srcCompat="?editRegularIcon" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/dnsIpv6Layout" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip">
+        <com.rengwuxian.materialedittext.ETextView android:textSize="14.0sp" android:textStyle="bold" android:id="@id/dnsIpv6Label" android:layout_width="70.0dip" android:layout_height="wrap_content" />
+        <com.weiwangcn.betterspinner.library.material.MaterialBetterSpinner android:textSize="14.0sp" android:id="@id/dnsIpv6" android:longClickable="false" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_weight="1.0" android:layout_marginStart="10.0dip" app:met_baseColor="?editTextTextColor" />
+        <com.rengwuxian.materialedittext.EImageView android:id="@id/dnsIpv6Select" android:layout_width="36.0dip" android:layout_height="36.0dip" android:scaleType="center" app:eiv_foreground="?selectableItemBackground" app:srcCompat="?editRegularIcon" />
+    </LinearLayout>
+</LinearLayout>

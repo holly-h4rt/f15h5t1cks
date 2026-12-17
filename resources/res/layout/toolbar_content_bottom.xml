@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.anthonycr.progress.AnimatedProgressBar android:id="@id/progress_view" android:background="@android:color/transparent" android:layout_width="fill_parent" android:layout_height="2.0dip" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_marginBottom="2.0dip" android:layout_weight="1.0">
+        <FrameLayout android:gravity="center" android:id="@id/arrow_button" android:focusable="true" android:clickable="true" android:layout_width="40.0dip" android:layout_height="40.0dip" android:foreground="?actionBarItemBackground">
+            <com.rengwuxian.materialedittext.NonCustomColorImageView android:layout_gravity="center" android:id="@id/arrow" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </FrameLayout>
+        <include layout="@layout/search" />
+        <LinearLayout android:gravity="center" android:layout_gravity="center_vertical" android:orientation="horizontal" android:id="@id/shortcut_layout" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <com.rengwuxian.materialedittext.NonCustomColorImageView android:id="@id/more_menu" android:background="?selectableItemBackgroundBorderless" android:layout_width="36.0dip" android:layout_height="36.0dip" android:scaleType="center" app:srcCompat="@drawable/ic_action_more_light" />
+    </LinearLayout>
+</LinearLayout>

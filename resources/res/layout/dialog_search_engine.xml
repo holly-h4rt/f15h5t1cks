@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TableLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:stretchColumns="*" android:shrinkColumns="*"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TableRow android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.rengwuxian.materialedittext.ETextView android:focusable="true" android:focusableInTouchMode="true" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_marginRight="5.0dip" android:text="@string/title_search_engine" android:layout_marginStart="15.0dip" android:layout_marginEnd="5.0dip" />
+        <com.weiwangcn.betterspinner.library.material.MaterialBetterSpinner android:textSize="14.0sp" android:id="@id/search_engine" android:longClickable="false" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:layout_marginRight="15.0dip" android:layout_marginStart="5.0dip" android:layout_marginEnd="15.0dip" app:met_baseColor="?editTextTextColor" />
+    </TableRow>
+    <TableRow android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.rengwuxian.materialedittext.ETextView android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_marginRight="5.0dip" android:text="@string/search_suggestions" android:layout_marginStart="15.0dip" android:layout_marginEnd="5.0dip" />
+        <com.weiwangcn.betterspinner.library.material.MaterialBetterSpinner android:textSize="14.0sp" android:id="@id/search_suggestion" android:longClickable="false" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:layout_marginRight="15.0dip" android:layout_marginStart="5.0dip" android:layout_marginEnd="15.0dip" app:met_baseColor="?editTextTextColor" />
+    </TableRow>
+    <TableRow android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.rengwuxian.materialedittext.ETextView android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_marginRight="5.0dip" android:text="@string/search_by_image" android:layout_marginStart="15.0dip" android:layout_marginEnd="5.0dip" />
+        <com.weiwangcn.betterspinner.library.material.MaterialBetterSpinner android:textSize="14.0sp" android:id="@id/search_by_image" android:longClickable="false" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:layout_marginRight="15.0dip" android:layout_marginStart="5.0dip" android:layout_marginEnd="15.0dip" app:met_baseColor="?editTextTextColor" />
+    </TableRow>
+</TableLayout>

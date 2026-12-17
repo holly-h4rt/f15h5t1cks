@@ -1,0 +1,28 @@
+.class public interface abstract Lio/bidmachine/HeaderBiddingCollectParamsCallback;
+.super Ljava/lang/Object;
+.source "r8-map-id-765953e0360b6e585effbf514ab3694aedc19e4f4edd0de03ffce3cac2b58889"
+
+
+# virtual methods
+.method public abstract onCollectFail(Li/fx;)V
+    .param p1    # Li/fx;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+.end method
+
+.method public abstract onCollectFinished(Ljava/util/Map;)V
+    .param p1    # Ljava/util/Map;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/Map<",
+            "Ljava/lang/String;",
+            "Ljava/lang/String;",
+            ">;)V"
+        }
+    .end annotation
+.end method

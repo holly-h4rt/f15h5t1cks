@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="15.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.rengwuxian.materialedittext.ETextView android:textSize="16.0sp" android:textStyle="bold" android:id="@id/add_menu_item" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/add_menu_item" android:drawableLeft="?addIcon" android:drawablePadding="5.0dip" android:textAllCaps="true" android:drawableStart="?addIcon" />
+    <com.rengwuxian.materialedittext.ETextView android:textSize="16.0sp" android:textStyle="bold" android:id="@id/add_webpage_shortcut" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="@string/add_webpage_shortcut" android:drawableLeft="?addIcon" android:drawablePadding="5.0dip" android:textAllCaps="true" android:drawableStart="?addIcon" />
+</LinearLayout>

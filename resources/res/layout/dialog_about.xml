@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.rengwuxian.materialedittext.PTextView android:textSize="15.0sp" android:id="@id/message" android:scrollbars="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginTop="5.0dip" android:layout_marginRight="15.0dip" android:lineSpacingExtra="4.0dip" android:layout_marginStart="20.0dip" android:layout_marginEnd="15.0dip" />
+        <com.rengwuxian.materialedittext.HView android:background="?layoutDivider" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_marginLeft="20.0dip" android:layout_marginTop="15.0dip" android:layout_marginRight="15.0dip" android:layout_marginStart="20.0dip" android:layout_marginEnd="15.0dip" />
+        <TableLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_marginTop="10.0dip" android:layout_marginRight="10.0dip" android:stretchColumns="*" android:shrinkColumns="*" android:layout_marginStart="15.0dip" android:layout_marginEnd="10.0dip">
+            <TableRow android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <com.rengwuxian.materialedittext.PTextView android:textStyle="bold" android:id="@id/changelog" android:background="?selectableItemBackground" android:padding="5.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/changelog" app:textAllCaps="true" />
+                <com.rengwuxian.materialedittext.PTextView android:textStyle="bold" android:id="@id/privacy_policy" android:background="?selectableItemBackground" android:padding="5.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/privacy_policy" app:textAllCaps="true" />
+            </TableRow>
+            <TableRow android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dip">
+                <com.rengwuxian.materialedittext.PTextView android:textStyle="bold" android:id="@id/contact_me" android:background="?selectableItemBackground" android:padding="5.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/action_follow_me" app:textAllCaps="true" />
+                <com.rengwuxian.materialedittext.PTextView android:textStyle="bold" android:id="@id/telegram" android:background="?selectableItemBackground" android:padding="5.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/telegram_group" app:textAllCaps="true" />
+            </TableRow>
+        </TableLayout>
+        <com.rengwuxian.materialedittext.HView android:background="?layoutDivider" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_marginLeft="20.0dip" android:layout_marginTop="10.0dip" android:layout_marginRight="15.0dip" android:layout_marginStart="20.0dip" android:layout_marginEnd="15.0dip" />
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/video_header_view" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/ad_48dp" android:layout_marginEnd="@dimen/ad_12dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/main_content" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.AppBarLayout android:theme="@style/AppTheme.AppBarOverlay" android:id="@id/appbar" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <idm.internet.download.manager.MyToolbar android:theme="@style/ActionBarThemeOverlay" android:id="@id/toolbar" android:background="?colorPrimary" android:layout_width="fill_parent" android:layout_height="?actionBarSize" app:popupTheme="?popupStyle" app:subtitleTextAppearance="@style/Toolbar.SubTitleText" app:titleTextAppearance="@style/Toolbar.TitleText" />
+        <com.google.android.material.tabs.TabLayout android:id="@id/tabs" android:background="?colorPrimary" android:layout_width="fill_parent" android:layout_height="wrap_content" app:tabIndicatorColor="@color/tabIndicator" app:tabIndicatorHeight="2.0dip" app:tabMode="scrollable" app:tabSelectedTextColor="@color/white" app:tabTextColor="@color/tabNotSelected" />
+    </com.google.android.material.appbar.AppBarLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/content_layout" android:layout_width="fill_parent" android:layout_height="fill_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior">
+        <androidx.viewpager.widget.ViewPager android:id="@id/container" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" />
+        <idm.internet.download.manager.MaxHeightLinearLayout android:gravity="center" android:orientation="vertical" android:clipChildren="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxHeight="70.0dip" android:minHeight="60.0dip" app:maxHeightTablet="100.0dip">
+            <include layout="@layout/default_banner" />
+            <include layout="@layout/default_banner_new" />
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/apsBannerNew" android:background="@color/transparent" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/smaatoBannerNew" android:background="@color/transparent" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/verveBannerNew" android:background="@color/transparent" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+            <com.appodeal.ads.BannerView android:layout_gravity="center_horizontal" android:id="@id/appodealBannerView" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        </idm.internet.download.manager.MaxHeightLinearLayout>
+    </LinearLayout>
+    <me.zhanghai.android.materialprogressbar.MaterialProgressBar android:layout_gravity="center" android:id="@id/progressWheel" android:visibility="gone" android:layout_width="50.0dip" android:layout_height="50.0dip" android:indeterminate="true" app:mpb_progressStyle="circular" style="@style/Widget.MaterialProgressBar.ProgressBar.Small.NoPadding" />
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

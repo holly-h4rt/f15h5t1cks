@@ -1,0 +1,1292 @@
+.class public Landroidx/media3/ui/TrackSelectionView;
+.super Landroid/widget/LinearLayout;
+.source "r8-map-id-765953e0360b6e585effbf514ab3694aedc19e4f4edd0de03ffce3cac2b58889"
+
+
+# instance fields
+.field public final O:Landroid/widget/CheckedTextView;
+
+.field public ۦۗۗ:[[Landroid/widget/CheckedTextView;
+
+.field public ۦۗۘ:Z
+
+.field public final ۦۗۙ:Ljava/util/HashMap;
+
+.field public ۦۗۚ:Z
+
+.field public final ۦۗۛ:Li/n4;
+
+.field public final ۦۗۜ:Ljava/util/ArrayList;
+
+.field public ۦۗ۟:Z
+
+.field public ۦۗ۠:Li/gb7;
+
+.field public final ۦۗۥ:Landroid/view/LayoutInflater;
+
+.field public final ۦۗۦ:Landroid/widget/CheckedTextView;
+
+.field public final ۦۗۨ:I
+
+
+# direct methods
+.method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
+    .locals 1
+    .param p2    # Landroid/util/AttributeSet;
+        .annotation build Landroidx/annotation/Nullable;
+        .end annotation
+    .end param
+
+    const/4 v0, 0x0
+
+    .line 148
+    invoke-direct {p0, p1, p2, v0}, Landroidx/media3/ui/TrackSelectionView;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
+
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
+    .locals 6
+    .param p2    # Landroid/util/AttributeSet;
+        .annotation build Landroidx/annotation/Nullable;
+        .end annotation
+    .end param
+
+    .line 1
+    invoke-direct {p0, p1, p2, p3}, Landroid/widget/LinearLayout;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
+
+    .line 2
+    .line 3
+    .line 4
+    const/4 p2, 0x1
+
+    .line 5
+    invoke-virtual {p0, p2}, Landroid/widget/LinearLayout;->setOrientation(I)V
+
+    .line 6
+    .line 7
+    .line 8
+    const/4 p3, 0x0
+
+    .line 9
+    invoke-virtual {p0, p3}, Landroid/view/View;->setSaveFromParentEnabled(Z)V
+
+    .line 10
+    .line 11
+    .line 12
+    invoke-virtual {p1}, Landroid/content/Context;->getTheme()Landroid/content/res/Resources$Theme;
+
+    .line 13
+    .line 14
+    .line 15
+    move-result-object v0
+
+    .line 16
+    const v1, 0x101030e
+
+    .line 17
+    .line 18
+    .line 19
+    filled-new-array {v1}, [I
+
+    .line 20
+    .line 21
+    .line 22
+    move-result-object v1
+
+    .line 23
+    invoke-virtual {v0, v1}, Landroid/content/res/Resources$Theme;->obtainStyledAttributes([I)Landroid/content/res/TypedArray;
+
+    .line 24
+    .line 25
+    .line 26
+    move-result-object v0
+
+    .line 27
+    invoke-virtual {v0, p3, p3}, Landroid/content/res/TypedArray;->getResourceId(II)I
+
+    .line 28
+    .line 29
+    .line 30
+    move-result v1
+
+    .line 31
+    iput v1, p0, Landroidx/media3/ui/TrackSelectionView;->ۦۗۨ:I
+
+    .line 32
+    .line 33
+    invoke-virtual {v0}, Landroid/content/res/TypedArray;->recycle()V
+
+    .line 34
+    .line 35
+    .line 36
+    invoke-static {p1}, Landroid/view/LayoutInflater;->from(Landroid/content/Context;)Landroid/view/LayoutInflater;
+
+    .line 37
+    .line 38
+    .line 39
+    move-result-object p1
+
+    .line 40
+    iput-object p1, p0, Landroidx/media3/ui/TrackSelectionView;->ۦۗۥ:Landroid/view/LayoutInflater;
+
+    .line 41
+    .line 42
+    new-instance v0, Li/n4;
+
+    .line 43
+    .line 44
+    const/16 v2, 0x8
+
+    .line 45
+    .line 46
+    invoke-direct {v0, p0, v2}, Li/n4;-><init>(Ljava/lang/Object;I)V
+
+    .line 47
+    .line 48
+    .line 49
+    iput-object v0, p0, Landroidx/media3/ui/TrackSelectionView;->ۦۗۛ:Li/n4;
+
+    .line 50
+    .line 51
+    new-instance v3, Li/pg1;
+
+    .line 52
+    .line 53
+    invoke-virtual {p0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
+
+    .line 54
+    .line 55
+    .line 56
+    move-result-object v4
+
+    .line 57
+    invoke-direct {v3, v4}, Li/pg1;-><init>(Landroid/content/res/Resources;)V
+
+    .line 58
+    .line 59
+    .line 60
+    iput-object v3, p0, Landroidx/media3/ui/TrackSelectionView;->ۦۗ۠:Li/gb7;
+
+    .line 61
+    .line 62
+    new-instance v3, Ljava/util/ArrayList;
+
+    .line 63
+    .line 64
+    invoke-direct {v3}, Ljava/util/ArrayList;-><init>()V
+
+    .line 65
+    .line 66
+    .line 67
+    iput-object v3, p0, Landroidx/media3/ui/TrackSelectionView;->ۦۗۜ:Ljava/util/ArrayList;
+
+    .line 68
+    .line 69
+    new-instance v3, Ljava/util/HashMap;
+
+    .line 70
+    .line 71
+    invoke-direct {v3}, Ljava/util/HashMap;-><init>()V
+
+    .line 72
+    .line 73
+    .line 74
+    iput-object v3, p0, Landroidx/media3/ui/TrackSelectionView;->ۦۗۙ:Ljava/util/HashMap;
+
+    .line 75
+    .line 76
+    const v3, 0x109000f
+
+    .line 77
+    .line 78
+    .line 79
+    invoke-virtual {p1, v3, p0, p3}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;Z)Landroid/view/View;
+
+    .line 80
+    .line 81
+    .line 82
+    move-result-object v4
+
+    .line 83
+    check-cast v4, Landroid/widget/CheckedTextView;
+
+    .line 84
+    .line 85
+    iput-object v4, p0, Landroidx/media3/ui/TrackSelectionView;->O:Landroid/widget/CheckedTextView;
+
+    .line 86
+    .line 87
+    invoke-virtual {v4, v1}, Landroid/view/View;->setBackgroundResource(I)V
+
+    .line 88
+    .line 89
+    .line 90
+    sget v5, Landroidx/media3/ui/R$string;->exo_track_selection_none:I
+
+    .line 91
+    .line 92
+    invoke-virtual {v4, v5}, Landroid/widget/TextView;->setText(I)V
+
+    .line 93
+    .line 94
+    .line 95
+    invoke-virtual {v4, p3}, Landroid/view/View;->setEnabled(Z)V
+
+    .line 96
+    .line 97
+    .line 98
+    invoke-virtual {v4, p2}, Landroid/view/View;->setFocusable(Z)V
+
+    .line 99
+    .line 100
+    .line 101
+    invoke-virtual {v4, v0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+
+    .line 102
+    .line 103
+    .line 104
+    invoke-virtual {v4, v2}, Landroid/widget/CheckedTextView;->setVisibility(I)V
+
+    .line 105
+    .line 106
+    .line 107
+    invoke-virtual {p0, v4}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
+
+    .line 108
+    .line 109
+    .line 110
+    sget v2, Landroidx/media3/ui/R$layout;->exo_list_divider:I
+
+    .line 111
+    .line 112
+    invoke-virtual {p1, v2, p0, p3}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;Z)Landroid/view/View;
+
+    .line 113
+    .line 114
+    .line 115
+    move-result-object v2
+
+    .line 116
+    invoke-virtual {p0, v2}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
+
+    .line 117
+    .line 118
+    .line 119
+    invoke-virtual {p1, v3, p0, p3}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;Z)Landroid/view/View;
+
+    .line 120
+    .line 121
+    .line 122
+    move-result-object p1
+
+    .line 123
+    check-cast p1, Landroid/widget/CheckedTextView;
+
+    .line 124
+    .line 125
+    iput-object p1, p0, Landroidx/media3/ui/TrackSelectionView;->ۦۗۦ:Landroid/widget/CheckedTextView;
+
+    .line 126
+    .line 127
+    invoke-virtual {p1, v1}, Landroid/view/View;->setBackgroundResource(I)V
+
+    .line 128
+    .line 129
+    .line 130
+    sget v1, Landroidx/media3/ui/R$string;->exo_track_selection_auto:I
+
+    .line 131
+    .line 132
+    invoke-virtual {p1, v1}, Landroid/widget/TextView;->setText(I)V
+
+    .line 133
+    .line 134
+    .line 135
+    invoke-virtual {p1, p3}, Landroid/view/View;->setEnabled(Z)V
+
+    .line 136
+    .line 137
+    .line 138
+    invoke-virtual {p1, p2}, Landroid/view/View;->setFocusable(Z)V
+
+    .line 139
+    .line 140
+    .line 141
+    invoke-virtual {p1, v0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+
+    .line 142
+    .line 143
+    .line 144
+    invoke-virtual {p0, p1}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
+
+    .line 145
+    .line 146
+    .line 147
+    return-void
+.end method
+
+
+# virtual methods
+.method public getIsDisabled()Z
+    .locals 0
+
+    .line 1
+    iget-boolean p0, p0, Landroidx/media3/ui/TrackSelectionView;->ۦۗۘ:Z
+
+    .line 2
+    .line 3
+    return p0
+.end method
+
+.method public getOverrides()Ljava/util/Map;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/Map<",
+            "Li/cb7;",
+            "Li/pb7;",
+            ">;"
+        }
+    .end annotation
+
+    .line 1
+    iget-object p0, p0, Landroidx/media3/ui/TrackSelectionView;->ۦۗۙ:Ljava/util/HashMap;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public setAllowAdaptiveSelections(Z)V
+    .locals 1
+
+    .line 1
+    iget-boolean v0, p0, Landroidx/media3/ui/TrackSelectionView;->ۦۗۚ:Z
+
+    .line 2
+    .line 3
+    if-eq v0, p1, :cond_0
+
+    .line 4
+    .line 5
+    iput-boolean p1, p0, Landroidx/media3/ui/TrackSelectionView;->ۦۗۚ:Z
+
+    .line 6
+    .line 7
+    invoke-virtual {p0}, Landroidx/media3/ui/TrackSelectionView;->ۦۖۨ()V
+
+    .line 8
+    .line 9
+    .line 10
+    :cond_0
+    return-void
+.end method
+
+.method public setAllowMultipleOverrides(Z)V
+    .locals 4
+
+    .line 1
+    iget-boolean v0, p0, Landroidx/media3/ui/TrackSelectionView;->ۦۗ۟:Z
+
+    .line 2
+    .line 3
+    if-eq v0, p1, :cond_3
+
+    .line 4
+    .line 5
+    iput-boolean p1, p0, Landroidx/media3/ui/TrackSelectionView;->ۦۗ۟:Z
+
+    .line 6
+    .line 7
+    if-nez p1, :cond_2
+
+    .line 8
+    .line 9
+    iget-object p1, p0, Landroidx/media3/ui/TrackSelectionView;->ۦۗۙ:Ljava/util/HashMap;
+
+    .line 10
+    .line 11
+    invoke-virtual {p1}, Ljava/util/HashMap;->size()I
+
+    .line 12
+    .line 13
+    .line 14
+    move-result v0
+
+    .line 15
+    const/4 v1, 0x1
+
+    .line 16
+    if-le v0, v1, :cond_2
+
+    .line 17
+    .line 18
+    new-instance v0, Ljava/util/HashMap;
+
+    .line 19
+    .line 20
+    invoke-direct {v0}, Ljava/util/HashMap;-><init>()V
+
+    .line 21
+    .line 22
+    .line 23
+    const/4 v1, 0x0
+
+    .line 24
+    :goto_0
+    iget-object v2, p0, Landroidx/media3/ui/TrackSelectionView;->ۦۗۜ:Ljava/util/ArrayList;
+
+    .line 25
+    .line 26
+    invoke-virtual {v2}, Ljava/util/ArrayList;->size()I
+
+    .line 27
+    .line 28
+    .line 29
+    move-result v3
+
+    .line 30
+    if-ge v1, v3, :cond_1
+
+    .line 31
+    .line 32
+    invoke-interface {v2, v1}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    .line 33
+    .line 34
+    .line 35
+    move-result-object v2
+
+    .line 36
+    check-cast v2, Li/gc7;
+
+    .line 37
+    .line 38
+    iget-object v2, v2, Li/gc7;->ۦۖۨ:Li/cb7;
+
+    .line 39
+    .line 40
+    invoke-virtual {p1, v2}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 41
+    .line 42
+    .line 43
+    move-result-object v2
+
+    .line 44
+    check-cast v2, Li/pb7;
+
+    .line 45
+    .line 46
+    if-eqz v2, :cond_0
+
+    .line 47
+    .line 48
+    invoke-virtual {v0}, Ljava/util/HashMap;->isEmpty()Z
+
+    .line 49
+    .line 50
+    .line 51
+    move-result v3
+
+    .line 52
+    if-eqz v3, :cond_0
+
+    .line 53
+    .line 54
+    iget-object v3, v2, Li/pb7;->ۦۖ۫:Li/cb7;
+
+    .line 55
+    .line 56
+    invoke-virtual {v0, v3, v2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 57
+    .line 58
+    .line 59
+    :cond_0
+    add-int/lit8 v1, v1, 0x1
+
+    .line 60
+    .line 61
+    goto :goto_0
+
+    .line 62
+    :cond_1
+    invoke-virtual {p1}, Ljava/util/HashMap;->clear()V
+
+    .line 63
+    .line 64
+    .line 65
+    invoke-virtual {p1, v0}, Ljava/util/HashMap;->putAll(Ljava/util/Map;)V
+
+    .line 66
+    .line 67
+    .line 68
+    :cond_2
+    invoke-virtual {p0}, Landroidx/media3/ui/TrackSelectionView;->ۦۖۨ()V
+
+    .line 69
+    .line 70
+    .line 71
+    :cond_3
+    return-void
+.end method
+
+.method public setShowDisableOption(Z)V
+    .locals 0
+
+    .line 1
+    if-eqz p1, :cond_0
+
+    .line 2
+    .line 3
+    const/4 p1, 0x0
+
+    .line 4
+    goto :goto_0
+
+    .line 5
+    :cond_0
+    const/16 p1, 0x8
+
+    .line 6
+    .line 7
+    :goto_0
+    iget-object p0, p0, Landroidx/media3/ui/TrackSelectionView;->O:Landroid/widget/CheckedTextView;
+
+    .line 8
+    .line 9
+    invoke-virtual {p0, p1}, Landroid/widget/CheckedTextView;->setVisibility(I)V
+
+    .line 10
+    .line 11
+    .line 12
+    return-void
+.end method
+
+.method public setTrackNameProvider(Li/gb7;)V
+    .locals 0
+
+    .line 1
+    invoke-static {p1}, Lcom/google/common/base/Preconditions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p1
+
+    .line 5
+    check-cast p1, Li/gb7;
+
+    .line 6
+    .line 7
+    iput-object p1, p0, Landroidx/media3/ui/TrackSelectionView;->ۦۗ۠:Li/gb7;
+
+    .line 8
+    .line 9
+    invoke-virtual {p0}, Landroidx/media3/ui/TrackSelectionView;->ۦۖۨ()V
+
+    .line 10
+    .line 11
+    .line 12
+    return-void
+.end method
+
+.method public final ۦۖۨ()V
+    .locals 14
+
+    .line 1
+    invoke-virtual {p0}, Landroid/view/ViewGroup;->getChildCount()I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result v0
+
+    .line 5
+    const/4 v1, 0x1
+
+    .line 6
+    sub-int/2addr v0, v1
+
+    .line 7
+    :goto_0
+    const/4 v2, 0x3
+
+    .line 8
+    if-lt v0, v2, :cond_0
+
+    .line 9
+    .line 10
+    invoke-virtual {p0, v0}, Landroid/view/ViewGroup;->removeViewAt(I)V
+
+    .line 11
+    .line 12
+    .line 13
+    add-int/lit8 v0, v0, -0x1
+
+    .line 14
+    .line 15
+    goto :goto_0
+
+    .line 16
+    :cond_0
+    iget-object v0, p0, Landroidx/media3/ui/TrackSelectionView;->ۦۗۜ:Ljava/util/ArrayList;
+
+    .line 17
+    .line 18
+    invoke-virtual {v0}, Ljava/util/ArrayList;->isEmpty()Z
+
+    .line 19
+    .line 20
+    .line 21
+    move-result v2
+
+    .line 22
+    iget-object v3, p0, Landroidx/media3/ui/TrackSelectionView;->ۦۗۦ:Landroid/widget/CheckedTextView;
+
+    .line 23
+    .line 24
+    const/4 v4, 0x0
+
+    .line 25
+    iget-object v5, p0, Landroidx/media3/ui/TrackSelectionView;->O:Landroid/widget/CheckedTextView;
+
+    .line 26
+    .line 27
+    if-eqz v2, :cond_1
+
+    .line 28
+    .line 29
+    invoke-virtual {v5, v4}, Landroid/view/View;->setEnabled(Z)V
+
+    .line 30
+    .line 31
+    .line 32
+    invoke-virtual {v3, v4}, Landroid/view/View;->setEnabled(Z)V
+
+    .line 33
+    .line 34
+    .line 35
+    return-void
+
+    .line 36
+    :cond_1
+    invoke-virtual {v5, v1}, Landroid/view/View;->setEnabled(Z)V
+
+    .line 37
+    .line 38
+    .line 39
+    invoke-virtual {v3, v1}, Landroid/view/View;->setEnabled(Z)V
+
+    .line 40
+    .line 41
+    .line 42
+    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
+
+    .line 43
+    .line 44
+    .line 45
+    move-result v2
+
+    .line 46
+    new-array v2, v2, [[Landroid/widget/CheckedTextView;
+
+    .line 47
+    .line 48
+    iput-object v2, p0, Landroidx/media3/ui/TrackSelectionView;->ۦۗۗ:[[Landroid/widget/CheckedTextView;
+
+    .line 49
+    .line 50
+    iget-boolean v2, p0, Landroidx/media3/ui/TrackSelectionView;->ۦۗ۟:Z
+
+    .line 51
+    .line 52
+    if-eqz v2, :cond_2
+
+    .line 53
+    .line 54
+    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
+
+    .line 55
+    .line 56
+    .line 57
+    move-result v2
+
+    .line 58
+    if-le v2, v1, :cond_2
+
+    .line 59
+    .line 60
+    move v2, v1
+
+    .line 61
+    goto :goto_1
+
+    .line 62
+    :cond_2
+    move v2, v4
+
+    .line 63
+    :goto_1
+    move v3, v4
+
+    .line 64
+    :goto_2
+    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
+
+    .line 65
+    .line 66
+    .line 67
+    move-result v5
+
+    .line 68
+    if-ge v3, v5, :cond_a
+
+    .line 69
+    .line 70
+    invoke-virtual {v0, v3}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    .line 71
+    .line 72
+    .line 73
+    move-result-object v5
+
+    .line 74
+    check-cast v5, Li/gc7;
+
+    .line 75
+    .line 76
+    iget-boolean v6, p0, Landroidx/media3/ui/TrackSelectionView;->ۦۗۚ:Z
+
+    .line 77
+    .line 78
+    if-eqz v6, :cond_3
+
+    .line 79
+    .line 80
+    iget-boolean v6, v5, Li/gc7;->ۦۖ۬:Z
+
+    .line 81
+    .line 82
+    if-eqz v6, :cond_3
+
+    .line 83
+    .line 84
+    move v6, v1
+
+    .line 85
+    goto :goto_3
+
+    .line 86
+    :cond_3
+    move v6, v4
+
+    .line 87
+    :goto_3
+    iget-object v7, p0, Landroidx/media3/ui/TrackSelectionView;->ۦۗۗ:[[Landroid/widget/CheckedTextView;
+
+    .line 88
+    .line 89
+    iget v8, v5, Li/gc7;->ۦۖ۫:I
+
+    .line 90
+    .line 91
+    new-array v9, v8, [Landroid/widget/CheckedTextView;
+
+    .line 92
+    .line 93
+    aput-object v9, v7, v3
+
+    .line 94
+    .line 95
+    new-array v7, v8, [Li/yb7;
+
+    .line 96
+    .line 97
+    move v9, v4
+
+    .line 98
+    :goto_4
+    iget v10, v5, Li/gc7;->ۦۖ۫:I
+
+    .line 99
+    .line 100
+    if-ge v9, v10, :cond_4
+
+    .line 101
+    .line 102
+    new-instance v10, Li/yb7;
+
+    .line 103
+    .line 104
+    invoke-direct {v10, v5, v9}, Li/yb7;-><init>(Li/gc7;I)V
+
+    .line 105
+    .line 106
+    .line 107
+    aput-object v10, v7, v9
+
+    .line 108
+    .line 109
+    add-int/lit8 v9, v9, 0x1
+
+    .line 110
+    .line 111
+    goto :goto_4
+
+    .line 112
+    :cond_4
+    move v9, v4
+
+    .line 113
+    :goto_5
+    if-ge v9, v8, :cond_9
+
+    .line 114
+    .line 115
+    iget-object v10, p0, Landroidx/media3/ui/TrackSelectionView;->ۦۗۥ:Landroid/view/LayoutInflater;
+
+    .line 116
+    .line 117
+    if-nez v9, :cond_5
+
+    .line 118
+    .line 119
+    sget v11, Landroidx/media3/ui/R$layout;->exo_list_divider:I
+
+    .line 120
+    .line 121
+    invoke-virtual {v10, v11, p0, v4}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;Z)Landroid/view/View;
+
+    .line 122
+    .line 123
+    .line 124
+    move-result-object v11
+
+    .line 125
+    invoke-virtual {p0, v11}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
+
+    .line 126
+    .line 127
+    .line 128
+    :cond_5
+    if-nez v6, :cond_7
+
+    .line 129
+    .line 130
+    if-eqz v2, :cond_6
+
+    .line 131
+    .line 132
+    goto :goto_6
+
+    .line 133
+    :cond_6
+    const v11, 0x109000f
+
+    .line 134
+    .line 135
+    .line 136
+    goto :goto_7
+
+    .line 137
+    :cond_7
+    :goto_6
+    const v11, 0x1090010
+
+    .line 138
+    .line 139
+    .line 140
+    :goto_7
+    invoke-virtual {v10, v11, p0, v4}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;Z)Landroid/view/View;
+
+    .line 141
+    .line 142
+    .line 143
+    move-result-object v10
+
+    .line 144
+    check-cast v10, Landroid/widget/CheckedTextView;
+
+    .line 145
+    .line 146
+    iget v11, p0, Landroidx/media3/ui/TrackSelectionView;->ۦۗۨ:I
+
+    .line 147
+    .line 148
+    invoke-virtual {v10, v11}, Landroid/view/View;->setBackgroundResource(I)V
+
+    .line 149
+    .line 150
+    .line 151
+    iget-object v11, p0, Landroidx/media3/ui/TrackSelectionView;->ۦۗ۠:Li/gb7;
+
+    .line 152
+    .line 153
+    aget-object v12, v7, v9
+
+    .line 154
+    .line 155
+    iget-object v13, v12, Li/yb7;->ۦۖ۫:Li/gc7;
+
+    .line 156
+    .line 157
+    iget v12, v12, Li/yb7;->ۦۖۨ:I
+
+    .line 158
+    .line 159
+    iget-object v13, v13, Li/gc7;->ۦۖۨ:Li/cb7;
+
+    .line 160
+    .line 161
+    iget-object v13, v13, Li/cb7;->ۦۖۢ:[Landroidx/media3/common/b;
+
+    .line 162
+    .line 163
+    aget-object v12, v13, v12
+
+    .line 164
+    .line 165
+    check-cast v11, Li/pg1;
+
+    .line 166
+    .line 167
+    invoke-virtual {v11, v12}, Li/pg1;->ۦۖ۬(Landroidx/media3/common/b;)Ljava/lang/String;
+
+    .line 168
+    .line 169
+    .line 170
+    move-result-object v11
+
+    .line 171
+    invoke-virtual {v10, v11}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    .line 172
+    .line 173
+    .line 174
+    aget-object v11, v7, v9
+
+    .line 175
+    .line 176
+    invoke-virtual {v10, v11}, Landroid/view/View;->setTag(Ljava/lang/Object;)V
+
+    .line 177
+    .line 178
+    .line 179
+    invoke-virtual {v5, v9}, Li/gc7;->ۦۖ۫(I)Z
+
+    .line 180
+    .line 181
+    .line 182
+    move-result v11
+
+    .line 183
+    if-eqz v11, :cond_8
+
+    .line 184
+    .line 185
+    invoke-virtual {v10, v1}, Landroid/view/View;->setFocusable(Z)V
+
+    .line 186
+    .line 187
+    .line 188
+    iget-object v11, p0, Landroidx/media3/ui/TrackSelectionView;->ۦۗۛ:Li/n4;
+
+    .line 189
+    .line 190
+    invoke-virtual {v10, v11}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+
+    .line 191
+    .line 192
+    .line 193
+    goto :goto_8
+
+    .line 194
+    :cond_8
+    invoke-virtual {v10, v4}, Landroid/view/View;->setFocusable(Z)V
+
+    .line 195
+    .line 196
+    .line 197
+    invoke-virtual {v10, v4}, Landroid/view/View;->setEnabled(Z)V
+
+    .line 198
+    .line 199
+    .line 200
+    :goto_8
+    iget-object v11, p0, Landroidx/media3/ui/TrackSelectionView;->ۦۗۗ:[[Landroid/widget/CheckedTextView;
+
+    .line 201
+    .line 202
+    aget-object v11, v11, v3
+
+    .line 203
+    .line 204
+    aput-object v10, v11, v9
+
+    .line 205
+    .line 206
+    invoke-virtual {p0, v10}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
+
+    .line 207
+    .line 208
+    .line 209
+    add-int/lit8 v9, v9, 0x1
+
+    .line 210
+    .line 211
+    goto :goto_5
+
+    .line 212
+    :cond_9
+    add-int/lit8 v3, v3, 0x1
+
+    .line 213
+    .line 214
+    goto/16 :goto_2
+
+    .line 215
+    .line 216
+    :cond_a
+    invoke-virtual {p0}, Landroidx/media3/ui/TrackSelectionView;->ۦۖ۫()V
+
+    .line 217
+    .line 218
+    .line 219
+    return-void
+.end method
+
+.method public final ۦۖ۫()V
+    .locals 8
+
+    .line 1
+    iget-object v0, p0, Landroidx/media3/ui/TrackSelectionView;->O:Landroid/widget/CheckedTextView;
+
+    .line 2
+    .line 3
+    iget-boolean v1, p0, Landroidx/media3/ui/TrackSelectionView;->ۦۗۘ:Z
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, v1}, Landroid/widget/CheckedTextView;->setChecked(Z)V
+
+    .line 6
+    .line 7
+    .line 8
+    iget-boolean v0, p0, Landroidx/media3/ui/TrackSelectionView;->ۦۗۘ:Z
+
+    .line 9
+    .line 10
+    iget-object v1, p0, Landroidx/media3/ui/TrackSelectionView;->ۦۗۙ:Ljava/util/HashMap;
+
+    .line 11
+    .line 12
+    const/4 v2, 0x0
+
+    .line 13
+    if-nez v0, :cond_0
+
+    .line 14
+    .line 15
+    invoke-virtual {v1}, Ljava/util/HashMap;->isEmpty()Z
+
+    .line 16
+    .line 17
+    .line 18
+    move-result v0
+
+    .line 19
+    if-eqz v0, :cond_0
+
+    .line 20
+    .line 21
+    const/4 v0, 0x1
+
+    .line 22
+    goto :goto_0
+
+    .line 23
+    :cond_0
+    move v0, v2
+
+    .line 24
+    :goto_0
+    iget-object v3, p0, Landroidx/media3/ui/TrackSelectionView;->ۦۗۦ:Landroid/widget/CheckedTextView;
+
+    .line 25
+    .line 26
+    invoke-virtual {v3, v0}, Landroid/widget/CheckedTextView;->setChecked(Z)V
+
+    .line 27
+    .line 28
+    .line 29
+    move v0, v2
+
+    .line 30
+    :goto_1
+    iget-object v3, p0, Landroidx/media3/ui/TrackSelectionView;->ۦۗۗ:[[Landroid/widget/CheckedTextView;
+
+    .line 31
+    .line 32
+    array-length v3, v3
+
+    .line 33
+    if-ge v0, v3, :cond_3
+
+    .line 34
+    .line 35
+    iget-object v3, p0, Landroidx/media3/ui/TrackSelectionView;->ۦۗۜ:Ljava/util/ArrayList;
+
+    .line 36
+    .line 37
+    invoke-virtual {v3, v0}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    .line 38
+    .line 39
+    .line 40
+    move-result-object v3
+
+    .line 41
+    check-cast v3, Li/gc7;
+
+    .line 42
+    .line 43
+    iget-object v3, v3, Li/gc7;->ۦۖۨ:Li/cb7;
+
+    .line 44
+    .line 45
+    invoke-virtual {v1, v3}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 46
+    .line 47
+    .line 48
+    move-result-object v3
+
+    .line 49
+    check-cast v3, Li/pb7;
+
+    .line 50
+    .line 51
+    move v4, v2
+
+    .line 52
+    :goto_2
+    iget-object v5, p0, Landroidx/media3/ui/TrackSelectionView;->ۦۗۗ:[[Landroid/widget/CheckedTextView;
+
+    .line 53
+    .line 54
+    aget-object v5, v5, v0
+
+    .line 55
+    .line 56
+    array-length v6, v5
+
+    .line 57
+    if-ge v4, v6, :cond_2
+
+    .line 58
+    .line 59
+    if-eqz v3, :cond_1
+
+    .line 60
+    .line 61
+    aget-object v5, v5, v4
+
+    .line 62
+    .line 63
+    invoke-virtual {v5}, Landroid/view/View;->getTag()Ljava/lang/Object;
+
+    .line 64
+    .line 65
+    .line 66
+    move-result-object v5
+
+    .line 67
+    invoke-static {v5}, Lcom/google/common/base/Preconditions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 68
+    .line 69
+    .line 70
+    move-result-object v5
+
+    .line 71
+    check-cast v5, Li/yb7;
+
+    .line 72
+    .line 73
+    iget-object v6, p0, Landroidx/media3/ui/TrackSelectionView;->ۦۗۗ:[[Landroid/widget/CheckedTextView;
+
+    .line 74
+    .line 75
+    aget-object v6, v6, v0
+
+    .line 76
+    .line 77
+    aget-object v6, v6, v4
+
+    .line 78
+    .line 79
+    iget-object v7, v3, Li/pb7;->ۦۖۨ:Lcom/google/common/collect/ImmutableList;
+
+    .line 80
+    .line 81
+    iget v5, v5, Li/yb7;->ۦۖۨ:I
+
+    .line 82
+    .line 83
+    invoke-static {v5}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 84
+    .line 85
+    .line 86
+    move-result-object v5
+
+    .line 87
+    invoke-virtual {v7, v5}, Lcom/google/common/collect/ImmutableList;->contains(Ljava/lang/Object;)Z
+
+    .line 88
+    .line 89
+    .line 90
+    move-result v5
+
+    .line 91
+    invoke-virtual {v6, v5}, Landroid/widget/CheckedTextView;->setChecked(Z)V
+
+    .line 92
+    .line 93
+    .line 94
+    goto :goto_3
+
+    .line 95
+    :cond_1
+    aget-object v5, v5, v4
+
+    .line 96
+    .line 97
+    invoke-virtual {v5, v2}, Landroid/widget/CheckedTextView;->setChecked(Z)V
+
+    .line 98
+    .line 99
+    .line 100
+    :goto_3
+    add-int/lit8 v4, v4, 0x1
+
+    .line 101
+    .line 102
+    goto :goto_2
+
+    .line 103
+    :cond_2
+    add-int/lit8 v0, v0, 0x1
+
+    .line 104
+    .line 105
+    goto :goto_1
+
+    .line 106
+    :cond_3
+    return-void
+.end method

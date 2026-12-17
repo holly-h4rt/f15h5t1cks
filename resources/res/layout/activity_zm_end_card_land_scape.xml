@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/fra_container" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_above="@id/disclaimerLayout">
+            <FrameLayout android:id="@id/template_overlay" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+            <ImageView android:layout_gravity="end|bottom|center" android:id="@id/ed_ad_icon" android:visibility="gone" android:layout_width="56.0dip" android:layout_height="10.0dip" android:layout_marginBottom="@dimen/ad_4dp" android:src="@mipmap/zmaticoo_ad_icon" android:contentDescription="@null" android:layout_marginEnd="@dimen/ad_4dp" />
+            <FrameLayout android:id="@id/view_loading_container" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+            <ImageView android:layout_gravity="end" android:id="@id/ad_close" android:background="@drawable/ad_close_dra" android:padding="6.0dip" android:visibility="invisible" android:layout_width="@dimen/ad_24dp" android:layout_height="@dimen/ad_24dp" android:layout_marginTop="@dimen/ad_48dp" android:src="@mipmap/zmaticoo_ad_close" android:contentDescription="@null" android:layout_marginEnd="@dimen/ad_12dp" />
+            <include android:layout_gravity="end" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/ad_48dp" android:layout_marginEnd="@dimen/ad_12dp" layout="@layout/view_endcard_nav_button" />
+            <ImageView android:layout_gravity="end" android:id="@id/disclaimerMenu" android:background="@drawable/ad_close_dra" android:padding="2.0dip" android:visibility="gone" android:layout_width="@dimen/ad_24dp" android:layout_height="@dimen/ad_24dp" android:layout_marginTop="78.0dip" android:src="@mipmap/zmaticoo_more" android:contentDescription="@null" android:layout_marginEnd="@dimen/ad_12dp" />
+        </FrameLayout>
+        <com.zmaticoo.sdk.base.common.view.DisclaimerView android:gravity="center_horizontal" android:id="@id/disclaimerLayout" android:background="#ff332b2c" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" />
+    </RelativeLayout>
+</FrameLayout>

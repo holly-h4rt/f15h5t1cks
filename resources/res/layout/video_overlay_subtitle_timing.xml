@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="12.0dip" android:paddingEnd="12.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.rengwuxian.materialedittext.PTextView android:textSize="14.0sp" android:textColor="?menuItemTextColor" android:gravity="center" android:id="@id/video_overlay_subtitle_delay" android:background="?selectableItemBackground" android:paddingTop="8.0dip" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="40.0dip" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <Button android:id="@id/video_overlay_subtitle_earlier" android:layout_width="0.0dip" android:layout_height="wrap_content" android:minHeight="40.0dip" android:text="@string/overlay_subtitle_earlier" android:layout_weight="1.0" android:textAllCaps="false" />
+        <Button android:id="@id/video_overlay_subtitle_delay_reset" android:layout_width="0.0dip" android:layout_height="wrap_content" android:minHeight="40.0dip" android:text="@string/reset" android:layout_weight="1.0" android:textAllCaps="false" />
+        <Button android:id="@id/video_overlay_subtitle_later" android:layout_width="0.0dip" android:layout_height="wrap_content" android:minHeight="40.0dip" android:text="@string/overlay_subtitle_later" android:layout_weight="1.0" android:textAllCaps="false" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@id/action_stream" android:visible="false" android:menuCategory="system" android:orderInCategory="1" android:title="@string/action_stream" app:showAsAction="always" />
+    <item android:id="@id/action_stream_audio" android:visible="false" android:menuCategory="system" android:orderInCategory="1" android:title="@string/action_stream" app:showAsAction="always" />
+    <item android:id="@id/action_preview" android:visible="false" android:menuCategory="system" android:orderInCategory="2" android:title="@string/preview" app:showAsAction="always" />
+    <item android:id="@id/action_preview_audio" android:visible="false" android:menuCategory="system" android:orderInCategory="2" android:title="@string/preview" app:showAsAction="always" />
+    <item android:id="@id/action_download" android:menuCategory="system" android:orderInCategory="3" android:title="@string/action_download" app:showAsAction="always" />
+    <item android:id="@id/action_delete" android:menuCategory="system" android:orderInCategory="4" android:title="@string/remove_link" app:showAsAction="always" />
+    <item android:id="@id/action_copy_link" android:menuCategory="system" android:orderInCategory="5" android:title="@string/copy_download_link" app:showAsAction="always" />
+    <item android:id="@id/action_share_link" android:menuCategory="system" android:orderInCategory="6" android:title="@string/share_link" app:showAsAction="always" />
+    <item android:id="@id/action_show_link" android:menuCategory="system" android:orderInCategory="6" android:title="@string/show_download_link" app:showAsAction="always" />
+    <item android:id="@id/action_search_by_image" android:visible="false" android:menuCategory="system" android:orderInCategory="7" android:title="@string/search_by_image" app:showAsAction="always" />
+    <item android:id="@id/action_search_by_image_background" android:visible="false" android:menuCategory="system" android:orderInCategory="7" android:title="@string/search_by_image_background" app:showAsAction="always" />
+</menu>

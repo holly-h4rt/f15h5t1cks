@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.rengwuxian.materialedittext.ETextView android:focusable="true" android:focusableInTouchMode="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="120.0dip" android:text="@string/min_size" />
+        <com.rengwuxian.materialedittext.MaterialEditText android:textSize="14.0sp" android:id="@id/min_size" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:maxLength="10" android:layout_weight="1.0" android:inputType="numberDecimal" android:textCursorDrawable="@null" android:layout_marginStart="10.0dip" app:met_baseColor="?editTextTextColor" />
+        <com.weiwangcn.betterspinner.library.material.MaterialBetterSpinner android:textSize="14.0sp" android:id="@id/min_size_unit" android:longClickable="false" android:layout_width="60.0dip" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_marginStart="15.0dip" app:met_baseColor="?editTextTextColor" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.rengwuxian.materialedittext.ETextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="120.0dip" android:text="@string/max_size" />
+        <com.rengwuxian.materialedittext.MaterialEditText android:textSize="14.0sp" android:id="@id/max_size" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:maxLength="10" android:layout_weight="1.0" android:inputType="numberDecimal" android:textCursorDrawable="@null" android:layout_marginStart="10.0dip" app:met_baseColor="?editTextTextColor" />
+        <com.weiwangcn.betterspinner.library.material.MaterialBetterSpinner android:textSize="14.0sp" android:id="@id/max_size_unit" android:longClickable="false" android:layout_width="60.0dip" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_marginStart="15.0dip" app:met_baseColor="?editTextTextColor" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.rengwuxian.materialedittext.ETextView android:focusable="true" android:focusableInTouchMode="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="120.0dip" android:text="@string/min_time" />
+        <com.rengwuxian.materialedittext.MaterialEditText android:textSize="14.0sp" android:id="@id/min_time" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:maxLength="10" android:layout_weight="1.0" android:inputType="numberDecimal" android:textCursorDrawable="@null" android:layout_marginStart="10.0dip" app:met_baseColor="?editTextTextColor" />
+        <com.weiwangcn.betterspinner.library.material.MaterialBetterSpinner android:textSize="14.0sp" android:id="@id/min_time_unit" android:longClickable="false" android:layout_width="60.0dip" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_marginStart="15.0dip" app:met_baseColor="?editTextTextColor" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.rengwuxian.materialedittext.ETextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="120.0dip" android:text="@string/max_time" />
+        <com.rengwuxian.materialedittext.MaterialEditText android:textSize="14.0sp" android:id="@id/max_time" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:maxLength="10" android:layout_weight="1.0" android:inputType="numberDecimal" android:textCursorDrawable="@null" android:layout_marginStart="10.0dip" app:met_baseColor="?editTextTextColor" />
+        <com.weiwangcn.betterspinner.library.material.MaterialBetterSpinner android:textSize="14.0sp" android:id="@id/max_time_unit" android:longClickable="false" android:layout_width="60.0dip" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_marginStart="15.0dip" app:met_baseColor="?editTextTextColor" />
+    </LinearLayout>
+</LinearLayout>

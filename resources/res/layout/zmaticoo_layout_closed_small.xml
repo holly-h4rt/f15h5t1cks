@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:id="@id/bannerClosedView" android:background="#fff5f5f5" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:elevation="1.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="12.0sp" android:textColor="#ff8c8c8c" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/tv_close_title" android:layout_width="84.0dip" android:layout_height="wrap_content" android:text="@string/zmaticoo_ad_close_reason_title" android:layout_marginStart="24.0dip" android:layout_marginEnd="24.0dip" />
+    <TextView android:textSize="14.0sp" android:textColor="#ff595959" android:gravity="center" android:layout_gravity="center_vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/zmaticoo_ad_closed_tip" />
+</LinearLayout>

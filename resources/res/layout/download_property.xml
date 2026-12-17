@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_marginRight="10.0dip" android:layout_marginStart="15.0dip" android:layout_marginEnd="10.0dip">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/hashLL" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <com.rengwuxian.materialedittext.ETextView android:textSize="14.0sp" android:layout_width="75.0dip" android:layout_height="wrap_content" android:text="@string/hash" />
+            <com.rengwuxian.materialedittext.ETextView android:textSize="14.0sp" android:textStyle="bold" android:id="@id/hash" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_weight="1.0" android:layout_marginStart="15.0dip" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip">
+            <com.rengwuxian.materialedittext.ETextView android:textSize="14.0sp" android:layout_width="75.0dip" android:layout_height="wrap_content" android:text="@string/prop_name" />
+            <com.rengwuxian.materialedittext.ETextView android:textSize="14.0sp" android:textStyle="bold" android:id="@id/name" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_weight="1.0" android:layout_marginStart="15.0dip" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/pageLL" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip">
+            <com.rengwuxian.materialedittext.ETextView android:textSize="14.0sp" android:layout_width="75.0dip" android:layout_height="wrap_content" android:text="@string/download_page" />
+            <com.rengwuxian.materialedittext.ETextView android:textSize="14.0sp" android:textStyle="bold" android:id="@id/page" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_weight="1.0" android:layout_marginStart="15.0dip" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip">
+            <com.rengwuxian.materialedittext.ETextView android:textSize="14.0sp" android:layout_width="75.0dip" android:layout_height="wrap_content" android:text="@string/download_link" />
+            <com.rengwuxian.materialedittext.ETextView android:textSize="14.0sp" android:textStyle="bold" android:id="@id/url" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_weight="1.0" android:layout_marginStart="15.0dip" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip">
+            <com.rengwuxian.materialedittext.ETextView android:textSize="14.0sp" android:layout_width="75.0dip" android:layout_height="wrap_content" android:text="@string/path" />
+            <com.rengwuxian.materialedittext.ETextView android:textSize="14.0sp" android:textStyle="bold" android:id="@id/path" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_weight="1.0" android:layout_marginStart="15.0dip" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/wifiLL" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip">
+            <com.rengwuxian.materialedittext.ETextView android:textSize="14.0sp" android:layout_width="75.0dip" android:layout_height="wrap_content" android:text="@string/wifi_only" />
+            <com.rengwuxian.materialedittext.ETextView android:textSize="14.0sp" android:textStyle="bold" android:id="@id/wifi_only" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_weight="1.0" android:layout_marginStart="15.0dip" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/resumeLL" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip">
+            <com.rengwuxian.materialedittext.ETextView android:textSize="14.0sp" android:layout_width="75.0dip" android:layout_height="wrap_content" android:text="@string/resume" />
+            <com.rengwuxian.materialedittext.ETextView android:textSize="14.0sp" android:textStyle="bold" android:id="@id/resume" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_weight="1.0" android:layout_marginStart="15.0dip" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/addedByLL" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip">
+            <com.rengwuxian.materialedittext.ETextView android:textSize="14.0sp" android:layout_width="75.0dip" android:layout_height="wrap_content" android:text="@string/sdk_added_by" />
+            <com.rengwuxian.materialedittext.ETextView android:textSize="14.0sp" android:textStyle="bold" android:id="@id/addedBy" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_weight="1.0" android:layout_marginStart="15.0dip" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip">
+            <com.rengwuxian.materialedittext.ETextView android:textSize="14.0sp" android:layout_width="75.0dip" android:layout_height="wrap_content" android:text="@string/size_1" />
+            <com.rengwuxian.materialedittext.ETextView android:textSize="14.0sp" android:textStyle="bold" android:id="@id/size" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_weight="1.0" android:layout_marginStart="15.0dip" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip">
+            <com.rengwuxian.materialedittext.ETextView android:textSize="14.0sp" android:layout_width="75.0dip" android:layout_height="wrap_content" android:text="@string/finished" />
+            <com.rengwuxian.materialedittext.ETextView android:textSize="14.0sp" android:textStyle="bold" android:id="@id/finished" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_weight="1.0" android:layout_marginStart="15.0dip" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip">
+            <com.rengwuxian.materialedittext.ETextView android:textSize="14.0sp" android:id="@id/speed_label" android:layout_width="75.0dip" android:layout_height="wrap_content" android:text="@string/speed" />
+            <com.rengwuxian.materialedittext.ETextView android:textSize="14.0sp" android:textStyle="bold" android:id="@id/speed" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:text="-" android:layout_weight="1.0" android:layout_marginStart="15.0dip" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip">
+            <com.rengwuxian.materialedittext.ETextView android:textSize="14.0sp" android:layout_width="75.0dip" android:layout_height="wrap_content" android:text="@string/date_added" />
+            <com.rengwuxian.materialedittext.ETextView android:textSize="14.0sp" android:textStyle="bold" android:id="@id/date_added" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_weight="1.0" android:layout_marginStart="15.0dip" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip">
+            <com.rengwuxian.materialedittext.ETextView android:textSize="14.0sp" android:layout_width="75.0dip" android:layout_height="wrap_content" android:text="@string/active_time" />
+            <com.rengwuxian.materialedittext.ETextView android:textSize="14.0sp" android:textStyle="bold" android:id="@id/active_time" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_weight="1.0" android:layout_marginStart="15.0dip" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip">
+            <com.rengwuxian.materialedittext.ETextView android:textSize="14.0sp" android:id="@id/date_completed_label" android:layout_width="75.0dip" android:layout_height="wrap_content" android:text="@string/date_completed" />
+            <com.rengwuxian.materialedittext.ETextView android:textSize="14.0sp" android:textStyle="bold" android:id="@id/date_completed" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_weight="1.0" android:layout_marginStart="15.0dip" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip">
+            <com.rengwuxian.materialedittext.ETextView android:textSize="14.0sp" android:layout_width="75.0dip" android:layout_height="wrap_content" android:text="@string/additional_information" />
+            <com.rengwuxian.materialedittext.ETextView android:textSize="14.0sp" android:textStyle="bold" android:id="@id/additional_information" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:text="@string/loading" android:layout_weight="1.0" android:layout_marginStart="15.0dip" />
+            <TableLayout android:id="@id/additional_information_tl" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:stretchColumns="1" android:shrinkColumns="0" android:layout_weight="1.0" android:layout_marginStart="15.0dip">
+                <TableRow android:id="@id/additional_information_tr_1">
+                    <com.rengwuxian.materialedittext.ETextView android:textSize="13.0sp" android:textStyle="bold" android:id="@id/additional_information_label_1" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginEnd="10.0dip" />
+                    <com.rengwuxian.materialedittext.ETextView android:textSize="14.0sp" android:textStyle="bold" android:id="@id/additional_information_value_1" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="10.0dip" />
+                </TableRow>
+                <TableRow android:id="@id/additional_information_tr_2">
+                    <com.rengwuxian.materialedittext.ETextView android:textSize="13.0sp" android:textStyle="bold" android:id="@id/additional_information_label_2" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginEnd="10.0dip" />
+                    <com.rengwuxian.materialedittext.ETextView android:textSize="14.0sp" android:textStyle="bold" android:id="@id/additional_information_value_2" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="10.0dip" />
+                </TableRow>
+                <TableRow android:id="@id/additional_information_tr_3">
+                    <com.rengwuxian.materialedittext.ETextView android:textSize="13.0sp" android:textStyle="bold" android:id="@id/additional_information_label_3" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginEnd="10.0dip" />
+                    <com.rengwuxian.materialedittext.ETextView android:textSize="14.0sp" android:textStyle="bold" android:id="@id/additional_information_value_3" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="10.0dip" />
+                </TableRow>
+                <TableRow android:id="@id/additional_information_tr_4">
+                    <com.rengwuxian.materialedittext.ETextView android:textSize="13.0sp" android:textStyle="bold" android:id="@id/additional_information_label_4" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginEnd="10.0dip" />
+                    <com.rengwuxian.materialedittext.ETextView android:textSize="14.0sp" android:textStyle="bold" android:id="@id/additional_information_value_4" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="10.0dip" />
+                </TableRow>
+                <TableRow android:id="@id/additional_information_tr_5">
+                    <com.rengwuxian.materialedittext.ETextView android:textSize="13.0sp" android:textStyle="bold" android:id="@id/additional_information_label_5" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginEnd="10.0dip" />
+                    <com.rengwuxian.materialedittext.ETextView android:textSize="14.0sp" android:textStyle="bold" android:id="@id/additional_information_value_5" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="10.0dip" />
+                </TableRow>
+            </TableLayout>
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip">
+            <com.rengwuxian.materialedittext.ETextView android:textSize="14.0sp" android:layout_width="75.0dip" android:layout_height="wrap_content" android:text="@string/md5_checksum" />
+            <com.rengwuxian.materialedittext.EButton android:textSize="13.0sp" android:id="@id/calculateMd5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="14.0dip" android:minHeight="34.0dip" android:text="@string/calculate" android:textAllCaps="true" android:layout_marginStart="14.0dip" style="@style/Widget.AppCompat.Button.Colored" />
+            <com.rengwuxian.materialedittext.ETextView android:textSize="14.0sp" android:textStyle="bold" android:id="@id/md5" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:text="@string/calculating" android:layout_weight="1.0" android:layout_marginStart="15.0dip" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip">
+            <com.rengwuxian.materialedittext.ETextView android:textSize="14.0sp" android:id="@id/sha256_label" android:layout_width="75.0dip" android:layout_height="wrap_content" />
+            <com.rengwuxian.materialedittext.EButton android:textSize="13.0sp" android:id="@id/calculateSha256" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="14.0dip" android:minHeight="34.0dip" android:text="@string/calculate" android:textAllCaps="true" android:layout_marginStart="14.0dip" style="@style/Widget.AppCompat.Button.Colored" />
+            <com.rengwuxian.materialedittext.ETextView android:textSize="14.0sp" android:textStyle="bold" android:id="@id/sha256" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:text="@string/calculating" android:layout_weight="1.0" android:layout_marginStart="15.0dip" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

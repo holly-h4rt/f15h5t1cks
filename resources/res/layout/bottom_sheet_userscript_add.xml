@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.rengwuxian.materialedittext.MarginRelativeLayout android:id="@id/userscriptAddRoot" android:layout_width="fill_parent" android:layout_height="fill_parent" app:mrl_marginTop="56.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:id="@id/userscriptAddHeader" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/userscriptAddToolbar" android:paddingTop="5.0dip" android:paddingBottom="5.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <com.rengwuxian.materialedittext.NonCustomColorImageView android:id="@id/userscriptAddBack" android:background="?selectableItemBackgroundBorderless" android:visibility="gone" android:layout_width="40.0dip" android:layout_height="40.0dip" android:scaleType="center" android:contentDescription="@string/action_back" app:srcCompat="@drawable/ic_action_arrow_back_dark" />
+            <com.rengwuxian.materialedittext.ETextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@android:color/white" android:ellipsize="end" android:id="@id/userscriptAddTitle" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="3.0dip" android:text="@string/action" android:maxLines="1" android:layout_weight="1.0" android:layout_marginStart="3.0dip" />
+            <com.rengwuxian.materialedittext.NonCustomColorImageView android:id="@id/userscriptAddClose" android:background="?selectableItemBackgroundBorderless" android:layout_width="40.0dip" android:layout_height="40.0dip" android:layout_marginRight="3.0dip" android:scaleType="center" android:contentDescription="@string/close" android:layout_marginEnd="3.0dip" app:srcCompat="@drawable/ic_action_toolbar_close" />
+        </LinearLayout>
+    </LinearLayout>
+    <FrameLayout android:id="@id/userscriptAddContent" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_above="@id/userscriptAddActions" android:layout_below="@id/userscriptAddHeader" />
+    <LinearLayout android:orientation="vertical" android:id="@id/userscriptAddActions" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" android:elevation="8.0dip" />
+</com.rengwuxian.materialedittext.MarginRelativeLayout>

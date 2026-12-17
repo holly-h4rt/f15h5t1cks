@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="backup_days_ago">
+        <item quantity="other">%d दिन पहले</item>
+        <item quantity="one">%d दिन पहले</item>
+    </plurals>
+    <plurals name="backup_hours_ago">
+        <item quantity="other">%d घंटे पहले</item>
+        <item quantity="one">%d घंटा पहले</item>
+    </plurals>
+    <plurals name="close_x_selected_tabs">
+        <item quantity="other">%d चुने गए टैब बंद</item>
+        <item quantity="one">%d चुना गया टैब बंद</item>
+    </plurals>
+    <plurals name="delete_x_selected_items">
+        <item quantity="other">%d चुने गए आइटम डिलीट</item>
+        <item quantity="one">%d चुना गया आइटम डिलीट</item>
+    </plurals>
+    <plurals name="open_x_tabs">
+        <item quantity="other">%d टैब ओपन</item>
+        <item quantity="one">%d टैब ओपन</item>
+    </plurals>
+    <plurals name="redownload_refused">
+        <item quantity="other">%d डाउनलोड दोबारा शुरू नहीं किए जा सके। वे अभी इस्तेमाल में हैं, उनकी फ़ाइलें दूसरे डाउनलोड के साथ साझा हैं या वे सहेजे नहीं गए हैं। बाद में फिर कोशिश करें या पहले उन्हें रोकें।</item>
+        <item quantity="one">%d डाउनलोड दोबारा शुरू नहीं किया जा सका। वह अभी इस्तेमाल में है, उसकी फ़ाइल किसी दूसरे डाउनलोड के साथ साझा है या वह सहेजा नहीं गया है। बाद में फिर कोशिश करें या पहले उसे रोकें।</item>
+    </plurals>
+    <plurals name="redownload_write_failed">
+        <item quantity="other">%d डाउनलोड दोबारा सहेजे नहीं जा सके।</item>
+        <item quantity="one">%d डाउनलोड दोबारा सहेजा नहीं जा सका।</item>
+    </plurals>
+    <plurals name="x_workers">
+        <item quantity="other">%d वर्कर्स</item>
+        <item quantity="one">%d वर्कर</item>
+    </plurals>
+</resources>

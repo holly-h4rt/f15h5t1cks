@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.rengwuxian.materialedittext.MaterialEditText android:textSize="14.0sp" android:id="@id/inputToken" android:layout_width="fill_parent" android:layout_height="wrap_content" android:hint="@string/dropbox_access_token" android:inputType="text" android:textCursorDrawable="@null" app:met_baseColor="?editTextTextColor"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

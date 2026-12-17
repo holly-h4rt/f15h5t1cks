@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<idm.internet.download.manager.ProgressView android:orientation="vertical" android:id="@id/progressView" android:layout_width="200.0px" android:layout_height="36.0px"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="10.0px" android:ellipsize="middle" android:gravity="center_vertical" android:id="@id/filename" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_marginLeft="4.0px" android:layout_marginRight="4.0px" android:singleLine="true" android:layout_weight="0.5" android:layout_marginStart="4.0px" android:layout_marginEnd="4.0px" />
+    <TextView android:textSize="10.0px" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/information" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_marginLeft="4.0px" android:layout_marginRight="4.0px" android:maxLines="1" android:singleLine="true" android:layout_weight="0.5" android:layout_below="@id/filename" android:layout_marginStart="4.0px" android:layout_marginEnd="4.0px" />
+</idm.internet.download.manager.ProgressView>

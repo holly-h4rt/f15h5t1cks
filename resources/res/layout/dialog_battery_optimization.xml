@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.rengwuxian.materialedittext.ETextView android:textSize="16.0sp" android:id="@id/message" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lineSpacingExtra="4.0dip" />
+    <com.rengwuxian.materialedittext.ETextView android:textSize="14.0sp" android:textStyle="bold" android:id="@id/steps_link" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="@string/view_steps_online" android:textAllCaps="true" />
+    <carbon.widget.CheckBox android:textSize="16.0sp" android:id="@id/dont_show" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="-10.0dip" android:layout_marginTop="10.0dip" android:text="@string/dont_show_again" android:layout_marginStart="-10.0dip" app:carbon_checkColor="?cbrbColor" style="@style/carbon_CheckBox" />
+</LinearLayout>

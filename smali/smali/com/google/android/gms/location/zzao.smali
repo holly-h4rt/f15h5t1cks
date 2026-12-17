@@ -1,0 +1,74 @@
+.class Lcom/google/android/gms/location/zzao;
+.super Lcom/google/android/gms/internal/location/zzah;
+.source "r8-map-id-765953e0360b6e585effbf514ab3694aedc19e4f4edd0de03ffce3cac2b58889"
+
+
+# instance fields
+.field private final zza:Lcom/google/android/gms/tasks/TaskCompletionSource;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lcom/google/android/gms/tasks/TaskCompletionSource<",
+            "Ljava/lang/Void;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>(Lcom/google/android/gms/tasks/TaskCompletionSource;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/google/android/gms/tasks/TaskCompletionSource<",
+            "Ljava/lang/Void;",
+            ">;)V"
+        }
+    .end annotation
+
+    .line 1
+    invoke-direct {p0}, Lcom/google/android/gms/internal/location/zzah;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-object p1, p0, Lcom/google/android/gms/location/zzao;->zza:Lcom/google/android/gms/tasks/TaskCompletionSource;
+
+    .line 5
+    .line 6
+    return-void
+.end method
+
+
+# virtual methods
+.method public final zzb(Lcom/google/android/gms/internal/location/zzaa;)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p1}, Lcom/google/android/gms/internal/location/zzaa;->getStatus()Lcom/google/android/gms/common/api/Status;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p1
+
+    .line 5
+    iget-object p0, p0, Lcom/google/android/gms/location/zzao;->zza:Lcom/google/android/gms/tasks/TaskCompletionSource;
+
+    .line 6
+    .line 7
+    invoke-static {p1, p0}, Lcom/google/android/gms/common/api/internal/TaskUtil;->setResultOrApiException(Lcom/google/android/gms/common/api/Status;Lcom/google/android/gms/tasks/TaskCompletionSource;)V
+
+    .line 8
+    .line 9
+    .line 10
+    return-void
+.end method
+
+.method public zzc()V
+    .locals 0
+
+    .line 1
+    return-void
+.end method

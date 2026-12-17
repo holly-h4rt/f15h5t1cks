@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginTop="5.0dip" android:layout_marginRight="10.0dip" android:layout_marginBottom="5.0dip" android:layout_marginStart="10.0dip" android:layout_marginEnd="10.0dip" app:cardCornerRadius="10.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:padding="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.rengwuxian.materialedittext.ETextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="?android:textColorPrimary" android:ellipsize="end" android:id="@id/tvScriptName" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxLines="2" />
+        <com.rengwuxian.materialedittext.ETextView android:textSize="13.0sp" android:textColor="?android:textColorSecondary" android:ellipsize="end" android:id="@id/tvScriptDescription" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:maxLines="3" />
+        <LinearLayout android:orientation="vertical" android:id="@id/llDownloadOptions" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="15.0dip">
+            <com.rengwuxian.materialedittext.ESwitch android:textSize="14.0sp" android:textColor="?android:textColorPrimary" android:id="@id/switchAllowDownload" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/allow_download_without_confirmation" />
+            <com.rengwuxian.materialedittext.ESwitch android:textSize="14.0sp" android:textColor="?android:textColorPrimary" android:id="@id/switchShowToast" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="@string/show_toast_on_download" />
+        </LinearLayout>
+        <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip">
+            <com.rengwuxian.materialedittext.ESwitch android:id="@id/switchGrantAll" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/grant_all" android:layout_alignParentLeft="true" android:layout_centerVertical="true" android:layout_alignParentStart="true" />
+            <carbon.widget.CheckBox android:id="@id/checkboxSelectAll" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/select_all" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:layout_alignParentEnd="true" app:carbon_checkColor="?cbrbColor" style="@style/carbon_CheckBox" />
+        </RelativeLayout>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

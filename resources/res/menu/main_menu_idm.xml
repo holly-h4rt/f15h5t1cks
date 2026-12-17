@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:icon="@drawable/ic_search_toolbar" android:id="@id/action_search" android:menuCategory="system" android:orderInCategory="1" android:title="@string/search_hint" app:actionViewClass="androidx.appcompat.widget.SearchView" app:showAsAction="always|collapseActionView" />
+    <item android:icon="@drawable/ic_action_sort" android:id="@id/action_sort" android:menuCategory="system" android:orderInCategory="2" android:title="@string/sort" app:showAsAction="always">
+        <menu>
+            <group android:id="@id/action_sort_group" android:checkableBehavior="single">
+                <item android:id="@id/date_desc" android:checked="true" android:menuCategory="system" android:orderInCategory="2" android:title="@string/date_desc" app:showAsAction="never" />
+                <item android:id="@id/date_asc" android:menuCategory="system" android:orderInCategory="3" android:title="@string/date_asc" app:showAsAction="never" />
+                <item android:id="@id/name_desc" android:menuCategory="system" android:orderInCategory="4" android:title="@string/name_desc" app:showAsAction="never" />
+                <item android:id="@id/name_asc" android:menuCategory="system" android:orderInCategory="5" android:title="@string/name_asc" app:showAsAction="never" />
+                <item android:id="@id/size_desc" android:menuCategory="system" android:orderInCategory="6" android:title="@string/size_desc" app:showAsAction="never" />
+                <item android:id="@id/size_asc" android:menuCategory="system" android:orderInCategory="7" android:title="@string/size_asc" app:showAsAction="never" />
+                <item android:id="@id/custom" android:menuCategory="system" android:orderInCategory="8" android:title="@string/agent_custom" app:showAsAction="never" />
+            </group>
+        </menu>
+    </item>
+    <item android:icon="@drawable/ic_action_browser" android:id="@id/action_open_browser" android:menuCategory="system" android:orderInCategory="7" android:title="@string/browser" app:showAsAction="always" />
+    <item android:icon="@drawable/ic_action_magnet" android:id="@id/action_add_torrent" android:menuCategory="system" android:orderInCategory="8" android:title="@string/add_torrent" app:showAsAction="always" />
+    <item android:id="@id/action_action" android:menuCategory="system" android:orderInCategory="9" android:title="@string/action" app:showAsAction="never">
+        <menu>
+            <item android:id="@id/action_start_all" android:menuCategory="system" android:orderInCategory="1" android:title="@string/start_all" app:showAsAction="never" />
+            <item android:id="@id/action_pause_all" android:menuCategory="system" android:orderInCategory="2" android:title="@string/pause_all" app:showAsAction="never" />
+            <item android:id="@id/action_select_all" android:menuCategory="system" android:orderInCategory="3" android:title="@string/select_all" app:showAsAction="never" />
+            <item android:id="@id/action_remove_all" android:menuCategory="system" android:orderInCategory="4" android:title="@string/remove_all" app:showAsAction="never" />
+            <item android:id="@id/action_remove_all_finished" android:menuCategory="system" android:orderInCategory="5" android:title="@string/remove_all_finished" app:showAsAction="never" />
+            <item android:id="@id/action_remove_part_files" android:menuCategory="system" android:orderInCategory="6" android:title="@string/remove_left_over_part_files" app:showAsAction="never" />
+            <item android:id="@id/action_import_download" android:menuCategory="system" android:orderInCategory="7" android:title="@string/import_idm_download_format" app:showAsAction="never" />
+        </menu>
+    </item>
+    <item android:id="@id/action_other_stuffs" android:menuCategory="system" android:orderInCategory="10" android:title="@string/other_stuffs" app:showAsAction="never">
+        <menu>
+            <item android:id="@id/action_preview" android:menuCategory="system" android:orderInCategory="2" android:title="@string/preview_video" app:showAsAction="never" />
+            <item android:id="@id/action_batch_download" android:menuCategory="system" android:orderInCategory="3" android:title="@string/batch_download" app:showAsAction="never" />
+            <item android:id="@id/action_export_links" android:menuCategory="system" android:orderInCategory="6" android:title="@string/export_download_links" app:showAsAction="never" />
+            <item android:id="@id/action_clear_notification" android:menuCategory="system" android:orderInCategory="7" android:title="@string/clear_inactive_notifications" app:showAsAction="never" />
+            <item android:id="@id/action_view_saved_passwords" android:menuCategory="system" android:orderInCategory="8" android:title="@string/password_manager" app:showAsAction="never" />
+            <item android:id="@id/action_domain_part_limit" android:menuCategory="system" android:orderInCategory="9" android:title="@string/limit_number_of_part_for_domains" app:showAsAction="never" />
+            <item android:id="@id/action_website_limit" android:menuCategory="system" android:orderInCategory="10" android:title="@string/website_concurrent_limit" app:showAsAction="never" />
+            <item android:id="@id/action_storage_info" android:menuCategory="system" android:orderInCategory="11" android:title="@string/storage_info" app:showAsAction="never" />
+            <item android:id="@id/action_capture_app_log" android:menuCategory="system" android:orderInCategory="12" android:title="@string/capture_app_log" app:showAsAction="never" />
+            <item android:id="@id/action_clear_data" android:menuCategory="system" android:orderInCategory="13" android:title="@string/clear_idm_data" app:showAsAction="never" />
+        </menu>
+    </item>
+    <item android:id="@id/action_download_theme" android:menuCategory="system" android:orderInCategory="11" android:title="@string/download_theme" app:showAsAction="never" />
+    <item android:id="@id/action_change_download_location" android:menuCategory="system" android:orderInCategory="12" android:title="@string/download" app:showAsAction="never" />
+    <item android:id="@id/action_manage_adblocker" android:menuCategory="system" android:orderInCategory="13" android:title="@string/manage_adblock_hosts_and_filters" app:showAsAction="never" />
+    <item android:id="@id/action_grabber" android:menuCategory="system" android:orderInCategory="14" android:title="@string/grabber" app:showAsAction="never" />
+    <item android:id="@id/action_update_app" android:visible="false" android:menuCategory="system" android:orderInCategory="17" android:title="@string/update_app" app:showAsAction="never" />
+    <item android:id="@id/action_disable_battery_optimization" android:visible="false" android:menuCategory="system" android:orderInCategory="18" android:title="@string/disable_battery_optimization" app:showAsAction="never" />
+    <item android:id="@id/action_data_usage_limit" android:visible="false" android:menuCategory="system" android:orderInCategory="19" android:title="@string/data_usage_limit" app:showAsAction="never" />
+    <item android:id="@id/action_settings_search" android:menuCategory="system" android:orderInCategory="20" android:title="@string/settings_search" app:showAsAction="never" />
+    <item android:id="@id/action_help" android:menuCategory="system" android:orderInCategory="21" android:title="@string/help" app:showAsAction="never">
+        <menu>
+            <item android:id="@id/action_faq" android:menuCategory="system" android:orderInCategory="1" android:title="@string/faqs" app:showAsAction="never" />
+            <item android:id="@id/action_tutorial" android:menuCategory="system" android:orderInCategory="2" android:title="@string/watch_tutorial" app:showAsAction="never" />
+            <item android:id="@id/action_scheduler_not_working" android:menuCategory="system" android:orderInCategory="3" android:title="@string/scheduler_not_working" app:showAsAction="never" />
+            <item android:id="@id/action_suggestion" android:menuCategory="system" android:orderInCategory="4" android:title="@string/fix_background_download_issue" app:showAsAction="never" />
+        </menu>
+    </item>
+    <item android:id="@id/action_backup_restore" android:menuCategory="system" android:orderInCategory="21" android:title="@string/backup_and_restore" app:showAsAction="never" />
+    <item android:id="@id/action_save_tokens" android:visible="false" android:menuCategory="system" android:orderInCategory="22" android:title="@string/save_tokens" app:showAsAction="never" />
+    <item android:id="@id/action_give_folder_permission" android:visible="false" android:menuCategory="system" android:orderInCategory="23" android:title="@string/give_folder_permission" app:showAsAction="never" />
+    <item android:id="@id/action_export_settings" android:visible="false" android:menuCategory="system" android:orderInCategory="24" android:title="@string/export_data" app:showAsAction="never" />
+    <item android:id="@id/action_import_settings" android:visible="false" android:menuCategory="system" android:orderInCategory="25" android:title="@string/import_data" app:showAsAction="never" />
+    <item android:id="@id/action_manage_tabs" android:menuCategory="system" android:orderInCategory="26" android:title="@string/manage_open_tabs" app:showAsAction="never" />
+    <item android:id="@id/action_submit_feedback" android:menuCategory="system" android:orderInCategory="27" android:title="@string/submit_feedback_issue" app:showAsAction="never" />
+    <item android:id="@id/action_reddit" android:visible="false" android:menuCategory="system" android:orderInCategory="28" android:title="@string/join_reddit_community" app:showAsAction="never" />
+    <item android:id="@id/action_about" android:menuCategory="system" android:orderInCategory="29" android:title="@string/settings_about" app:showAsAction="never" />
+    <item android:icon="@drawable/ic_toolbar_action_resume" android:id="@id/action_resume" android:menuCategory="system" android:orderInCategory="28" android:title="@string/resume" app:showAsAction="always" />
+    <item android:icon="@drawable/ic_action_remove" android:id="@id/action_remove" android:menuCategory="system" android:orderInCategory="29" android:title="@string/remove" app:showAsAction="always" />
+    <item android:icon="@drawable/ic_stat_move_up" android:id="@id/action_up" android:menuCategory="system" android:orderInCategory="30" android:title="@string/move_up" app:showAsAction="always" />
+    <item android:icon="@drawable/ic_stat_move_down" android:id="@id/action_down" android:menuCategory="system" android:orderInCategory="31" android:title="@string/move_down" app:showAsAction="always" />
+    <item android:id="@id/action_select_all_2" android:visible="false" android:menuCategory="system" android:orderInCategory="32" android:title="@string/select_all" app:showAsAction="never" />
+    <item android:id="@id/action_decrypt" android:visible="false" android:menuCategory="system" android:orderInCategory="33" android:title="@string/decrypt_file" app:showAsAction="never" />
+    <item android:id="@id/action_merge" android:visible="false" android:menuCategory="system" android:orderInCategory="34" android:title="@string/merge_file" app:showAsAction="never" />
+    <item android:id="@id/action_merge_phone_storage" android:visible="false" android:menuCategory="system" android:orderInCategory="35" app:showAsAction="never" />
+    <item android:id="@id/action_force_merge" android:visible="false" android:menuCategory="system" android:orderInCategory="36" android:title="@string/force_file_merge" app:showAsAction="never" />
+    <item android:id="@id/action_merge_audio_video" android:visible="false" android:menuCategory="system" android:orderInCategory="36" android:title="@string/av_merge_audio_video" app:showAsAction="never" />
+    <item android:id="@id/action_open" android:visible="false" android:menuCategory="system" android:orderInCategory="37" android:title="@string/action_open" app:showAsAction="never" />
+    <item android:id="@id/action_multi_play" android:visible="false" android:menuCategory="system" android:orderInCategory="37" android:title="@string/multi_play" app:showAsAction="never" />
+    <item android:id="@id/action_share" android:visible="false" android:menuCategory="system" android:orderInCategory="38" android:title="@string/action_share" app:showAsAction="never" />
+    <item android:id="@id/action_companion_safeshow" android:visible="false" android:menuCategory="system" android:orderInCategory="38" app:showAsAction="never" />
+    <item android:id="@id/action_companion_share" android:visible="false" android:menuCategory="system" android:orderInCategory="38" app:showAsAction="never" />
+    <item android:id="@id/action_open_folder" android:visible="false" android:menuCategory="system" android:orderInCategory="39" android:title="@string/open_folder" app:showAsAction="never" />
+    <item android:id="@id/action_seed" android:visible="false" android:menuCategory="system" android:orderInCategory="40" android:title="@string/seed" app:showAsAction="never" />
+    <item android:id="@id/action_view_torrent_details" android:visible="false" android:menuCategory="system" android:orderInCategory="41" android:title="@string/torrent_details" app:showAsAction="never" />
+    <item android:id="@id/action_force_recheck" android:visible="false" android:menuCategory="system" android:orderInCategory="42" android:title="@string/force_recheck" app:showAsAction="never" />
+    <item android:id="@id/action_force_start" android:visible="false" android:menuCategory="system" android:orderInCategory="43" android:title="@string/force_start" app:showAsAction="never" />
+    <item android:id="@id/action_login" android:visible="false" android:menuCategory="system" android:orderInCategory="44" app:showAsAction="never" />
+    <item android:id="@id/action_register" android:visible="false" android:menuCategory="system" android:orderInCategory="45" app:showAsAction="never" />
+    <item android:id="@id/action_refresh" android:menuCategory="system" android:orderInCategory="46" android:title="@string/refresh_link" app:showAsAction="never" />
+    <item android:id="@id/action_refresh_browser" android:menuCategory="system" android:orderInCategory="47" android:title="@string/refresh_link_browser" app:showAsAction="never" />
+    <item android:id="@id/action_update_referrer" android:menuCategory="system" android:orderInCategory="48" android:title="@string/update_referrer_page_link" app:showAsAction="never" />
+    <item android:id="@id/action_add_scheduler" android:visible="false" android:menuCategory="system" android:orderInCategory="49" android:title="@string/add_scheduler" app:showAsAction="never" />
+    <item android:id="@id/action_remove_scheduler" android:visible="false" android:menuCategory="system" android:orderInCategory="50" android:title="@string/remove_scheduler" app:showAsAction="never" />
+    <item android:id="@id/action_change_settings" android:menuCategory="system" android:orderInCategory="51" android:title="@string/change_settings" app:showAsAction="never" />
+    <item android:id="@id/action_redownload" android:menuCategory="system" android:orderInCategory="52" android:title="@string/redownload" app:showAsAction="never" />
+    <item android:id="@id/action_redownload_additional" android:menuCategory="system" android:orderInCategory="53" android:title="@string/redownload_additional_options" app:showAsAction="never" />
+    <item android:id="@id/action_copy_url" android:menuCategory="system" android:orderInCategory="54" android:title="@string/copy_download_link" app:showAsAction="never" />
+    <item android:id="@id/action_copy_url_and_file_name" android:menuCategory="system" android:orderInCategory="55" android:title="@string/copy_download_link" app:showAsAction="never" />
+    <item android:id="@id/action_export_download" android:menuCategory="system" android:orderInCategory="56" android:title="@string/export_download" app:showAsAction="never" />
+    <item android:id="@id/action_copy_move_rename" android:menuCategory="system" android:orderInCategory="57" android:title="@string/copy_move_rename" app:showAsAction="never" />
+    <item android:id="@id/action_update_decryption_key" android:visible="false" android:menuCategory="system" android:orderInCategory="58" android:title="@string/update_decryption_key" app:showAsAction="never" />
+    <item android:id="@id/action_properties" android:menuCategory="system" android:orderInCategory="59" android:title="@string/properties" app:showAsAction="never" />
+</menu>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@id/action_decrypt" android:visible="false" android:menuCategory="system" android:orderInCategory="1" android:title="@string/decrypt_file" app:showAsAction="always" />
+    <item android:id="@id/action_merge" android:visible="false" android:menuCategory="system" android:orderInCategory="2" android:title="@string/merge_file" app:showAsAction="always" />
+    <item android:id="@id/action_merge_phone_storage" android:visible="false" android:menuCategory="system" android:orderInCategory="3" app:showAsAction="never" />
+    <item android:id="@id/action_force_merge" android:visible="false" android:menuCategory="system" android:orderInCategory="4" android:title="@string/force_file_merge" app:showAsAction="never" />
+    <item android:id="@id/action_open" android:visible="false" android:menuCategory="system" android:orderInCategory="5" android:title="@string/action_open" app:showAsAction="always" />
+    <item android:id="@id/action_share" android:visible="false" android:menuCategory="system" android:orderInCategory="6" android:title="@string/action_share" app:showAsAction="always" />
+    <item android:id="@id/action_companion_safeshow" android:visible="false" android:menuCategory="system" android:orderInCategory="6" app:showAsAction="never" />
+    <item android:id="@id/action_companion_share" android:visible="false" android:menuCategory="system" android:orderInCategory="6" app:showAsAction="never" />
+    <item android:id="@id/action_open_folder" android:menuCategory="system" android:orderInCategory="7" android:title="@string/open_folder" app:showAsAction="never" />
+    <item android:id="@id/action_seed" android:visible="false" android:menuCategory="system" android:orderInCategory="8" android:title="@string/seed" app:showAsAction="always" />
+    <item android:id="@id/action_view_torrent_details" android:visible="false" android:menuCategory="system" android:orderInCategory="9" android:title="@string/torrent_details" app:showAsAction="always" />
+    <item android:id="@id/action_resume" android:menuCategory="system" android:orderInCategory="10" android:title="@string/resume" app:showAsAction="always" />
+    <item android:id="@id/action_force_recheck" android:visible="false" android:menuCategory="system" android:orderInCategory="11" android:title="@string/force_recheck" app:showAsAction="never" />
+    <item android:id="@id/action_force_start" android:visible="false" android:menuCategory="system" android:orderInCategory="12" android:title="@string/force_start" app:showAsAction="always" />
+    <item android:id="@id/action_login" android:visible="false" android:menuCategory="system" android:orderInCategory="13" app:showAsAction="always" />
+    <item android:id="@id/action_register" android:visible="false" android:menuCategory="system" android:orderInCategory="14" app:showAsAction="always" />
+    <item android:id="@id/action_refresh" android:menuCategory="system" android:orderInCategory="15" android:title="@string/refresh_link" app:showAsAction="always" />
+    <item android:id="@id/action_refresh_browser" android:visible="false" android:menuCategory="system" android:orderInCategory="16" android:title="@string/refresh_link_browser" app:showAsAction="always" />
+    <item android:id="@id/action_update_referrer" android:menuCategory="system" android:orderInCategory="17" android:title="@string/update_referrer_page_link" app:showAsAction="always" />
+    <item android:id="@id/action_add_scheduler" android:visible="false" android:menuCategory="system" android:orderInCategory="18" android:title="@string/add_scheduler" app:showAsAction="always" />
+    <item android:id="@id/action_remove_scheduler" android:visible="false" android:menuCategory="system" android:orderInCategory="19" android:title="@string/remove_scheduler" app:showAsAction="always" />
+    <item android:id="@id/action_change_settings" android:visible="false" android:menuCategory="system" android:orderInCategory="20" android:title="@string/change_settings" app:showAsAction="always" />
+    <item android:id="@id/action_redownload" android:menuCategory="system" android:orderInCategory="21" android:title="@string/redownload" app:showAsAction="always" />
+    <item android:id="@id/action_redownload_additional" android:menuCategory="system" android:orderInCategory="22" android:title="@string/redownload_additional_options" app:showAsAction="always" />
+    <item android:id="@id/action_remove" android:menuCategory="system" android:orderInCategory="23" android:title="@string/remove" app:showAsAction="always" />
+    <item android:id="@id/action_copy_url" android:menuCategory="system" android:orderInCategory="24" android:title="@string/copy_download_link" app:showAsAction="always" />
+    <item android:id="@id/action_export_download" android:visible="false" android:menuCategory="system" android:orderInCategory="25" android:title="@string/export_download" app:showAsAction="never" />
+    <item android:id="@id/action_copy_move_rename" android:visible="false" android:menuCategory="system" android:orderInCategory="26" android:title="@string/copy_move_rename" app:showAsAction="always" />
+    <item android:id="@id/action_update_decryption_key" android:visible="false" android:menuCategory="system" android:orderInCategory="27" android:title="@string/update_decryption_key" app:showAsAction="always" />
+    <item android:id="@id/action_properties" android:menuCategory="system" android:orderInCategory="28" android:title="@string/properties" app:showAsAction="always" />
+</menu>

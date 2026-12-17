@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_marginRight="10.0dip" android:layout_marginStart="15.0dip" android:layout_marginEnd="10.0dip">
+        <com.rengwuxian.materialedittext.ETextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/icon" />
+        <com.rengwuxian.materialedittext.NonCustomColorImageView android:id="@id/icon" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginLeft="20.0dip" android:scaleType="center" android:layout_marginStart="20.0dip" />
+        <View android:layout_width="0.0dip" android:layout_height="1.0dip" android:layout_weight="1.0" />
+        <com.rengwuxian.materialedittext.EImageView android:id="@id/action_edit" android:background="?selectableItemBackgroundBorderless" android:layout_width="36.0dip" android:layout_height="36.0dip" android:scaleType="center" app:srcCompat="?editIcon" />
+        <com.rengwuxian.materialedittext.EImageView android:id="@id/action_reset" android:background="?selectableItemBackgroundBorderless" android:layout_width="36.0dip" android:layout_height="36.0dip" android:scaleType="center" app:srcCompat="?closeIconIdm" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/urlLL" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_marginRight="15.0dip" android:layout_marginStart="15.0dip" android:layout_marginEnd="15.0dip">
+        <com.rengwuxian.materialedittext.ETextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/hint_url" />
+        <com.rengwuxian.materialedittext.MaterialEditText android:textSize="14.0sp" android:id="@id/url" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_weight="1.0" android:inputType="textUri" android:textCursorDrawable="@null" android:layout_marginStart="15.0dip" app:met_baseColor="?editTextTextColor" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_marginRight="15.0dip" android:layout_marginStart="15.0dip" android:layout_marginEnd="15.0dip">
+        <com.rengwuxian.materialedittext.ETextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/label" />
+        <com.rengwuxian.materialedittext.MaterialEditText android:textSize="14.0sp" android:id="@id/label" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_weight="1.0" android:textCursorDrawable="@null" android:layout_marginStart="15.0dip" app:met_baseColor="?editTextTextColor" />
+    </LinearLayout>
+    <carbon.widget.CheckBox android:id="@id/open_url_new_tab" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:layout_marginTop="5.0dip" android:text="@string/dialog_open_new_tab" android:layout_marginStart="5.0dip" app:carbon_checkColor="?cbrbColor" style="@style/carbon_CheckBox" />
+    <carbon.widget.CheckBox android:id="@id/applyColor" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:layout_marginTop="5.0dip" android:text="@string/apply_icon_color_custom_icon" android:layout_marginStart="5.0dip" app:carbon_checkColor="?cbrbColor" style="@style/carbon_CheckBox" />
+</LinearLayout>

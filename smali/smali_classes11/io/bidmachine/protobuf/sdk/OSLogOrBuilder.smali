@@ -1,0 +1,46 @@
+.class public interface abstract Lio/bidmachine/protobuf/sdk/OSLogOrBuilder;
+.super Ljava/lang/Object;
+.source "r8-map-id-765953e0360b6e585effbf514ab3694aedc19e4f4edd0de03ffce3cac2b58889"
+
+# interfaces
+.implements Lcom/explorestack/protobuf/MessageOrBuilder;
+
+
+# virtual methods
+.method public abstract synthetic getDefaultInstanceForType()Lcom/explorestack/protobuf/MessageLite;
+.end method
+
+.method public abstract getRecords(I)Lio/bidmachine/protobuf/sdk/OSLog$Record;
+.end method
+
+.method public abstract getRecordsCount()I
+.end method
+
+.method public abstract getRecordsList()Ljava/util/List;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/List<",
+            "Lio/bidmachine/protobuf/sdk/OSLog$Record;",
+            ">;"
+        }
+    .end annotation
+.end method
+
+.method public abstract getRecordsOrBuilder(I)Lio/bidmachine/protobuf/sdk/OSLog$RecordOrBuilder;
+.end method
+
+.method public abstract getRecordsOrBuilderList()Ljava/util/List;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/List<",
+            "+",
+            "Lio/bidmachine/protobuf/sdk/OSLog$RecordOrBuilder;",
+            ">;"
+        }
+    .end annotation
+.end method
+
+.method public abstract synthetic isInitialized()Z
+.end method

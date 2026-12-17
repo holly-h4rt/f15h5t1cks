@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/dummy" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <com.rengwuxian.materialedittext.MaterialEditText android:textSize="14.0sp" android:id="@id/search" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginRight="10.0dip" android:hint="@string/hint_search" android:textCursorDrawable="@null" android:layout_marginStart="10.0dip" android:layout_marginEnd="10.0dip" app:met_baseColor="?editTextTextColor" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/list" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:divider="@null" android:dividerHeight="0.0dip" android:layout_below="@id/search" android:overScrollMode="ifContentScrolls" />
+    <com.rengwuxian.materialedittext.EMaterialProgressBar android:id="@id/loading" android:layout_width="32.0dip" android:layout_height="32.0dip" android:indeterminate="true" android:layout_centerInParent="true" app:mpb_progressStyle="circular" app:mpb_useIntrinsicPadding="false" style="@style/Widget.MaterialProgressBar.ProgressBar.Small.NoPadding" />
+</RelativeLayout>

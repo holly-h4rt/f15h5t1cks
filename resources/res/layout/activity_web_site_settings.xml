@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <idm.internet.download.manager.MyToolbar android:theme="@style/ActionBarThemeOverlay" android:id="@id/toolbar" android:background="?colorPrimary" android:layout_width="fill_parent" android:layout_height="?actionBarSize" app:popupTheme="?popupStyle" app:subtitleTextAppearance="@style/Toolbar.SubTitleText" app:titleTextAppearance="@style/Toolbar.TitleText" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="8.0dip">
+        <carbon.widget.CheckBox android:textAppearance="?android:textAppearanceMedium" android:textSize="16.0sp" android:textColor="?android:textColorPrimary" android:id="@id/use4Subdomain" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/use_subdomains_aswell" android:layout_weight="1.0" app:carbon_checkColor="?cbrbColor" style="@style/carbon_CheckBox" />
+        <com.rengwuxian.materialedittext.EButton android:textSize="13.0sp" android:id="@id/reset" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:minHeight="34.0dip" android:text="@string/reset" android:textAllCaps="true" android:layout_marginStart="10.0dip" style="@style/Widget.AppCompat.Button.Colored" />
+    </LinearLayout>
+    <com.rengwuxian.materialedittext.HView android:background="?layoutDivider" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+    <idm.internet.download.manager.MyTextView android:textSize="16.0sp" android:textColor="@color/failureColor" android:layout_gravity="center_horizontal" android:id="@id/noRecord" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="@string/no_records_found" />
+    <com.rengwuxian.materialedittext.ERecyclerView android:id="@id/list" android:layout_width="fill_parent" android:layout_height="wrap_content" app:erv_divider="?layoutDivider" app:erv_dividerHeight="0.39999998dip" />
+</LinearLayout>

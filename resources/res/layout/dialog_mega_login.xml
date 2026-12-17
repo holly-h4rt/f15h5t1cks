@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/previewLayout" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.rengwuxian.materialedittext.ETextView android:textSize="18.0sp" android:gravity="center" android:id="@id/mega_login_note" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginTop="10.0dip" android:layout_marginRight="10.0dip" android:layout_marginStart="10.0dip" android:layout_marginEnd="10.0dip" />
+    <com.rengwuxian.materialedittext.EButton android:textSize="12.0sp" android:layout_gravity="center_horizontal" android:id="@id/set_token_manually" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="36.0dip" android:text="@string/set_token_manually" android:textAllCaps="true" style="@style/Widget.AppCompat.Button.Colored" />
+    <com.rengwuxian.materialedittext.HView android:background="?layoutDivider" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <acr.browser.lightning.view.ThemedWebView android:id="@id/preview" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <me.zhanghai.android.materialprogressbar.MaterialProgressBar android:layout_gravity="center" android:id="@id/progressWheel" android:visibility="gone" android:layout_width="40.0dip" android:layout_height="40.0dip" android:layout_marginTop="10.0dip" android:indeterminate="true" android:layout_centerInParent="true" app:mpb_progressStyle="circular" style="@style/Widget.MaterialProgressBar.ProgressBar.Small.NoPadding" />
+    </RelativeLayout>
+</LinearLayout>

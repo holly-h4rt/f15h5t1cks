@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:fitsSystemWindows="true" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.AppBarLayout android:theme="@style/AppTheme.AppBarOverlay" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <idm.internet.download.manager.MyToolbar android:theme="@style/ActionBarThemeOverlay" android:id="@id/toolbar" android:background="?colorPrimary" android:layout_width="fill_parent" android:layout_height="?actionBarSize" app:popupTheme="?popupStyle" app:subtitleTextAppearance="@style/Toolbar.SubTitleText" app:titleTextAppearance="@style/Toolbar.TitleText" />
+    </com.google.android.material.appbar.AppBarLayout>
+    <RelativeLayout android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="fill_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior">
+        <LinearLayout android:orientation="vertical" android:id="@id/folder_list_container" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <com.rengwuxian.materialedittext.ETextView android:textSize="13.0sp" android:textColor="@color/white" android:id="@id/note_info" android:background="@color/failureColor" android:padding="10.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+            <com.rengwuxian.materialedittext.ETextView android:textSize="18.0sp" android:id="@id/folderPath" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginTop="10.0dip" android:layout_marginStart="10.0dip" />
+            <com.rengwuxian.materialedittext.EListView android:id="@id/folder_list" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="10.0dip" android:divider="?layoutDivider" android:dividerHeight="0.39999998dip" />
+        </LinearLayout>
+        <idm.internet.download.manager.EFloatingActionButton android:id="@id/fab" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="8.0dip" android:layout_marginBottom="8.0dip" android:src="@drawable/ic_action_done" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" android:layout_marginEnd="8.0dip" android:layout_alignParentEnd="true" />
+        <me.zhanghai.android.materialprogressbar.MaterialProgressBar android:id="@id/progressWheel" android:visibility="gone" android:layout_width="50.0dip" android:layout_height="50.0dip" android:layout_marginTop="10.0dip" android:indeterminate="true" android:layout_centerInParent="true" app:mpb_progressStyle="circular" style="@style/Widget.MaterialProgressBar.ProgressBar.Small.NoPadding" />
+    </RelativeLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

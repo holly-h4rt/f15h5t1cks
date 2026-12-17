@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<idm.internet.download.manager.ProgressView android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/progressView" android:padding="2.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="64.0dip" app:pColor="?progressViewColor"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.rengwuxian.materialedittext.EImageView android:id="@id/icon" android:layout_width="32.0dip" android:layout_height="fill_parent" android:scaleType="center" app:eiv_foreground="?selectableItemBackgroundBorderless" />
+    <LinearLayout android:orientation="vertical" android:id="@id/details" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:layout_weight="1.0" android:layout_centerVertical="true" android:layout_marginStart="5.0dip">
+        <idm.internet.download.manager.MyTextView android:textSize="14.0sp" android:textColor="?progressViewTextColor" android:ellipsize="middle" android:id="@id/name" android:layout_width="fill_parent" android:layout_height="wrap_content" android:singleLine="true" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="3.0dip">
+            <idm.internet.download.manager.MyTextView android:textSize="11.0sp" android:textColor="?progressViewTextColor" android:gravity="start" android:id="@id/sizeInfo" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="80.0dip" />
+            <idm.internet.download.manager.MyTextView android:textSize="11.0sp" android:textColor="?progressViewTextColor" android:ellipsize="end" android:gravity="end" android:id="@id/status" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:layout_marginRight="5.0dip" android:maxLines="13" android:layout_weight="1.0" android:layout_marginStart="5.0dip" android:layout_marginEnd="5.0dip" />
+            <idm.internet.download.manager.MyTextView android:textSize="11.0sp" android:textColor="?progressViewTextColor" android:gravity="end" android:id="@id/eta" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="55.0dip" android:minWidth="50.0dip" />
+        </LinearLayout>
+    </LinearLayout>
+    <com.rengwuxian.materialedittext.EImageView android:id="@id/action" android:layout_width="44.0dip" android:layout_height="fill_parent" android:scaleType="center" app:eiv_foreground="?selectableItemBackgroundBorderless" />
+    <com.rengwuxian.materialedittext.EImageView android:id="@id/more" android:visibility="gone" android:layout_width="44.0dip" android:layout_height="fill_parent" android:scaleType="center" app:eiv_foreground="?selectableItemBackgroundBorderless" app:srcCompat="?optionsIcon" />
+</idm.internet.download.manager.ProgressView>

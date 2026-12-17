@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.rengwuxian.materialedittext.ETextView android:textSize="16.0sp" android:textStyle="bold" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_marginRight="10.0dip" android:text="@string/dialog_history" android:layout_marginStart="15.0dip" android:layout_marginEnd="10.0dip" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip">
+        <com.rengwuxian.materialedittext.ETextView android:textSize="14.0sp" android:textStyle="bold" android:id="@id/start_date" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_marginRight="10.0dip" android:layout_weight="1.0" android:layout_marginStart="15.0dip" android:layout_marginEnd="10.0dip" />
+        <com.rengwuxian.materialedittext.EButton android:textSize="13.0sp" android:id="@id/select_start_date" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginRight="10.0dip" android:minHeight="34.0dip" android:text="@string/select" android:textAllCaps="true" android:layout_marginStart="10.0dip" android:layout_marginEnd="10.0dip" style="@style/Widget.AppCompat.Button.Colored" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.rengwuxian.materialedittext.ETextView android:textSize="14.0sp" android:textStyle="bold" android:id="@id/end_date" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_marginRight="10.0dip" android:layout_weight="1.0" android:layout_marginStart="15.0dip" android:layout_marginEnd="10.0dip" />
+        <com.rengwuxian.materialedittext.EButton android:textSize="13.0sp" android:id="@id/select_end_date" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginRight="10.0dip" android:minHeight="34.0dip" android:text="@string/select" android:textAllCaps="true" android:layout_marginStart="10.0dip" android:layout_marginEnd="10.0dip" style="@style/Widget.AppCompat.Button.Colored" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/dummy" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/searchLL" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_marginRight="15.0dip" android:layout_marginStart="15.0dip" android:layout_marginEnd="15.0dip">
+        <com.rengwuxian.materialedittext.MaterialEditText android:textSize="14.0sp" android:id="@id/search" android:layout_width="0.0dip" android:layout_height="wrap_content" android:hint="@string/hint_search" android:layout_weight="1.0" android:textCursorDrawable="@null" app:met_baseColor="?editTextTextColor" />
+        <carbon.widget.CheckBox android:id="@id/select_all" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:checked="false" android:text="@string/select_all" android:layout_marginStart="10.0dip" app:carbon_checkColor="?cbrbColor" style="@style/carbon_CheckBox" />
+    </LinearLayout>
+    <idm.internet.download.manager.MyTextView android:textSize="16.0sp" android:textColor="@color/failureColor" android:id="@id/noRecord" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="@string/no_records_found" android:layout_below="@id/searchLL" android:layout_centerHorizontal="true" />
+    <com.rengwuxian.materialedittext.ERecyclerView android:id="@id/list" android:layout_width="fill_parent" android:layout_height="wrap_content" android:divider="@null" android:dividerHeight="0.0dip" android:layout_below="@id/searchLL" android:overScrollMode="ifContentScrolls" app:erv_divider="?layoutDivider" app:erv_dividerHeight="0.39999998dip" />
+</RelativeLayout>

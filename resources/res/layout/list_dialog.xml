@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxHeight="300.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.rengwuxian.materialedittext.ETextView android:textAppearance="@style/TextAppearance.AppCompat.Title" android:ellipsize="end" android:gravity="start" android:id="@id/dialog_title" android:paddingLeft="?android:listPreferredItemPaddingLeft" android:paddingTop="@dimen/extra_padding" android:paddingRight="?android:listPreferredItemPaddingRight" android:paddingBottom="@dimen/default_padding" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxLines="2" android:paddingStart="?android:listPreferredItemPaddingStart" android:paddingEnd="?android:listPreferredItemPaddingEnd" />
+    <com.rengwuxian.materialedittext.EListView android:id="@id/dialog_list" android:layout_width="fill_parent" android:layout_height="wrap_content" android:listSelector="?listChoiceBackgroundIndicator" />
+</LinearLayout>

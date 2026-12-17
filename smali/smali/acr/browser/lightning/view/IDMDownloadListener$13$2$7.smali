@@ -1,0 +1,487 @@
+.class Lacr/browser/lightning/view/IDMDownloadListener$13$2$7;
+.super Li/bt2;
+.source "r8-map-id-765953e0360b6e585effbf514ab3694aedc19e4f4edd0de03ffce3cac2b58889"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lacr/browser/lightning/view/IDMDownloadListener$13$2;->onPostExecute(Ljava/lang/Void;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic this$2:Lacr/browser/lightning/view/IDMDownloadListener$13$2;
+
+.field final synthetic val$dialog110:Li/oa4;
+
+.field final synthetic val$downloadInfo:Lcom/aspsine/multithreaddownload/DownloadInfo;
+
+.field final synthetic val$mainDialog:Li/oa4;
+
+
+# direct methods
+.method public constructor <init>(Lacr/browser/lightning/view/IDMDownloadListener$13$2;Landroid/app/Activity;Lcom/aspsine/multithreaddownload/DownloadInfo;Li/oa4;Li/oa4;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lacr/browser/lightning/view/IDMDownloadListener$13$2$7;->this$2:Lacr/browser/lightning/view/IDMDownloadListener$13$2;
+
+    .line 2
+    .line 3
+    iput-object p3, p0, Lacr/browser/lightning/view/IDMDownloadListener$13$2$7;->val$downloadInfo:Lcom/aspsine/multithreaddownload/DownloadInfo;
+
+    .line 4
+    .line 5
+    iput-object p4, p0, Lacr/browser/lightning/view/IDMDownloadListener$13$2$7;->val$dialog110:Li/oa4;
+
+    .line 6
+    .line 7
+    iput-object p5, p0, Lacr/browser/lightning/view/IDMDownloadListener$13$2$7;->val$mainDialog:Li/oa4;
+
+    .line 8
+    .line 9
+    invoke-direct {p0, p2}, Li/bt2;-><init>(Landroid/app/Activity;)V
+
+    .line 10
+    .line 11
+    .line 12
+    return-void
+.end method
+
+
+# virtual methods
+.method public bridge synthetic doInBackground()Ljava/lang/Object;
+    .locals 0
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/lang/Throwable;
+        }
+    .end annotation
+
+    .line 79
+    invoke-virtual {p0}, Lacr/browser/lightning/view/IDMDownloadListener$13$2$7;->doInBackground()Ljava/lang/Void;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public doInBackground()Ljava/lang/Void;
+    .locals 4
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/lang/Throwable;
+        }
+    .end annotation
+
+    .line 1
+    invoke-static {}, Li/or1;->ۦۘۙ()Li/or1;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    invoke-virtual {v0}, Li/or1;->ۦۘۚ()Li/r61;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v0
+
+    .line 9
+    iget-object v1, p0, Lacr/browser/lightning/view/IDMDownloadListener$13$2$7;->this$2:Lacr/browser/lightning/view/IDMDownloadListener$13$2;
+
+    .line 10
+    .line 11
+    invoke-static {v1}, Lacr/browser/lightning/view/IDMDownloadListener$13$2;->ۦۖۘ(Lacr/browser/lightning/view/IDMDownloadListener$13$2;)Li/at6;
+
+    .line 12
+    .line 13
+    .line 14
+    move-result-object v1
+
+    .line 15
+    iget-object v1, v1, Li/at6;->ۦۖ۫:Ljava/lang/String;
+
+    .line 16
+    .line 17
+    iget-object v2, p0, Lacr/browser/lightning/view/IDMDownloadListener$13$2$7;->val$downloadInfo:Lcom/aspsine/multithreaddownload/DownloadInfo;
+
+    .line 18
+    .line 19
+    const/4 v3, 0x0
+
+    .line 20
+    invoke-virtual {v0, v1, v2, v3}, Li/r61;->ۦۡۖ(Ljava/lang/String;Lcom/aspsine/multithreaddownload/DownloadInfo;Ljava/util/List;)V
+
+    .line 21
+    .line 22
+    .line 23
+    iget-object v0, p0, Lacr/browser/lightning/view/IDMDownloadListener$13$2$7;->this$2:Lacr/browser/lightning/view/IDMDownloadListener$13$2;
+
+    .line 24
+    .line 25
+    iget-object v0, v0, Lacr/browser/lightning/view/IDMDownloadListener$13$2;->this$1:Lacr/browser/lightning/view/IDMDownloadListener$13;
+
+    .line 26
+    .line 27
+    iget-object v0, v0, Lacr/browser/lightning/view/IDMDownloadListener$13;->this$0:Lacr/browser/lightning/view/IDMDownloadListener;
+
+    .line 28
+    .line 29
+    invoke-static {v0}, Lacr/browser/lightning/view/IDMDownloadListener;->ۦۗۚ(Lacr/browser/lightning/view/IDMDownloadListener;)Lacr/browser/lightning/view/LightningView;
+
+    .line 30
+    .line 31
+    .line 32
+    move-result-object v0
+
+    .line 33
+    invoke-virtual {v0}, Lacr/browser/lightning/view/LightningView;->getAppActivity()Landroid/app/Activity;
+
+    .line 34
+    .line 35
+    .line 36
+    move-result-object v0
+
+    .line 37
+    iget-object v1, p0, Lacr/browser/lightning/view/IDMDownloadListener$13$2$7;->this$2:Lacr/browser/lightning/view/IDMDownloadListener$13$2;
+
+    .line 38
+    .line 39
+    invoke-static {v1}, Lacr/browser/lightning/view/IDMDownloadListener$13$2;->ۦۖۘ(Lacr/browser/lightning/view/IDMDownloadListener$13$2;)Li/at6;
+
+    .line 40
+    .line 41
+    .line 42
+    move-result-object v1
+
+    .line 43
+    iget-object v1, v1, Li/at6;->ۦۖ۫:Ljava/lang/String;
+
+    .line 44
+    .line 45
+    iget-object v2, p0, Lacr/browser/lightning/view/IDMDownloadListener$13$2$7;->val$downloadInfo:Lcom/aspsine/multithreaddownload/DownloadInfo;
+
+    .line 46
+    .line 47
+    invoke-virtual {v2}, Lcom/aspsine/multithreaddownload/DownloadInfo;->isSystemDownload()Z
+
+    .line 48
+    .line 49
+    .line 50
+    move-result v2
+
+    .line 51
+    invoke-static {v2}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    .line 52
+    .line 53
+    .line 54
+    move-result-object v2
+
+    .line 55
+    invoke-static {v0, v1, v2}, Lidm/internet/download/manager/DownloadService;->ۦۜۡ(Landroid/content/Context;Ljava/lang/String;Ljava/lang/Boolean;)Z
+
+    .line 56
+    .line 57
+    .line 58
+    move-result v0
+
+    .line 59
+    if-eqz v0, :cond_0
+
+    .line 60
+    .line 61
+    return-object v3
+
+    .line 62
+    :cond_0
+    iget-object p0, p0, Lacr/browser/lightning/view/IDMDownloadListener$13$2$7;->this$2:Lacr/browser/lightning/view/IDMDownloadListener$13$2;
+
+    .line 63
+    .line 64
+    iget-object p0, p0, Lacr/browser/lightning/view/IDMDownloadListener$13$2;->this$1:Lacr/browser/lightning/view/IDMDownloadListener$13;
+
+    .line 65
+    .line 66
+    iget-object p0, p0, Lacr/browser/lightning/view/IDMDownloadListener$13;->this$0:Lacr/browser/lightning/view/IDMDownloadListener;
+
+    .line 67
+    .line 68
+    const v0, 0x7f130cd7
+
+    .line 69
+    .line 70
+    .line 71
+    invoke-static {p0, v0}, Li/e32;->ۦۖ۟(Lacr/browser/lightning/view/IDMDownloadListener;I)Ljava/lang/String;
+
+    .line 72
+    .line 73
+    .line 74
+    move-result-object p0
+
+    .line 75
+    invoke-static {p0}, Li/d59;->ۦۖۢ(Ljava/lang/String;)V
+
+    .line 76
+    .line 77
+    .line 78
+    return-object v3
+.end method
+
+.method public bridge synthetic onPostExecute(Ljava/lang/Object;)V
+    .locals 0
+
+    .line 119
+    check-cast p1, Ljava/lang/Void;
+
+    invoke-virtual {p0, p1}, Lacr/browser/lightning/view/IDMDownloadListener$13$2$7;->onPostExecute(Ljava/lang/Void;)V
+
+    return-void
+.end method
+
+.method public onPostExecute(Ljava/lang/Void;)V
+    .locals 3
+
+    .line 1
+    invoke-super {p0, p1}, Li/bt2;->onPostExecute(Ljava/lang/Void;)V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object p1, p0, Lacr/browser/lightning/view/IDMDownloadListener$13$2$7;->this$2:Lacr/browser/lightning/view/IDMDownloadListener$13$2;
+
+    .line 5
+    .line 6
+    iget-object p1, p1, Lacr/browser/lightning/view/IDMDownloadListener$13$2;->this$1:Lacr/browser/lightning/view/IDMDownloadListener$13;
+
+    .line 7
+    .line 8
+    iget-object p1, p1, Lacr/browser/lightning/view/IDMDownloadListener$13;->this$0:Lacr/browser/lightning/view/IDMDownloadListener;
+
+    .line 9
+    .line 10
+    invoke-static {p1}, Li/e32;->ۦۖۥ(Lacr/browser/lightning/view/IDMDownloadListener;)Li/x83;
+
+    .line 11
+    .line 12
+    .line 13
+    move-result-object p1
+
+    .line 14
+    iget-boolean p1, p1, Li/x83;->ۦۗۛ:Z
+
+    .line 15
+    .line 16
+    if-nez p1, :cond_0
+
+    .line 17
+    .line 18
+    iget-object p1, p0, Lacr/browser/lightning/view/IDMDownloadListener$13$2$7;->this$2:Lacr/browser/lightning/view/IDMDownloadListener$13$2;
+
+    .line 19
+    .line 20
+    iget-object p1, p1, Lacr/browser/lightning/view/IDMDownloadListener$13$2;->this$1:Lacr/browser/lightning/view/IDMDownloadListener$13;
+
+    .line 21
+    .line 22
+    iget-object p1, p1, Lacr/browser/lightning/view/IDMDownloadListener$13;->this$0:Lacr/browser/lightning/view/IDMDownloadListener;
+
+    .line 23
+    .line 24
+    invoke-static {p1}, Lacr/browser/lightning/view/IDMDownloadListener;->ۦۗۚ(Lacr/browser/lightning/view/IDMDownloadListener;)Lacr/browser/lightning/view/LightningView;
+
+    .line 25
+    .line 26
+    .line 27
+    move-result-object p1
+
+    .line 28
+    invoke-virtual {p1}, Lacr/browser/lightning/view/LightningView;->getAppActivity()Landroid/app/Activity;
+
+    .line 29
+    .line 30
+    .line 31
+    move-result-object p1
+
+    .line 32
+    iget-object v0, p0, Lacr/browser/lightning/view/IDMDownloadListener$13$2$7;->this$2:Lacr/browser/lightning/view/IDMDownloadListener$13$2;
+
+    .line 33
+    .line 34
+    iget-object v0, v0, Lacr/browser/lightning/view/IDMDownloadListener$13$2;->this$1:Lacr/browser/lightning/view/IDMDownloadListener$13;
+
+    .line 35
+    .line 36
+    iget-object v0, v0, Lacr/browser/lightning/view/IDMDownloadListener$13;->this$0:Lacr/browser/lightning/view/IDMDownloadListener;
+
+    .line 37
+    .line 38
+    invoke-static {v0}, Lacr/browser/lightning/view/IDMDownloadListener;->ۦۗۚ(Lacr/browser/lightning/view/IDMDownloadListener;)Lacr/browser/lightning/view/LightningView;
+
+    .line 39
+    .line 40
+    .line 41
+    move-result-object v0
+
+    .line 42
+    invoke-virtual {v0}, Lacr/browser/lightning/view/LightningView;->getAppActivity()Landroid/app/Activity;
+
+    .line 43
+    .line 44
+    .line 45
+    move-result-object v0
+
+    .line 46
+    iget-object v1, p0, Lacr/browser/lightning/view/IDMDownloadListener$13$2$7;->val$downloadInfo:Lcom/aspsine/multithreaddownload/DownloadInfo;
+
+    .line 47
+    .line 48
+    invoke-virtual {v1}, Lcom/aspsine/multithreaddownload/DownloadInfo;->getName()Ljava/lang/String;
+
+    .line 49
+    .line 50
+    .line 51
+    move-result-object v1
+
+    .line 52
+    filled-new-array {v1}, [Ljava/lang/Object;
+
+    .line 53
+    .line 54
+    .line 55
+    move-result-object v1
+
+    .line 56
+    const v2, 0x7f1303ec
+
+    .line 57
+    .line 58
+    .line 59
+    invoke-virtual {v0, v2, v1}, Landroid/content/Context;->getString(I[Ljava/lang/Object;)Ljava/lang/String;
+
+    .line 60
+    .line 61
+    .line 62
+    move-result-object v0
+
+    .line 63
+    const/4 v1, 0x1
+
+    .line 64
+    invoke-static {p1, v0, v1}, Li/wr7;->ۥۗۙ(Landroid/content/Context;Ljava/lang/CharSequence;I)V
+
+    .line 65
+    .line 66
+    .line 67
+    :cond_0
+    iget-object p1, p0, Lacr/browser/lightning/view/IDMDownloadListener$13$2$7;->val$dialog110:Li/oa4;
+
+    .line 68
+    .line 69
+    invoke-virtual {p1}, Li/oa4;->dismiss()V
+
+    .line 70
+    .line 71
+    .line 72
+    iget-object p1, p0, Lacr/browser/lightning/view/IDMDownloadListener$13$2$7;->val$mainDialog:Li/oa4;
+
+    .line 73
+    .line 74
+    invoke-virtual {p1}, Li/oa4;->dismiss()V
+
+    .line 75
+    .line 76
+    .line 77
+    iget-object p1, p0, Lacr/browser/lightning/view/IDMDownloadListener$13$2$7;->this$2:Lacr/browser/lightning/view/IDMDownloadListener$13$2;
+
+    .line 78
+    .line 79
+    iget-object p1, p1, Lacr/browser/lightning/view/IDMDownloadListener$13$2;->this$1:Lacr/browser/lightning/view/IDMDownloadListener$13;
+
+    .line 80
+    .line 81
+    iget-object p1, p1, Lacr/browser/lightning/view/IDMDownloadListener$13;->this$0:Lacr/browser/lightning/view/IDMDownloadListener;
+
+    .line 82
+    .line 83
+    invoke-static {p1}, Li/e32;->ۦۖۥ(Lacr/browser/lightning/view/IDMDownloadListener;)Li/x83;
+
+    .line 84
+    .line 85
+    .line 86
+    move-result-object p1
+
+    .line 87
+    iget-boolean p1, p1, Li/x83;->ۦۜ۫:Z
+
+    .line 88
+    .line 89
+    if-eqz p1, :cond_1
+
+    .line 90
+    .line 91
+    iget-object p1, p0, Lacr/browser/lightning/view/IDMDownloadListener$13$2$7;->this$2:Lacr/browser/lightning/view/IDMDownloadListener$13$2;
+
+    .line 92
+    .line 93
+    iget-object p1, p1, Lacr/browser/lightning/view/IDMDownloadListener$13$2;->this$1:Lacr/browser/lightning/view/IDMDownloadListener$13;
+
+    .line 94
+    .line 95
+    iget-object p1, p1, Lacr/browser/lightning/view/IDMDownloadListener$13;->this$0:Lacr/browser/lightning/view/IDMDownloadListener;
+
+    .line 96
+    .line 97
+    invoke-static {p1}, Lacr/browser/lightning/view/IDMDownloadListener;->ۦۗۚ(Lacr/browser/lightning/view/IDMDownloadListener;)Lacr/browser/lightning/view/LightningView;
+
+    .line 98
+    .line 99
+    .line 100
+    move-result-object p1
+
+    .line 101
+    invoke-virtual {p1}, Lacr/browser/lightning/view/LightningView;->getBrowserPresenter()Lacr/browser/lightning/browser/BrowserPresenter;
+
+    .line 102
+    .line 103
+    .line 104
+    move-result-object p1
+
+    .line 105
+    iget-object p0, p0, Lacr/browser/lightning/view/IDMDownloadListener$13$2$7;->this$2:Lacr/browser/lightning/view/IDMDownloadListener$13$2;
+
+    .line 106
+    .line 107
+    iget-object p0, p0, Lacr/browser/lightning/view/IDMDownloadListener$13$2;->this$1:Lacr/browser/lightning/view/IDMDownloadListener$13;
+
+    .line 108
+    .line 109
+    iget-object p0, p0, Lacr/browser/lightning/view/IDMDownloadListener$13;->this$0:Lacr/browser/lightning/view/IDMDownloadListener;
+
+    .line 110
+    .line 111
+    invoke-static {p0}, Lacr/browser/lightning/view/IDMDownloadListener;->ۦۗۚ(Lacr/browser/lightning/view/IDMDownloadListener;)Lacr/browser/lightning/view/LightningView;
+
+    .line 112
+    .line 113
+    .line 114
+    move-result-object p0
+
+    .line 115
+    invoke-virtual {p1, p0}, Lacr/browser/lightning/browser/BrowserPresenter;->deleteTab(Lacr/browser/lightning/view/LightningView;)V
+
+    .line 116
+    .line 117
+    .line 118
+    :cond_1
+    return-void
+.end method

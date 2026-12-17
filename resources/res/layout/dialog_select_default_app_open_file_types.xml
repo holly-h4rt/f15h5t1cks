@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.rengwuxian.materialedittext.ETextView android:textStyle="bold" android:layout_width="70.0dip" android:layout_height="wrap_content" android:text="@string/video" />
+        <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_weight="1.0" android:layout_marginStart="10.0dip">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <com.rengwuxian.materialedittext.NonCustomColorImageView android:id="@id/video_app_icon" android:layout_width="26.0dip" android:layout_height="26.0dip" android:layout_marginRight="10.0dip" android:layout_marginEnd="10.0dip" />
+                <com.rengwuxian.materialedittext.ETextView android:textSize="16.0sp" android:id="@id/video_app_name" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" />
+            </LinearLayout>
+            <com.rengwuxian.materialedittext.ETextView android:textSize="13.0sp" android:id="@id/video_package_name" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" />
+        </LinearLayout>
+        <com.rengwuxian.materialedittext.EImageView android:id="@id/select_video_app" android:layout_width="36.0dip" android:layout_height="36.0dip" android:scaleType="center" app:eiv_foreground="?selectableItemBackground" app:srcCompat="?editRegularIcon" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip">
+        <com.rengwuxian.materialedittext.ETextView android:textStyle="bold" android:layout_width="70.0dip" android:layout_height="wrap_content" android:text="@string/audio" />
+        <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_weight="1.0" android:layout_marginStart="10.0dip">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <com.rengwuxian.materialedittext.NonCustomColorImageView android:id="@id/audio_app_icon" android:layout_width="26.0dip" android:layout_height="26.0dip" android:layout_marginRight="10.0dip" android:layout_marginEnd="10.0dip" />
+                <com.rengwuxian.materialedittext.ETextView android:textSize="16.0sp" android:id="@id/audio_app_name" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" />
+            </LinearLayout>
+            <com.rengwuxian.materialedittext.ETextView android:textSize="13.0sp" android:id="@id/audio_package_name" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" />
+        </LinearLayout>
+        <com.rengwuxian.materialedittext.EImageView android:id="@id/select_audio_app" android:layout_width="36.0dip" android:layout_height="36.0dip" android:scaleType="center" app:eiv_foreground="?selectableItemBackground" app:srcCompat="?editRegularIcon" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip">
+        <com.rengwuxian.materialedittext.ETextView android:textStyle="bold" android:layout_width="70.0dip" android:layout_height="wrap_content" android:text="@string/image" />
+        <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_weight="1.0" android:layout_marginStart="10.0dip">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <com.rengwuxian.materialedittext.NonCustomColorImageView android:id="@id/image_app_icon" android:layout_width="26.0dip" android:layout_height="26.0dip" android:layout_marginRight="10.0dip" android:layout_marginEnd="10.0dip" />
+                <com.rengwuxian.materialedittext.ETextView android:textSize="16.0sp" android:id="@id/image_app_name" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" />
+            </LinearLayout>
+            <com.rengwuxian.materialedittext.ETextView android:textSize="13.0sp" android:id="@id/image_package_name" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" />
+        </LinearLayout>
+        <com.rengwuxian.materialedittext.EImageView android:id="@id/select_image_app" android:layout_width="36.0dip" android:layout_height="36.0dip" android:scaleType="center" app:eiv_foreground="?selectableItemBackground" app:srcCompat="?editRegularIcon" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip">
+        <com.rengwuxian.materialedittext.ETextView android:textStyle="bold" android:layout_width="70.0dip" android:layout_height="wrap_content" android:text="@string/apk" />
+        <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_weight="1.0" android:layout_marginStart="10.0dip">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <com.rengwuxian.materialedittext.NonCustomColorImageView android:id="@id/apk_app_icon" android:layout_width="26.0dip" android:layout_height="26.0dip" android:layout_marginRight="10.0dip" android:layout_marginEnd="10.0dip" />
+                <com.rengwuxian.materialedittext.ETextView android:textSize="16.0sp" android:id="@id/apk_app_name" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" />
+            </LinearLayout>
+            <com.rengwuxian.materialedittext.ETextView android:textSize="13.0sp" android:id="@id/apk_package_name" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" />
+        </LinearLayout>
+        <com.rengwuxian.materialedittext.EImageView android:id="@id/select_apk_app" android:layout_width="36.0dip" android:layout_height="36.0dip" android:scaleType="center" app:eiv_foreground="?selectableItemBackground" app:srcCompat="?editRegularIcon" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip">
+        <com.rengwuxian.materialedittext.ETextView android:textStyle="bold" android:layout_width="70.0dip" android:layout_height="wrap_content" android:text="@string/archive" />
+        <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_weight="1.0" android:layout_marginStart="10.0dip">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <com.rengwuxian.materialedittext.NonCustomColorImageView android:id="@id/archive_app_icon" android:layout_width="26.0dip" android:layout_height="26.0dip" android:layout_marginRight="10.0dip" android:layout_marginEnd="10.0dip" />
+                <com.rengwuxian.materialedittext.ETextView android:textSize="16.0sp" android:id="@id/archive_app_name" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" />
+            </LinearLayout>
+            <com.rengwuxian.materialedittext.ETextView android:textSize="13.0sp" android:id="@id/archive_package_name" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" />
+        </LinearLayout>
+        <com.rengwuxian.materialedittext.EImageView android:id="@id/select_archive_app" android:layout_width="36.0dip" android:layout_height="36.0dip" android:scaleType="center" app:eiv_foreground="?selectableItemBackground" app:srcCompat="?editRegularIcon" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip">
+        <com.rengwuxian.materialedittext.ETextView android:textStyle="bold" android:layout_width="70.0dip" android:layout_height="wrap_content" android:text="@string/text" />
+        <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_weight="1.0" android:layout_marginStart="10.0dip">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <com.rengwuxian.materialedittext.NonCustomColorImageView android:id="@id/text_app_icon" android:layout_width="26.0dip" android:layout_height="26.0dip" android:layout_marginRight="10.0dip" android:layout_marginEnd="10.0dip" />
+                <com.rengwuxian.materialedittext.ETextView android:textSize="16.0sp" android:id="@id/text_app_name" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" />
+            </LinearLayout>
+            <com.rengwuxian.materialedittext.ETextView android:textSize="13.0sp" android:id="@id/text_package_name" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" />
+        </LinearLayout>
+        <com.rengwuxian.materialedittext.EImageView android:id="@id/select_text_app" android:layout_width="36.0dip" android:layout_height="36.0dip" android:scaleType="center" app:eiv_foreground="?selectableItemBackground" app:srcCompat="?editRegularIcon" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip">
+        <com.rengwuxian.materialedittext.ETextView android:textStyle="bold" android:layout_width="70.0dip" android:layout_height="wrap_content" android:text="@string/action_folder" />
+        <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_weight="1.0" android:layout_marginStart="10.0dip">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <com.rengwuxian.materialedittext.NonCustomColorImageView android:id="@id/folder_app_icon" android:layout_width="26.0dip" android:layout_height="26.0dip" android:layout_marginRight="10.0dip" android:layout_marginEnd="10.0dip" />
+                <com.rengwuxian.materialedittext.ETextView android:textSize="16.0sp" android:id="@id/folder_app_name" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" />
+            </LinearLayout>
+            <com.rengwuxian.materialedittext.ETextView android:textSize="13.0sp" android:id="@id/folder_package_name" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" />
+        </LinearLayout>
+        <com.rengwuxian.materialedittext.EImageView android:id="@id/select_folder_app" android:layout_width="36.0dip" android:layout_height="36.0dip" android:scaleType="center" app:eiv_foreground="?selectableItemBackground" app:srcCompat="?editRegularIcon" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<acr.browser.lightning.view.BrowserCoordinatorLayout android:id="@id/coordinator_layout" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/content_layout" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <View android:id="@id/hand_mode_filler" android:layout_width="0.0dip" android:layout_height="0.0dip" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintHeight_percent="0.0" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <acr.browser.lightning.view.IDMDrawerLayout android:id="@id/drawer_layout" android:layout_width="0.0dip" android:layout_height="0.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/hand_mode_filler">
+            <LinearLayout android:orientation="vertical" android:id="@id/ui_layout" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <idm.internet.download.manager.MaxHeightLinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/browser_banner_container" android:clipChildren="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxHeight="70.0dip" android:minHeight="60.0dip" app:maxHeightTablet="100.0dip">
+                    <include layout="@layout/default_banner" />
+                    <include layout="@layout/default_banner_new" />
+                    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/apsBannerNew" android:background="@color/transparent" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+                    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/smaatoBannerNew" android:background="@color/transparent" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+                    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/verveBannerNew" android:background="@color/transparent" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+                    <com.appodeal.ads.BannerView android:layout_gravity="center_horizontal" android:id="@id/appodealBannerView" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+                </idm.internet.download.manager.MaxHeightLinearLayout>
+                <include layout="@layout/browser_content" />
+                <include layout="@layout/toolbar_bottom" />
+            </LinearLayout>
+            <com.rengwuxian.materialedittext.PaddingDisabledFrameLayout android:layout_gravity="start" android:id="@id/left_drawer" android:background="?drawerBackground" android:layout_width="@dimen/navigation_width" android:layout_height="fill_parent" android:weightSum="1.0" />
+            <com.rengwuxian.materialedittext.PaddingDisabledFrameLayout android:layout_gravity="end" android:id="@id/right_drawer" android:background="?drawerBackground" android:layout_width="@dimen/navigation_width" android:layout_height="fill_parent" android:weightSum="1.0" />
+        </acr.browser.lightning.view.IDMDrawerLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</acr.browser.lightning.view.BrowserCoordinatorLayout>

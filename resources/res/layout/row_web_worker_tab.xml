@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="?selectableItemBackground" android:paddingTop="4.0dip" android:paddingBottom="4.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="48.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <carbon.widget.CheckBox android:id="@id/check" android:layout_width="wrap_content" android:layout_height="wrap_content" app:carbon_checkColor="?cbrbColor" style="@style/carbon_CheckBox" />
+    <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="6.0dip" android:layout_weight="1.0" android:layout_marginStart="6.0dip">
+        <com.rengwuxian.materialedittext.ETextView android:textSize="14.0sp" android:textStyle="bold" android:ellipsize="end" android:id="@id/title" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxLines="1" />
+        <com.rengwuxian.materialedittext.ETextView android:textSize="12.0sp" android:ellipsize="middle" android:id="@id/url" android:layout_width="fill_parent" android:layout_height="wrap_content" android:singleLine="true" />
+    </LinearLayout>
+    <LinearLayout android:gravity="end" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_marginStart="8.0dip">
+        <com.rengwuxian.materialedittext.ETextView android:textSize="13.0sp" android:textStyle="bold" android:id="@id/count" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" />
+        <com.rengwuxian.materialedittext.ETextView android:textSize="11.0sp" android:id="@id/current" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/this_tab" android:maxLines="1" />
+    </LinearLayout>
+</LinearLayout>

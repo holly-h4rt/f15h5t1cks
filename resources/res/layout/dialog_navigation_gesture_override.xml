@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/decryption_key_layout" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.rengwuxian.materialedittext.ETextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/note_override_system_navigation_gesture" />
+    <com.rengwuxian.materialedittext.ETextView android:textSize="16.0sp" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="@string/left_edge_swipe_gesture" />
+    <com.rengwuxian.materialedittext.ESwitch android:id="@id/left_top_to_bottom" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:checked="true" android:text="@string/from_top_to_bottom" android:fontFamily="sans-serif-light" />
+    <com.rengwuxian.materialedittext.ETextView android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="@string/height_dp" />
+    <com.rengwuxian.materialedittext.MaterialEditText android:textSize="13.0sp" android:id="@id/left_height_dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:hint="200" android:maxLength="3" android:inputType="number" android:textCursorDrawable="@null" app:met_baseColor="?editTextTextColor" />
+    <com.rengwuxian.materialedittext.ETextView android:textSize="16.0sp" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="@string/right_edge_swipe_gesture" />
+    <com.rengwuxian.materialedittext.ESwitch android:id="@id/right_top_to_bottom" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:checked="true" android:text="@string/from_top_to_bottom" android:fontFamily="sans-serif-light" />
+    <com.rengwuxian.materialedittext.ETextView android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="@string/height_dp" />
+    <com.rengwuxian.materialedittext.MaterialEditText android:textSize="13.0sp" android:id="@id/right_height_dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:hint="200" android:maxLength="3" android:inputType="number" android:textCursorDrawable="@null" app:met_baseColor="?editTextTextColor" />
+</LinearLayout>

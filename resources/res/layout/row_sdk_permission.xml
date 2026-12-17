@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <carbon.widget.CheckBox android:id="@id/check" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" app:carbon_checkColor="?cbrbColor" style="@style/carbon_CheckBox" />
+        <ImageView android:id="@id/warnIcon" android:visibility="gone" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginLeft="6.0dip" android:src="@drawable/ic_action_warn_dark" android:scaleType="fitCenter" android:contentDescription="@string/title_warning" android:layout_marginStart="6.0dip" />
+    </LinearLayout>
+    <com.rengwuxian.materialedittext.ETextView android:textSize="12.0sp" android:id="@id/description" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="32.0dip" android:layout_marginStart="32.0dip" />
+    <com.rengwuxian.materialedittext.ETextView android:textSize="12.0sp" android:id="@id/warning" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="32.0dip" android:layout_marginStart="32.0dip" />
+</LinearLayout>

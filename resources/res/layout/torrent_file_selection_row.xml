@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:descendantFocusability="blocksDescendants" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:id="@id/content" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginTop="10.0dip" android:layout_marginBottom="10.0dip" android:layout_toLeftOf="@id/selection" android:layout_alignParentLeft="true" android:layout_centerVertical="true" android:layout_marginStart="10.0dip" android:layout_toStartOf="@id/selection" android:layout_alignParentStart="true">
+        <com.rengwuxian.materialedittext.EImageView android:layout_gravity="center_vertical" android:id="@id/icon" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginStart="10.0dip">
+            <idm.internet.download.manager.MyTextView android:textSize="16.0sp" android:id="@id/name" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+            <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <idm.internet.download.manager.MyTextView android:textSize="13.0sp" android:id="@id/size" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <idm.internet.download.manager.MyTextView android:textSize="13.0sp" android:id="@id/priorityText" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:text="@string/priority" android:layout_marginStart="10.0dip" />
+                <com.weiwangcn.betterspinner.library.material.MaterialBetterSpinner android:textSize="13.0sp" android:id="@id/priority" android:focusable="false" android:focusableInTouchMode="false" android:longClickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:minWidth="100.0dip" android:layout_marginStart="10.0dip" app:met_baseColor="?editTextTextColor" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <com.rengwuxian.materialedittext.HView android:id="@id/margin10" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_marginTop="15.0dip" android:layout_below="@id/content" />
+    <carbon.widget.CheckBox android:id="@id/selection" android:focusable="false" android:focusableInTouchMode="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:checked="true" android:layout_alignParentRight="true" android:layout_alignParentEnd="true" app:carbon_checkColor="?cbrbColor" style="@style/carbon_CheckBox" />
+</RelativeLayout>

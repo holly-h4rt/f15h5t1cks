@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/tab_top" android:background="?dividerColor" android:layout_width="fill_parent" android:layout_height="?actionBarSize">
+        <FrameLayout android:gravity="center" android:id="@id/tab_header_button" android:background="?actionBarItemBackground" android:layout_width="?actionBarSize" android:layout_height="fill_parent">
+            <com.rengwuxian.materialedittext.PImageView android:layout_gravity="center" android:id="@id/plusIcon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:contentDescription="@string/action_new_tab" app:srcCompat="@drawable/ic_action_tabs" />
+        </FrameLayout>
+        <com.rengwuxian.materialedittext.PTextView android:textAppearance="?android:textAppearanceLarge" android:gravity="center_vertical" android:id="@id/header" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:minHeight="?android:listPreferredItemHeight" android:text="@string/tabs" android:maxLines="1" android:layout_weight="1.0" android:layout_marginStart="16.0dip" />
+        <com.rengwuxian.materialedittext.PImageView android:layout_gravity="center" android:id="@id/closeSelectedTabs" android:background="?actionBarItemBackground" android:visibility="gone" android:layout_width="?actionBarSize" android:layout_height="?actionBarSize" android:scaleType="center" android:contentDescription="@string/close_selected_tabs" app:srcCompat="@drawable/ic_action_delete_dark" />
+        <com.rengwuxian.materialedittext.PImageView android:layout_gravity="center" android:id="@id/searchTabs" android:background="?actionBarItemBackground" android:layout_width="?actionBarSize" android:layout_height="?actionBarSize" android:scaleType="center" app:srcCompat="@drawable/ic_search" />
+    </LinearLayout>
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/tabs_list" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:divider="@null" android:dividerHeight="0.0dip" android:overScrollMode="ifContentScrolls" />
+        <acr.browser.lightning.view.SnackView android:gravity="center_vertical" android:layout_gravity="bottom" android:orientation="horizontal" android:id="@id/tab_drawer_undo_view" android:background="@color/snackview_bg_color" android:padding="10.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:elevation="10.0dip">
+            <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/white" android:ellipsize="end" android:id="@id/title" android:layout_width="0.0dip" android:layout_height="wrap_content" android:maxLines="2" android:layout_weight="1.0" />
+            <androidx.appcompat.widget.AppCompatTextView android:textStyle="bold" android:textColor="@color/white" android:id="@id/action" android:background="?selectableItemBackground" android:padding="5.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textAllCaps="true" />
+        </acr.browser.lightning.view.SnackView>
+    </FrameLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/tab_bottom" android:background="?dividerColor" android:layout_width="fill_parent" android:layout_height="?actionBarSize" android:baselineAligned="false" android:weightSum="5.0">
+        <FrameLayout android:id="@id/action_exit" android:background="?actionBarItemBackground" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0">
+            <com.rengwuxian.materialedittext.PImageView android:layout_gravity="center" android:id="@id/icon_exit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:contentDescription="@string/exit" app:srcCompat="@drawable/ic_action_exit_black" />
+        </FrameLayout>
+        <FrameLayout android:id="@id/action_back" android:background="?actionBarItemBackground" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0">
+            <com.rengwuxian.materialedittext.PImageView android:layout_gravity="center" android:id="@id/icon_back" android:layout_width="wrap_content" android:layout_height="wrap_content" android:contentDescription="@string/action_back" app:srcCompat="@drawable/ic_action_back" />
+        </FrameLayout>
+        <FrameLayout android:id="@id/action_home" android:background="?actionBarItemBackground" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0">
+            <com.rengwuxian.materialedittext.PImageView android:layout_gravity="center" android:id="@id/icon_home" android:layout_width="wrap_content" android:layout_height="wrap_content" android:contentDescription="@string/action_homepage" app:srcCompat="@drawable/ic_action_home" />
+        </FrameLayout>
+        <FrameLayout android:id="@id/action_forward" android:background="?actionBarItemBackground" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0">
+            <com.rengwuxian.materialedittext.PImageView android:layout_gravity="center" android:id="@id/icon_forward" android:layout_width="wrap_content" android:layout_height="wrap_content" android:contentDescription="@string/action_forward" app:srcCompat="@drawable/ic_action_forward" />
+        </FrameLayout>
+        <FrameLayout android:id="@id/new_tab_button" android:background="?actionBarItemBackground" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0">
+            <com.rengwuxian.materialedittext.PImageView android:layout_gravity="center" android:id="@id/icon_plus" android:layout_width="wrap_content" android:layout_height="wrap_content" android:contentDescription="@string/action_new_tab" app:srcCompat="@drawable/ic_action_plus" />
+        </FrameLayout>
+    </LinearLayout>
+</LinearLayout>

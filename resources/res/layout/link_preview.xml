@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/previewLayout" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <acr.browser.lightning.view.ThemedWebView android:id="@id/preview" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" />
+        <carbon.widget.CheckBox android:id="@id/allowDownloadWithoutConfirmation" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="16.0dip" android:text="@string/allow_download_without_confirmation" app:carbon_checkColor="?cbrbColor" style="@style/carbon_CheckBox" />
+        <carbon.widget.CheckBox android:id="@id/showToastOnDownload" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="16.0dip" android:layout_marginTop="0.0dip" android:checked="true" android:text="@string/show_toast_on_download" app:carbon_checkColor="?cbrbColor" style="@style/carbon_CheckBox" />
+    </LinearLayout>
+    <me.zhanghai.android.materialprogressbar.MaterialProgressBar android:layout_gravity="center" android:id="@id/progressWheel" android:visibility="gone" android:layout_width="40.0dip" android:layout_height="40.0dip" android:layout_marginTop="10.0dip" android:indeterminate="true" android:layout_centerInParent="true" app:mpb_progressStyle="circular" style="@style/Widget.MaterialProgressBar.ProgressBar.Small.NoPadding" />
+</RelativeLayout>

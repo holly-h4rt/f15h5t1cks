@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="?selectableItemBackground" android:padding="10.0dip" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.rengwuxian.materialedittext.EImageView android:id="@id/icon" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <com.rengwuxian.materialedittext.ETextView android:textSize="12.0sp" android:textStyle="bold" android:id="@id/no_audio" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/no_audio" />
+        <com.rengwuxian.materialedittext.ETextView android:textSize="12.0sp" android:id="@id/size" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="3" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_weight="1.0" android:layout_marginStart="10.0dip">
+        <com.rengwuxian.materialedittext.ETextView android:textSize="12.0sp" android:ellipsize="end" android:id="@id/link" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxLines="3" />
+        <com.rengwuxian.materialedittext.ETextView android:textSize="14.0sp" android:id="@id/name" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" />
+    </LinearLayout>
+    <carbon.widget.CheckBox android:layout_gravity="center_vertical" android:id="@id/select" android:focusable="false" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" app:carbon_checkColor="?cbrbColor" style="@style/carbon_CheckBox" />
+    <ImageView android:layout_gravity="center_vertical" android:id="@id/blocked" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_marginRight="8.0dip" android:src="@drawable/ic_blocked_red" android:contentDescription="@string/blocked" android:layout_marginStart="8.0dip" android:layout_marginEnd="8.0dip" />
+    <com.rengwuxian.materialedittext.EImageView android:layout_gravity="end|center" android:id="@id/preview" android:background="?selectableItemBackgroundBorderless" android:padding="5.0dip" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="?previewIcon" />
+</LinearLayout>

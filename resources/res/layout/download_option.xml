@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/dummy" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/title_ll" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.rengwuxian.materialedittext.ETextView android:textSize="18.0sp" android:textStyle="bold" android:id="@id/title" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginTop="10.0dip" android:text="@string/files_detected" android:layout_weight="1.0" android:layout_marginStart="20.0dip" />
+        <com.rengwuxian.materialedittext.EImageView android:id="@id/download_settings" android:background="?selectableItemBackgroundBorderless" android:layout_width="40.0dip" android:layout_height="40.0dip" android:layout_marginTop="5.0dip" android:layout_marginRight="5.0dip" android:scaleType="center" android:layout_marginEnd="5.0dip" app:srcCompat="?filterIcon" />
+    </LinearLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/download_list" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:divider="@null" android:dividerHeight="0.0dip" android:layout_below="@id/title_ll" android:overScrollMode="ifContentScrolls" />
+</RelativeLayout>

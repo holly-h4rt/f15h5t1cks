@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingLeft="10.0dip" android:paddingTop="3.0dip" android:paddingBottom="3.0dip" android:clickable="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="10.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.rengwuxian.materialedittext.EImageView android:id="@id/suggestionIcon" android:layout_width="24.0dip" android:layout_height="24.0dip" />
+    <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginRight="10.0dip" android:layout_weight="1.0" android:layout_marginStart="10.0dip">
+        <com.rengwuxian.materialedittext.ETextView android:textSize="18.0sp" android:textColor="#ff000000" android:ellipsize="end" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" />
+        <com.rengwuxian.materialedittext.LTextView android:textColor="#ff6a6a6a" android:ellipsize="end" android:id="@id/url" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" />
+    </LinearLayout>
+    <com.rengwuxian.materialedittext.EImageView android:id="@id/select" android:background="?selectableItemBackgroundBorderless" android:layout_width="44.0dip" android:layout_height="44.0dip" android:scaleType="center" app:srcCompat="?selectArrow" />
+</LinearLayout>

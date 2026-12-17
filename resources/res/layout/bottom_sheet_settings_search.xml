@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.rengwuxian.materialedittext.MarginRelativeLayout android:id="@id/settingsSearchSheetRoot" android:layout_width="fill_parent" android:layout_height="fill_parent" app:mrl_marginTop="56.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:id="@id/settingsSearchHeader" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/settingsSearchToolbar" android:paddingTop="5.0dip" android:paddingBottom="5.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <com.rengwuxian.materialedittext.ETextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@android:color/white" android:ellipsize="end" android:id="@id/settingsSearchTitle" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:text="@string/settings_search" android:maxLines="1" android:layout_weight="1.0" android:layout_marginStart="15.0dip" />
+            <com.rengwuxian.materialedittext.NonCustomColorImageView android:id="@id/settingsSearchClose" android:background="?selectableItemBackgroundBorderless" android:layout_width="40.0dip" android:layout_height="40.0dip" android:layout_marginRight="3.0dip" android:scaleType="center" android:contentDescription="@string/close" android:layout_marginEnd="3.0dip" app:srcCompat="@drawable/ic_action_toolbar_close" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/settingsSearchContent" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/settingsSearchHeader">
+        <com.rengwuxian.materialedittext.MaterialEditText android:textSize="14.0sp" android:id="@id/search" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_marginTop="5.0dip" android:layout_marginRight="12.0dip" android:hint="@string/hint_search" android:textCursorDrawable="@null" android:layout_marginStart="12.0dip" android:layout_marginEnd="12.0dip" app:met_baseColor="?editTextTextColor" />
+        <FrameLayout android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_marginBottom="10.0dip" android:layout_weight="1.0">
+            <com.rengwuxian.materialedittext.ERecyclerView android:id="@id/list" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:overScrollMode="ifContentScrolls" />
+            <idm.internet.download.manager.MyTextView android:textSize="16.0sp" android:textColor="@color/failureColor" android:layout_gravity="center|top" android:id="@id/noRecord" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="@string/no_records_found" />
+        </FrameLayout>
+    </LinearLayout>
+</com.rengwuxian.materialedittext.MarginRelativeLayout>

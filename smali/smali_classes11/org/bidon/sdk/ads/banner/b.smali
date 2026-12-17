@@ -1,0 +1,66 @@
+.class public final synthetic Lorg/bidon/sdk/ads/banner/b;
+.super Ljava/lang/Object;
+.source "r8-map-id-765953e0360b6e585effbf514ab3694aedc19e4f4edd0de03ffce3cac2b58889"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic O:D
+
+.field public final synthetic ۦۗۥ:Ljava/lang/String;
+
+.field public final synthetic ۦۗۨ:Lorg/bidon/sdk/ads/banner/BannerManager;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lorg/bidon/sdk/ads/banner/BannerManager;Ljava/lang/String;D)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-object p1, p0, Lorg/bidon/sdk/ads/banner/b;->ۦۗۨ:Lorg/bidon/sdk/ads/banner/BannerManager;
+
+    .line 5
+    .line 6
+    iput-object p2, p0, Lorg/bidon/sdk/ads/banner/b;->ۦۗۥ:Ljava/lang/String;
+
+    .line 7
+    .line 8
+    iput-wide p3, p0, Lorg/bidon/sdk/ads/banner/b;->O:D
+
+    .line 9
+    .line 10
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 3
+
+    .line 1
+    iget-object v0, p0, Lorg/bidon/sdk/ads/banner/b;->ۦۗۥ:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    iget-wide v1, p0, Lorg/bidon/sdk/ads/banner/b;->O:D
+
+    .line 4
+    .line 5
+    iget-object p0, p0, Lorg/bidon/sdk/ads/banner/b;->ۦۗۨ:Lorg/bidon/sdk/ads/banner/BannerManager;
+
+    .line 6
+    .line 7
+    invoke-static {p0, v0, v1, v2}, Lorg/bidon/sdk/ads/banner/BannerManager;->ۦۖۡ(Lorg/bidon/sdk/ads/banner/BannerManager;Ljava/lang/String;D)V
+
+    .line 8
+    .line 9
+    .line 10
+    return-void
+.end method

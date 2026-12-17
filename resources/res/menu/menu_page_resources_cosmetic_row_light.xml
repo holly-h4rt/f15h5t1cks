@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:icon="@drawable/ic_action_copy_light" android:id="@id/action_copy" android:menuCategory="system" android:orderInCategory="1" android:title="@string/copy" app:showAsAction="always" />
+    <item android:icon="@drawable/ic_action_share_light" android:id="@id/action_share" android:menuCategory="system" android:orderInCategory="2" android:title="@string/action_share" app:showAsAction="always" />
+    <item android:icon="@drawable/ic_action_info_light" android:id="@id/action_details" android:menuCategory="system" android:orderInCategory="3" android:title="@string/details" app:showAsAction="always" />
+</menu>

@@ -1,0 +1,83 @@
+.class Lacr/browser/lightning/dialog/LightningDialogBuilder$54;
+.super Lacr/browser/lightning/dialog/BrowserDialog$Item;
+.source "r8-map-id-765953e0360b6e585effbf514ab3694aedc19e4f4edd0de03ffce3cac2b58889"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lacr/browser/lightning/dialog/LightningDialogBuilder;->showLongPressLinkDialog(Landroid/app/Activity;ZLacr/browser/lightning/view/LightningView;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ZLacr/browser/lightning/view/LightningView$HideElementLongPressAction;)Z
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic this$0:Lacr/browser/lightning/dialog/LightningDialogBuilder;
+
+.field final synthetic val$activity:Landroid/app/Activity;
+
+.field final synthetic val$title:Ljava/lang/String;
+
+.field final synthetic val$url:Ljava/lang/String;
+
+
+# direct methods
+.method public constructor <init>(Lacr/browser/lightning/dialog/LightningDialogBuilder;Ljava/lang/String;ILandroid/app/Activity;Ljava/lang/String;Ljava/lang/String;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lacr/browser/lightning/dialog/LightningDialogBuilder$54;->this$0:Lacr/browser/lightning/dialog/LightningDialogBuilder;
+
+    .line 2
+    .line 3
+    iput-object p4, p0, Lacr/browser/lightning/dialog/LightningDialogBuilder$54;->val$activity:Landroid/app/Activity;
+
+    .line 4
+    .line 5
+    iput-object p5, p0, Lacr/browser/lightning/dialog/LightningDialogBuilder$54;->val$url:Ljava/lang/String;
+
+    .line 6
+    .line 7
+    iput-object p6, p0, Lacr/browser/lightning/dialog/LightningDialogBuilder$54;->val$title:Ljava/lang/String;
+
+    .line 8
+    .line 9
+    invoke-direct {p0, p2, p3}, Lacr/browser/lightning/dialog/BrowserDialog$Item;-><init>(Ljava/lang/String;I)V
+
+    .line 10
+    .line 11
+    .line 12
+    return-void
+.end method
+
+
+# virtual methods
+.method public onClick()V
+    .locals 3
+
+    .line 1
+    iget-object v0, p0, Lacr/browser/lightning/dialog/LightningDialogBuilder$54;->val$activity:Landroid/app/Activity;
+
+    .line 2
+    .line 3
+    iget-object v1, p0, Lacr/browser/lightning/dialog/LightningDialogBuilder$54;->val$url:Ljava/lang/String;
+
+    .line 4
+    .line 5
+    iget-object p0, p0, Lacr/browser/lightning/dialog/LightningDialogBuilder$54;->val$title:Ljava/lang/String;
+
+    .line 6
+    .line 7
+    const/4 v2, 0x0
+
+    .line 8
+    invoke-static {v0, v1, p0, v2}, Li/wr7;->ۥۗۥ(Landroid/app/Activity;Ljava/lang/String;Ljava/lang/String;Z)V
+
+    .line 9
+    .line 10
+    .line 11
+    return-void
+.end method

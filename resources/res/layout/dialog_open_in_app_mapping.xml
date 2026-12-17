@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.rengwuxian.materialedittext.MaterialEditText android:textSize="14.0sp" android:id="@id/domain" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginRight="10.0dip" android:hint="@string/title_domain" android:maxLines="1" android:lines="1" android:inputType="textNoSuggestions|textUri" android:textCursorDrawable="@null" android:layout_marginStart="10.0dip" android:layout_marginEnd="10.0dip" app:met_baseColor="?editTextTextColor" />
+    <com.rengwuxian.materialedittext.MaterialEditText android:textSize="14.0sp" android:gravity="top" android:id="@id/mapping" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginRight="10.0dip" android:hint="@string/app" android:maxLines="10" android:lines="6" android:inputType="textMultiLine|textNoSuggestions|textUri" android:textCursorDrawable="@null" android:layout_marginStart="10.0dip" android:layout_marginEnd="10.0dip" app:met_baseColor="?editTextTextColor" />
+</LinearLayout>

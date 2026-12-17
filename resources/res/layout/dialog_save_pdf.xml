@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingTop="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.rengwuxian.materialedittext.EImageView android:layout_gravity="center_horizontal" android:id="@id/save_pdf_icon" android:layout_width="40.0dip" android:layout_height="40.0dip" android:scaleType="fitCenter" android:importantForAccessibility="no" />
+    <com.rengwuxian.materialedittext.ETextView android:textSize="20.0sp" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/save_pdf_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:text="@string/save_as_pdf_question" />
+    <com.rengwuxian.materialedittext.ETextView android:textSize="14.0sp" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/save_pdf_size" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" />
+    <include android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" layout="@layout/layout_filename" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/save_pdf_folder_row" android:background="?selectableItemBackground" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:minHeight="48.0dip">
+        <com.rengwuxian.materialedittext.EImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="?folderIcon" android:importantForAccessibility="no" />
+        <com.rengwuxian.materialedittext.ETextView android:textSize="14.0sp" android:id="@id/save_pdf_folder" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_weight="1.0" android:layout_marginStart="12.0dip" />
+    </LinearLayout>
+</LinearLayout>

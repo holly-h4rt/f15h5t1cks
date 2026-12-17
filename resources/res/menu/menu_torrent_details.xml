@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:icon="@drawable/ic_toolbar_action_resume" android:id="@id/action_torrent_resume" android:orderInCategory="2" android:title="@string/resume" app:showAsAction="always" />
+    <item android:icon="@drawable/ic_toolbar_action_pause" android:id="@id/action_torrent_pause" android:visible="false" android:orderInCategory="3" android:title="@string/pause" app:showAsAction="always" />
+    <item android:icon="@drawable/ic_action_sort" android:id="@id/action_sort" android:visible="false" android:menuCategory="system" android:orderInCategory="4" android:title="@string/sort" app:showAsAction="always">
+        <menu>
+            <group android:id="@id/action_sort_group" android:checkableBehavior="single">
+                <item android:id="@id/default_sort" android:checked="true" android:menuCategory="system" android:orderInCategory="2" android:title="@string/agent_default" app:showAsAction="never" />
+                <item android:id="@id/name_desc" android:menuCategory="system" android:orderInCategory="4" android:title="@string/name_desc" app:showAsAction="never" />
+                <item android:id="@id/name_asc" android:menuCategory="system" android:orderInCategory="5" android:title="@string/name_asc" app:showAsAction="never" />
+                <item android:id="@id/size_desc" android:menuCategory="system" android:orderInCategory="6" android:title="@string/size_desc" app:showAsAction="never" />
+                <item android:id="@id/size_asc" android:menuCategory="system" android:orderInCategory="7" android:title="@string/size_asc" app:showAsAction="never" />
+                <item android:id="@id/progress_desc" android:menuCategory="system" android:orderInCategory="8" android:title="@string/progress_desc" app:showAsAction="never" />
+                <item android:id="@id/progress_asc" android:menuCategory="system" android:orderInCategory="9" android:title="@string/progress_asc" app:showAsAction="never" />
+            </group>
+        </menu>
+    </item>
+    <item android:id="@id/action_torrent_recheck" android:orderInCategory="5" android:title="@string/force_recheck" app:showAsAction="never" />
+    <item android:id="@id/action_torrent_reannounce" android:orderInCategory="6" android:title="@string/force_reannounce" app:showAsAction="never" />
+    <item android:id="@id/action_torrent_copy_hash" android:orderInCategory="7" android:title="@string/copy_torrent_hash" app:showAsAction="never" />
+    <item android:id="@id/action_torrent_copy_magnet" android:orderInCategory="8" android:title="@string/copy_magnet_link" app:showAsAction="never" />
+    <item android:id="@id/action_torrent_save_torrent" android:orderInCategory="9" android:title="@string/save_torrent_file" app:showAsAction="never" />
+    <item android:id="@id/action_torrent_remove" android:orderInCategory="10" android:title="@string/remove_torrent" app:showAsAction="never" />
+    <item android:id="@id/action_torrent_edit_trackers" android:orderInCategory="11" android:title="@string/edit_trackers" app:showAsAction="never" />
+    <item android:id="@id/action_torrent_speed_limit" android:orderInCategory="12" android:title="@string/speed_limit_torrent" app:showAsAction="never" />
+</menu>

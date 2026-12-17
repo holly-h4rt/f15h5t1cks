@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.rengwuxian.materialedittext.MaterialEditText android:textSize="14.0sp" android:id="@id/website" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginRight="10.0dip" android:hint="@string/website_address" android:inputType="textNoSuggestions" android:textCursorDrawable="@null" android:layout_marginStart="10.0dip" android:layout_marginEnd="10.0dip" app:met_baseColor="?editTextTextColor" />
+    <com.rengwuxian.materialedittext.MaterialEditText android:textSize="14.0sp" android:id="@id/limit" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginRight="10.0dip" android:hint="@string/concurrent_download_limit" android:inputType="number" android:textCursorDrawable="@null" android:layout_marginStart="10.0dip" android:layout_marginEnd="10.0dip" app:met_baseColor="?editTextTextColor" />
+    <com.wefika.flowlayout.FlowLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" app:margin_top="8.0dip">
+        <carbon.widget.CheckBox android:textSize="14.0sp" android:id="@id/download_link" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="10.0dip" android:checked="true" android:text="@string/download_link" android:layout_marginEnd="10.0dip" app:carbon_checkColor="?cbrbColor" style="@style/carbon_CheckBox" />
+        <carbon.widget.CheckBox android:textSize="14.0sp" android:id="@id/referel_link" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="10.0dip" android:checked="true" android:text="@string/download_page" android:layout_marginEnd="10.0dip" app:carbon_checkColor="?cbrbColor" style="@style/carbon_CheckBox" />
+    </com.wefika.flowlayout.FlowLayout>
+</LinearLayout>

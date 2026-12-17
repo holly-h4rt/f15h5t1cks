@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:icon="@drawable/ic_action_refresh_dark" android:id="@id/action_update" android:menuCategory="system" android:orderInCategory="1" android:title="@string/update" app:showAsAction="always" />
+    <item android:icon="@drawable/ic_action_refresh_dark" android:id="@id/action_force_update" android:menuCategory="system" android:orderInCategory="2" android:title="@string/force_update" app:showAsAction="always" />
+    <item android:icon="@drawable/ic_action_edit_regular_dark" android:id="@id/action_edit" android:menuCategory="system" android:orderInCategory="4" android:title="@string/action_edit" app:showAsAction="always" />
+    <item android:icon="@drawable/ic_action_delete_dark" android:id="@id/action_delete" android:menuCategory="system" android:orderInCategory="5" android:title="@string/action_delete" app:showAsAction="always" />
+    <item android:icon="@drawable/ic_action_copy_dark" android:id="@id/action_copy_link" android:menuCategory="system" android:orderInCategory="6" android:title="@string/dialog_copy_link" app:showAsAction="always" />
+    <item android:icon="@drawable/ic_action_share_dark" android:id="@id/action_share_link" android:menuCategory="system" android:orderInCategory="7" android:title="@string/share_link" app:showAsAction="always" />
+    <item android:icon="@drawable/ic_action_preview_dark" android:id="@id/action_view_source_file" android:visible="false" android:menuCategory="system" android:orderInCategory="8" android:title="@string/view_source_file" app:showAsAction="always" />
+    <item android:icon="@drawable/ic_action_delete_dark" android:id="@id/action_delete_cache" android:menuCategory="system" android:orderInCategory="9" android:title="@string/delete_filter_cache" app:showAsAction="always" />
+    <item android:icon="@drawable/ic_action_info_dark" android:id="@id/action_details" android:menuCategory="system" android:orderInCategory="10" android:title="@string/details" app:showAsAction="always" />
+</menu>

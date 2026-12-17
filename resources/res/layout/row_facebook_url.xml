@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.rengwuxian.materialedittext.ETextView android:textSize="16.0sp" android:textStyle="bold" android:id="@id/title" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/row_layout" android:background="?selectableItemBackground" android:padding="10.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <com.rengwuxian.materialedittext.EImageView android:id="@id/icon" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <acr.browser.lightning.view.CircularTextView android:textSize="12.0sp" android:textColor="#ffffffff" android:gravity="center" android:id="@id/match" android:padding="2.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="M" android:layout_alignRight="@id/icon" android:layout_alignEnd="@id/icon" />
+        </RelativeLayout>
+        <com.rengwuxian.materialedittext.ETextView android:textSize="13.0sp" android:textStyle="bold" android:gravity="center_horizontal" android:id="@id/quality" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginRight="10.0dip" android:layout_weight="1.0" android:layout_marginStart="10.0dip" android:layout_marginEnd="10.0dip" />
+        <com.rengwuxian.materialedittext.ETextView android:textSize="13.0sp" android:textStyle="bold" android:gravity="center_horizontal" android:id="@id/size" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginRight="10.0dip" android:layout_weight="1.0" android:layout_marginStart="10.0dip" android:layout_marginEnd="10.0dip" />
+        <carbon.widget.CheckBox android:id="@id/select" android:focusable="false" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" app:carbon_checkColor="?cbrbColor" style="@style/carbon_CheckBox" />
+    </LinearLayout>
+</LinearLayout>

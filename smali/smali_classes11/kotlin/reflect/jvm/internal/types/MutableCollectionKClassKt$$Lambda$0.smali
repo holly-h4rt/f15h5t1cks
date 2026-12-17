@@ -1,0 +1,62 @@
+.class Lkotlin/reflect/jvm/internal/types/MutableCollectionKClassKt$$Lambda$0;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function1;
+
+
+# instance fields
+.field private final arg$0:Lkotlin/reflect/KClass;
+
+.field private final arg$1:Lkotlin/reflect/jvm/internal/impl/name/FqName;
+
+
+# direct methods
+.method public constructor <init>(Lkotlin/reflect/KClass;Lkotlin/reflect/jvm/internal/impl/name/FqName;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-object p1, p0, Lkotlin/reflect/jvm/internal/types/MutableCollectionKClassKt$$Lambda$0;->arg$0:Lkotlin/reflect/KClass;
+
+    .line 5
+    .line 6
+    iput-object p2, p0, Lkotlin/reflect/jvm/internal/types/MutableCollectionKClassKt$$Lambda$0;->arg$1:Lkotlin/reflect/jvm/internal/impl/name/FqName;
+
+    .line 7
+    .line 8
+    return-void
+.end method
+
+
+# virtual methods
+.method public invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lkotlin/reflect/jvm/internal/types/MutableCollectionKClassKt$$Lambda$0;->arg$0:Lkotlin/reflect/KClass;
+
+    .line 2
+    .line 3
+    iget-object p0, p0, Lkotlin/reflect/jvm/internal/types/MutableCollectionKClassKt$$Lambda$0;->arg$1:Lkotlin/reflect/jvm/internal/impl/name/FqName;
+
+    .line 4
+    .line 5
+    check-cast p1, Lkotlin/reflect/jvm/internal/types/MutableCollectionKClass;
+
+    .line 6
+    .line 7
+    invoke-static {v0, p0, p1}, Lkotlin/reflect/jvm/internal/types/MutableCollectionKClassKt;->accessor$MutableCollectionKClassKt$lambda0(Lkotlin/reflect/KClass;Lkotlin/reflect/jvm/internal/impl/name/FqName;Lkotlin/reflect/jvm/internal/types/MutableCollectionKClass;)Ljava/util/List;
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-object p0
+
+    .line 11
+    return-object p0
+.end method
